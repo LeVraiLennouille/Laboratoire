@@ -153,7 +153,7 @@ function NumberInput({ label, value, min, max, onChange, width = 'w-14' }: {
 function tokenBadgeClass(token: WhitespaceToken): string {
   switch (token.kind) {
     case 'space': return 'text-[var(--accent-blue)] font-bold';
-    case 'tab': return 'bg-[var(--accent-yellow)] text-[var(--on-accent)] px-0.5 rounded-[3px] font-bold';
+    case 'tab': return 'bg-[var(--primary)] text-[var(--on-accent)] px-0.5 rounded-[3px] font-bold';
     case 'lf':
     case 'crlf':
     case 'cr': return 'text-[var(--accent-coral)] font-bold';
@@ -259,7 +259,7 @@ export default function TextAnalyzeToolsUi({ tool, initialFile, onClearInitialFi
 
       <div className="p-3 sm:p-4 jk-surface flex flex-wrap items-center justify-between gap-2">
         <div className="flex flex-wrap items-center gap-2">
-          <ActionButton accent="var(--accent-yellow)" onClick={() => setText(M32_SAMPLE_TEXTS[slug] ?? M32_SAMPLE_TEXTS['word-counter'])}>
+          <ActionButton accent="var(--primary)" onClick={() => setText(M32_SAMPLE_TEXTS[slug] ?? M32_SAMPLE_TEXTS['word-counter'])}>
             <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
             <span>Sample</span>
           </ActionButton>
@@ -329,7 +329,7 @@ export default function TextAnalyzeToolsUi({ tool, initialFile, onClearInitialFi
             <div className="jk-surface p-4 space-y-4">
               <StatsGrid
                 cards={[
-                  { label: 'Reading Time', value: readingStats.readingFormatted, sub: `${readingStats.readingWpm} WPM`, accent: 'var(--accent-yellow)' },
+                  { label: 'Reading Time', value: readingStats.readingFormatted, sub: `${readingStats.readingWpm} WPM`, accent: 'var(--primary)' },
                   { label: 'Speaking Time', value: readingStats.speakingFormatted, sub: `${readingStats.speakingWpm} WPM`, accent: 'var(--accent-mint)' },
                   { label: 'Words', value: readingStats.words },
                   { label: 'Characters', value: readingStats.characters }
@@ -361,7 +361,7 @@ export default function TextAnalyzeToolsUi({ tool, initialFile, onClearInitialFi
               <StatsGrid
                 cols={3}
                 cards={[
-                  { label: 'Words', value: fullAnalysis.words.total, accent: 'var(--accent-yellow)' },
+                  { label: 'Words', value: fullAnalysis.words.total, accent: 'var(--primary)' },
                   { label: 'Characters', value: fullAnalysis.chars.total, accent: 'var(--accent-mint)' },
                   { label: 'Sentences', value: fullAnalysis.sentences.total },
                   { label: 'Paragraphs', value: fullAnalysis.paragraphs.total },
@@ -391,7 +391,7 @@ export default function TextAnalyzeToolsUi({ tool, initialFile, onClearInitialFi
               <StatsGrid
                 cols={3}
                 cards={[
-                  { label: 'Duplicate Words', value: dupResult.duplicateTypes, accent: 'var(--accent-yellow)' },
+                  { label: 'Duplicate Words', value: dupResult.duplicateTypes, accent: 'var(--primary)' },
                   { label: 'Occurrences', value: dupResult.duplicateOccurrences, accent: 'var(--accent-mint)' },
                   { label: 'Total Words', value: dupResult.totalWords }
                 ]}
@@ -421,7 +421,7 @@ export default function TextAnalyzeToolsUi({ tool, initialFile, onClearInitialFi
               </div>
               <StatsGrid
                 cards={[
-                  { label: 'Repeated Phrases', value: phraseResult.repeatedCount, accent: 'var(--accent-yellow)' },
+                  { label: 'Repeated Phrases', value: phraseResult.repeatedCount, accent: 'var(--primary)' },
                   { label: 'Candidate N-Grams', value: phraseResult.totalCandidates, accent: 'var(--accent-mint)' }
                 ]}
               />
@@ -506,7 +506,7 @@ export default function TextAnalyzeToolsUi({ tool, initialFile, onClearInitialFi
 
               <StatsGrid
                 cards={[
-                  { label: 'Extracted Items', value: extractResult.items.length, accent: 'var(--accent-yellow)' },
+                  { label: 'Extracted Items', value: extractResult.items.length, accent: 'var(--primary)' },
                   { label: 'Total Matches', value: extractResult.totalFound, sub: `${extractResult.uniqueCount} unique`, accent: 'var(--accent-mint)' }
                 ]}
               />

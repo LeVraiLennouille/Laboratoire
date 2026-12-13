@@ -90,7 +90,7 @@ export function AudioTrimmerTool({ initialFile, onClearInitialFile }: Props) {
           <button
             type="button"
             onClick={handleTrim}
-            className="px-4 py-2 text-xs font-extrabold bg-[var(--accent-sky)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+            className="px-4 py-2 text-xs font-extrabold bg-[var(--primary-hover)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             Trim Audio
@@ -207,7 +207,7 @@ export function AudioJoinerTool({ initialFile, onClearInitialFile }: Props) {
             <button
               type="button"
               onClick={() => void loadSamplePair()}
-              className="px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-sky)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+              className="px-3 py-1.5 text-xs font-extrabold bg-[var(--primary-hover)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
               style={{ borderRadius: 'var(--radius-sm)' }}
             >
               Load Sample Audio
@@ -277,7 +277,7 @@ export function AudioJoinerTool({ initialFile, onClearInitialFile }: Props) {
             <button
               type="button"
               onClick={handleJoin}
-              className="px-4 py-2 text-xs font-extrabold bg-[var(--accent-sky)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+              className="px-4 py-2 text-xs font-extrabold bg-[var(--primary-hover)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
               style={{ borderRadius: 'var(--radius-sm)' }}
             >
               Join Tracks ({tracks.length})
@@ -346,7 +346,7 @@ export function AudioFadeTool({ initialFile, onClearInitialFile }: Props) {
           <button
             type="button"
             onClick={() => loader.buffer && setOutput(applyFade(loader.buffer, fadeInSec, fadeOutSec, curve))}
-            className="px-4 py-2 text-xs font-extrabold bg-[var(--accent-sky)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+            className="px-4 py-2 text-xs font-extrabold bg-[var(--primary-hover)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             Apply Fade
@@ -416,7 +416,7 @@ export function AudioVolumeTool({ initialFile, onClearInitialFile }: Props) {
                 loader.buffer &&
                 setOutput(applyGainAndLimiter(loader.buffer, gainDb, ceilingDb, enableLimiter))
               }
-              className="px-4 py-2 text-xs font-extrabold bg-[var(--accent-sky)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+              className="px-4 py-2 text-xs font-extrabold bg-[var(--primary-hover)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
               style={{ borderRadius: 'var(--radius-sm)' }}
             >
               Apply Volume

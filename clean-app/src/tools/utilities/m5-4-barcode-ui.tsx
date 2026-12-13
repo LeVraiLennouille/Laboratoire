@@ -202,7 +202,7 @@ export function M54BarcodeUi({
                     mime: 'image/svg+xml;charset=utf-8'
                   })
                 }
-                className="inline-flex items-center gap-1 px-3 py-1.5 text-xs font-bold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+                className="inline-flex items-center gap-1 px-3 py-1.5 text-xs font-bold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
                 style={{ borderRadius: 'var(--radius-sm)' }}
               >
                 <Download className="w-3.5 h-3.5" aria-hidden="true" />

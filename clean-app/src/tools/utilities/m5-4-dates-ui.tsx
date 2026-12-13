@@ -181,7 +181,7 @@ export function M54DatesUi({
                       type="button"
                       onClick={() => setAddOp(op)}
                       className={`flex-1 py-2 text-xs font-extrabold uppercase jk-tactile-sm cursor-pointer ${
-                        addOp === op ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'
+                        addOp === op ? 'bg-[var(--primary)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'
                       }`}
                       style={{ borderRadius: 'var(--radius-sm)' }}
                     >
@@ -216,7 +216,7 @@ export function M54DatesUi({
             </div>
           </div>
 
-          <div data-testid="m54-primary-output" className="p-5 jk-surface bg-[var(--accent-yellow)] text-[var(--on-accent)]">
+          <div data-testid="m54-primary-output" className="p-5 jk-surface bg-[var(--primary)] text-[var(--on-accent)]">
             <div className="font-mono-jk text-xs font-extrabold uppercase">Resulting Date</div>
             <div className="text-2xl sm:text-3xl font-extrabold font-mono-jk mt-1">
               {dateAddState?.res ? `${dateAddState.res.resultDate} · ${dateAddState.res.weekday}` : '—'}
@@ -261,7 +261,7 @@ export function M54DatesUi({
             </div>
           </div>
 
-          <div data-testid="m54-primary-output" className="p-5 jk-surface bg-[var(--accent-yellow)] text-[var(--on-accent)]">
+          <div data-testid="m54-primary-output" className="p-5 jk-surface bg-[var(--primary)] text-[var(--on-accent)]">
             <div className="font-mono-jk text-xs font-extrabold uppercase">Exact Chronological Age</div>
             <div className="text-2xl sm:text-3xl font-extrabold font-mono-jk mt-1">
               {ageState?.res
@@ -370,7 +370,7 @@ export function M54DatesUi({
             )}
           </div>
 
-          <div data-testid="m54-primary-output" className="p-5 jk-surface bg-[var(--accent-yellow)] text-[var(--on-accent)]">
+          <div data-testid="m54-primary-output" className="p-5 jk-surface bg-[var(--primary)] text-[var(--on-accent)]">
             {mode === 'date-diff' && (
               <>
                 <div className="font-mono-jk text-xs font-extrabold uppercase">Calendar Span</div>
@@ -450,7 +450,7 @@ export function M54DatesUi({
             </button>
           </div>
 
-          <div data-testid="m54-primary-output" className="p-5 jk-surface bg-[var(--accent-yellow)] text-[var(--on-accent)]">
+          <div data-testid="m54-primary-output" className="p-5 jk-surface bg-[var(--primary)] text-[var(--on-accent)]">
             <div className="font-mono-jk text-xs font-extrabold uppercase">ISO-8601 Week Number</div>
             <div className="text-2xl sm:text-3xl font-extrabold font-mono-jk mt-1">
               {weekState?.res

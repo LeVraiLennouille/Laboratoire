@@ -139,7 +139,7 @@ export function FileCompareTool({ initialFile, onClearInitialFile }: { initialFi
         <button
           type="button"
           onClick={() => refB.current?.click()}
-          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-sky)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--primary-hover)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
           style={{ borderRadius: 'var(--radius-sm)' }}
         >
           <FileUp className="w-3.5 h-3.5" aria-hidden="true" />
@@ -149,7 +149,7 @@ export function FileCompareTool({ initialFile, onClearInitialFile }: { initialFi
         <button
           type="button"
           onClick={loadSamples}
-          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
           style={{ borderRadius: 'var(--radius-sm)' }}
         >
           <Play className="w-3.5 h-3.5" aria-hidden="true" />
@@ -160,14 +160,14 @@ export function FileCompareTool({ initialFile, onClearInitialFile }: { initialFi
           <button
             type="button"
             onClick={() => setMode('text')}
-            className={`px-3 py-1 text-xs font-bold cursor-pointer ${mode === 'text' ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'}`}
+            className={`px-3 py-1 text-xs font-bold cursor-pointer ${mode === 'text' ? 'bg-[var(--primary)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'}`}
           >
             Text Diff
           </button>
           <button
             type="button"
             onClick={() => setMode('binary')}
-            className={`px-3 py-1 text-xs font-bold cursor-pointer ${mode === 'binary' ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'}`}
+            className={`px-3 py-1 text-xs font-bold cursor-pointer ${mode === 'binary' ? 'bg-[var(--primary)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'}`}
           >
             Binary Byte Diff
           </button>
@@ -422,7 +422,7 @@ export function DuplicateFilesTool({ initialFile, onClearInitialFile }: { initia
         <button
           type="button"
           onClick={() => folderRef.current?.click()}
-          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold bg-[var(--accent-sky)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold bg-[var(--primary-hover)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
           style={{ borderRadius: 'var(--radius-sm)' }}
         >
           <FolderUp className="w-3.5 h-3.5" aria-hidden="true" />
@@ -432,7 +432,7 @@ export function DuplicateFilesTool({ initialFile, onClearInitialFile }: { initia
         <button
           type="button"
           onClick={loadSampleDuplicates}
-          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
           style={{ borderRadius: 'var(--radius-sm)' }}
         >
           <Play className="w-3.5 h-3.5" aria-hidden="true" />

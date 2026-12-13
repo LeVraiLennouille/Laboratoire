@@ -205,7 +205,7 @@ export function M54RandomUi({
               <button
                 type="button"
                 onClick={() => handleRollDice()}
-                className="inline-flex items-center gap-1.5 px-4 py-2.5 text-sm font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+                className="inline-flex items-center gap-1.5 px-4 py-2.5 text-sm font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
                 style={{ borderRadius: 'var(--radius-sm)' }}
               >
                 <Dices className="w-4 h-4" aria-hidden="true" />
@@ -214,7 +214,7 @@ export function M54RandomUi({
             </div>
           </div>
 
-          <div data-testid="m54-primary-output" className="p-5 jk-surface bg-[var(--accent-yellow)] text-[var(--on-accent)] space-y-3">
+          <div data-testid="m54-primary-output" className="p-5 jk-surface bg-[var(--primary)] text-[var(--on-accent)] space-y-3">
             <div className="font-mono-jk text-xs font-extrabold uppercase">
               Total ({diceResult.expression})
             </div>
@@ -282,7 +282,7 @@ export function M54RandomUi({
               <button
                 type="button"
                 onClick={handleGenerateNumbers}
-                className="inline-flex items-center gap-1.5 px-4 py-2 text-sm font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+                className="inline-flex items-center gap-1.5 px-4 py-2 text-sm font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
                 style={{ borderRadius: 'var(--radius-sm)' }}
               >
                 <RefreshCw className="w-4 h-4" aria-hidden="true" />
@@ -291,7 +291,7 @@ export function M54RandomUi({
             </div>
           </div>
 
-          <div data-testid="m54-primary-output" className="p-5 jk-surface bg-[var(--accent-yellow)] text-[var(--on-accent)]">
+          <div data-testid="m54-primary-output" className="p-5 jk-surface bg-[var(--primary)] text-[var(--on-accent)]">
             <div className="font-mono-jk text-xs font-extrabold uppercase mb-2">Generated Numbers</div>
             <div className="flex flex-wrap gap-2">
               {numResults.map((n, idx) => (
@@ -347,7 +347,7 @@ export function M54RandomUi({
                 <button
                   type="button"
                   onClick={() => handlePickItems(false)}
-                  className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+                  className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
                   style={{ borderRadius: 'var(--radius-sm)' }}
                 >
                   <RefreshCw className="w-3.5 h-3.5" aria-hidden="true" />
@@ -366,7 +366,7 @@ export function M54RandomUi({
             </div>
           </div>
 
-          <div data-testid="m54-primary-output" className="p-5 jk-surface bg-[var(--accent-yellow)] text-[var(--on-accent)]">
+          <div data-testid="m54-primary-output" className="p-5 jk-surface bg-[var(--primary)] text-[var(--on-accent)]">
             <div className="font-mono-jk text-xs font-extrabold uppercase mb-2">Selected Result</div>
             <div className="flex flex-wrap gap-2">
               {pickedItems.map((item, idx) => (
@@ -428,7 +428,7 @@ export function M54RandomUi({
             <button
               type="button"
               onClick={handleGenerateNames}
-              className="inline-flex items-center gap-1.5 px-4 py-2 text-sm font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-4 py-2 text-sm font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
               style={{ borderRadius: 'var(--radius-sm)' }}
             >
               <RefreshCw className="w-4 h-4" aria-hidden="true" />
@@ -497,7 +497,7 @@ export function M54RandomUi({
             <button
               type="button"
               onClick={handleGenerateColors}
-              className="inline-flex items-center gap-1.5 px-4 py-2 text-sm font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-4 py-2 text-sm font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
               style={{ borderRadius: 'var(--radius-sm)' }}
             >
               <RefreshCw className="w-4 h-4" aria-hidden="true" />

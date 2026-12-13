@@ -177,7 +177,7 @@ export function GifFramesTool({
             <button
               type="button"
               onClick={() => triggerDownloadBytes(frame.pngBytes, frame.filename, 'image/png')}
-              className="w-full inline-flex items-center justify-center gap-1 px-2 py-1.5 text-[11px] font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+              className="w-full inline-flex items-center justify-center gap-1 px-2 py-1.5 text-[11px] font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
               style={{ borderRadius: 'var(--radius-sm)' }}
             >
               <Download className="w-3 h-3" aria-hidden="true" />
@@ -599,7 +599,7 @@ export function VideoToGifTool({
               type="button"
               disabled={busy || !videoState.playable}
               onClick={() => void handleConvert()}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer disabled:opacity-50"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer disabled:opacity-50"
               style={{ borderRadius: 'var(--radius-sm)' }}
             >
               <Film className="w-3.5 h-3.5" aria-hidden="true" />

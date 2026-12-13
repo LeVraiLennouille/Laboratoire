@@ -71,7 +71,7 @@ export function FileInspectorTool({ initialFile, onClearInitialFile }: { initial
         <button
           type="button"
           onClick={() => void runInspect(createSamplePdfFile())}
-          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
           style={{ borderRadius: 'var(--radius-sm)' }}
         >
           <Play className="w-3.5 h-3.5" aria-hidden="true" />

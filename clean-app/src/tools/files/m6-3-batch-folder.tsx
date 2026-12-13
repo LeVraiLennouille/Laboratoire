@@ -78,10 +78,10 @@ export function FileSizeAnalyzerTool({ initialFile, onClearInitialFile }: { init
         <button type="button" onClick={() => filesRef.current?.click()} className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
           <FileUp className="w-3.5 h-3.5" aria-hidden="true" /><span>Add Files</span>
         </button>
-        <button type="button" onClick={() => folderRef.current?.click()} className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold bg-[var(--accent-sky)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
+        <button type="button" onClick={() => folderRef.current?.click()} className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold bg-[var(--primary-hover)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
           <FolderUp className="w-3.5 h-3.5" aria-hidden="true" /><span>Scan Folder</span>
         </button>
-        <button type="button" onClick={loadSample} className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
+        <button type="button" onClick={loadSample} className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
           <Play className="w-3.5 h-3.5" aria-hidden="true" /><span>Load Sample Dataset</span>
         </button>
         {items.length > 0 && (
@@ -231,10 +231,10 @@ export function FolderInspectorTool({ initialFile, onClearInitialFile }: { initi
         <button type="button" onClick={() => folderRef.current?.click()} className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
           <FolderUp className="w-3.5 h-3.5" aria-hidden="true" /><span>Choose Folder</span>
         </button>
-        <button type="button" onClick={() => filesRef.current?.click()} className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold bg-[var(--accent-sky)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
+        <button type="button" onClick={() => filesRef.current?.click()} className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold bg-[var(--primary-hover)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
           <FileUp className="w-3.5 h-3.5" aria-hidden="true" /><span>Add Files</span>
         </button>
-        <button type="button" onClick={loadSampleTree} className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
+        <button type="button" onClick={loadSampleTree} className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
           <Play className="w-3.5 h-3.5" aria-hidden="true" /><span>Load Sample Tree</span>
         </button>
 

@@ -41,11 +41,11 @@ export interface StatCardProps {
 export function StatCard({ label, value, sublabel, accent = 'none' }: StatCardProps) {
   const accentClass =
     accent === 'yellow'
-      ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]'
+      ? 'bg-[var(--primary)] text-[var(--on-accent)]'
       : accent === 'mint'
         ? 'bg-[var(--accent-mint)] text-[var(--on-accent)]'
         : accent === 'sky'
-          ? 'bg-[var(--accent-sky)] text-[var(--on-accent)]'
+          ? 'bg-[var(--primary-hover)] text-[var(--on-accent)]'
           : accent === 'orange'
             ? 'bg-[var(--accent-orange)] text-[var(--on-accent)]'
             : '';
@@ -149,7 +149,7 @@ export function ScheduleTableCard({
                 }}
                 className={`px-2.5 py-1 text-[11px] font-mono-jk font-extrabold uppercase jk-tactile-sm cursor-pointer ${
                   granularity === 'yearly'
-                    ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]'
+                    ? 'bg-[var(--primary)] text-[var(--on-accent)]'
                     : 'bg-[var(--surface)] text-[var(--ink)]'
                 }`}
                 style={{ borderRadius: 'var(--radius-sm)' }}
@@ -164,7 +164,7 @@ export function ScheduleTableCard({
                 }}
                 className={`px-2.5 py-1 text-[11px] font-mono-jk font-extrabold uppercase jk-tactile-sm cursor-pointer ${
                   granularity === 'monthly'
-                    ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]'
+                    ? 'bg-[var(--primary)] text-[var(--on-accent)]'
                     : 'bg-[var(--surface)] text-[var(--ink)]'
                 }`}
                 style={{ borderRadius: 'var(--radius-sm)' }}

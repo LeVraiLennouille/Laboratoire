@@ -260,7 +260,7 @@ export function ImageDimensionsTool({
             <button
               type="button"
               onClick={() => void copyJson()}
-              className="inline-flex items-center justify-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+              className="inline-flex items-center justify-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
               style={{ borderRadius: 'var(--radius-sm)' }}
             >
               {copied ? <Check className="w-3.5 h-3.5" aria-hidden="true" /> : <Copy className="w-3.5 h-3.5" aria-hidden="true" />}

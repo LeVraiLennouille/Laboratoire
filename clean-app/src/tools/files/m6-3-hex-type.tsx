@@ -178,7 +178,7 @@ export function HexViewerTool({ initialFile, onClearInitialFile }: { initialFile
             setOffset(0);
             setSelectedLocalIdx(16);
           }}
-          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
           style={{ borderRadius: 'var(--radius-sm)' }}
         >
           <Play className="w-3.5 h-3.5" aria-hidden="true" />
@@ -269,7 +269,7 @@ export function HexViewerTool({ initialFile, onClearInitialFile }: { initialFile
           type="button"
           onClick={() => void handleSearch()}
           disabled={!file || !searchQuery.trim()}
-          className="px-3 py-1 text-xs font-bold bg-[var(--accent-sky)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer disabled:opacity-45"
+          className="px-3 py-1 text-xs font-bold bg-[var(--primary-hover)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer disabled:opacity-45"
           style={{ borderRadius: 'var(--radius-sm)' }}
         >
           Find Next
@@ -308,7 +308,7 @@ export function HexViewerTool({ initialFile, onClearInitialFile }: { initialFile
                           type="button"
                           onClick={() => setSelectedLocalIdx(localIdx)}
                           className={`px-1 rounded cursor-pointer ${
-                            isSel ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)] font-extrabold' : 'hover:bg-[var(--bg-subtle)]'
+                            isSel ? 'bg-[var(--primary)] text-[var(--on-accent)] font-extrabold' : 'hover:bg-[var(--bg-subtle)]'
                           } ${i === 7 ? 'me-1.5' : ''}`}
                         >
                           {hex}
@@ -332,14 +332,14 @@ export function HexViewerTool({ initialFile, onClearInitialFile }: { initialFile
               <button
                 type="button"
                 onClick={() => setLittleEndian(true)}
-                className={`px-2 py-0.5 text-[11px] font-bold cursor-pointer ${littleEndian ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'}`}
+                className={`px-2 py-0.5 text-[11px] font-bold cursor-pointer ${littleEndian ? 'bg-[var(--primary)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'}`}
               >
                 LE
               </button>
               <button
                 type="button"
                 onClick={() => setLittleEndian(false)}
-                className={`px-2 py-0.5 text-[11px] font-bold cursor-pointer ${!littleEndian ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'}`}
+                className={`px-2 py-0.5 text-[11px] font-bold cursor-pointer ${!littleEndian ? 'bg-[var(--primary)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'}`}
               >
                 BE
               </button>

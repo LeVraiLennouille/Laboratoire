@@ -207,7 +207,7 @@ export function StatsDataTools({ tool, initialFile, onClearInitialFile }: ToolCo
               type="button"
               onClick={() => void handleCopy()}
               disabled={!reportJson}
-              className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer disabled:opacity-45"
+              className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer disabled:opacity-45"
               style={{ borderRadius: 'var(--radius-sm)' }}
             >
               {copied ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
@@ -299,7 +299,7 @@ export function StatsDataTools({ tool, initialFile, onClearInitialFile }: ToolCo
                     <div className="p-2 bg-[var(--bg-subtle)] border border-[var(--ink)] rounded">Lower Fence: <strong>{fmtNum(stats.lowerFence)}</strong></div>
                     <div className="p-2 bg-[var(--bg-subtle)] border border-[var(--ink)] rounded">Upper Fence: <strong>{fmtNum(stats.upperFence)}</strong></div>
                   </div>
-                  <div className="p-2.5 bg-[var(--accent-yellow)]/45 border border-[var(--ink)] rounded">
+                  <div className="p-2.5 bg-[var(--primary)]/45 border border-[var(--ink)] rounded">
                     <strong>Tukey Outliers (1.5×IQR):</strong>{' '}
                     {stats.outliers.length > 0 ? stats.outliers.join(', ') : 'None detected'}
                   </div>

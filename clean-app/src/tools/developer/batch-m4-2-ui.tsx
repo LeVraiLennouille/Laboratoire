@@ -379,7 +379,7 @@ export default function BatchM42Ui({ tool, initialFile, onClearInitialFile }: To
           }}
           onDragLeave={() => setDragActive(false)}
           onDrop={handlePaneDrop}
-          className={`jk-surface flex flex-col overflow-hidden ${dragActive ? 'ring-4 ring-[var(--accent-yellow)]' : ''}`}
+          className={`jk-surface flex flex-col overflow-hidden ${dragActive ? 'ring-4 ring-[var(--primary)]' : ''}`}
         >
           <div className="px-3 py-2 bg-[var(--bg-subtle)] flex items-center justify-between gap-2" style={{ borderBlockEnd: 'var(--border)' }}>
             <label htmlFor="m42-input" className="font-mono-jk text-xs font-extrabold uppercase">{spec.inputLabel}</label>
@@ -407,7 +407,7 @@ export default function BatchM42Ui({ tool, initialFile, onClearInitialFile }: To
               <button type="button" onClick={() => setRawOutputMode((v) => !v)} className="px-2 py-1 text-[11px] font-mono-jk font-bold bg-[var(--surface)] jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
                 {rawOutputMode ? 'Highlighted' : 'Raw'}
               </button>
-              <button type="button" onClick={() => void handleCopy()} disabled={!result.output} className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer disabled:opacity-45" style={{ borderRadius: 'var(--radius-sm)' }}>
+              <button type="button" onClick={() => void handleCopy()} disabled={!result.output} className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer disabled:opacity-45" style={{ borderRadius: 'var(--radius-sm)' }}>
                 {copied ? <Check className="w-3.5 h-3.5" aria-hidden="true" /> : <Copy className="w-3.5 h-3.5" aria-hidden="true" />}
                 <span>{copied ? 'Copied' : 'Copy'}</span>
               </button>

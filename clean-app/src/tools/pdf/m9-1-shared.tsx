@@ -190,7 +190,7 @@ export function PdfSourceToolbar({
           type="button"
           onClick={onLoadSample}
           disabled={loading}
-          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer disabled:opacity-60"
+          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer disabled:opacity-60"
           style={{ borderRadius: 'var(--radius-sm)' }}
         >
           <Play className="w-3.5 h-3.5" aria-hidden="true" />
@@ -292,7 +292,7 @@ export function PdfPageThumbPreview({
         </div>
       )}
       {badge && (
-        <span className="absolute top-1.5 inset-inline-end-1.5 px-1.5 py-0.5 text-[10px] font-mono-jk font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] border border-[var(--line)] rounded">
+        <span className="absolute top-1.5 inset-inline-end-1.5 px-1.5 py-0.5 text-[10px] font-mono-jk font-extrabold bg-[var(--primary)] text-[var(--on-accent)] border border-[var(--line)] rounded">
           {badge}
         </span>
       )}

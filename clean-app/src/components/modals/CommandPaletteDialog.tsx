@@ -63,10 +63,10 @@ export function CommandPaletteDialog({
     });
 
     const staticPages: PaletteItem[] = [
-      { id: 'page:home', kind: 'page', title: t('nav.home'), subtitle: '/', path: '/', accent: 'var(--accent-yellow)' },
+      { id: 'page:home', kind: 'page', title: t('nav.home'), subtitle: '/', path: '/', accent: 'var(--primary)' },
       { id: 'page:recent', kind: 'page', title: t('nav.recent'), subtitle: '/recent/', path: '/recent/', accent: 'var(--accent-mint)' },
-      { id: 'page:favorites', kind: 'page', title: t('nav.favorites'), subtitle: '/favorites/', path: '/favorites/', accent: 'var(--accent-yellow)' },
-      { id: 'page:career', kind: 'page', title: t('nav.career'), subtitle: '/career/', path: '/career/', accent: 'var(--accent-sky)' },
+      { id: 'page:favorites', kind: 'page', title: t('nav.favorites'), subtitle: '/favorites/', path: '/favorites/', accent: 'var(--primary)' },
+      { id: 'page:career', kind: 'page', title: t('nav.career'), subtitle: '/career/', path: '/career/', accent: 'var(--primary-hover)' },
       { id: 'page:contact', kind: 'page', title: t('nav.contact'), subtitle: '/contact/', path: '/contact/', accent: 'var(--accent-lavender)' },
       { id: 'page:privacy', kind: 'page', title: t('nav.privacy'), subtitle: '/privacy/', path: '/privacy/', accent: 'var(--accent-mint)' },
       { id: 'page:settings', kind: 'page', title: t('nav.settings'), subtitle: '/settings/', path: '/settings/', accent: 'var(--accent-orange)' },
@@ -175,7 +175,7 @@ export function CommandPaletteDialog({
                   className="w-full flex items-center justify-between gap-3 px-3 py-2.5 text-start cursor-pointer transition-colors"
                   style={{
                     borderRadius: 'var(--radius-sm)',
-                    backgroundColor: selected ? 'var(--accent-yellow)' : 'transparent',
+                    backgroundColor: selected ? 'var(--primary)' : 'transparent',
                     color: selected ? 'var(--on-accent)' : 'var(--ink)',
                     border: selected ? '2px solid var(--line)' : '2px solid transparent'
                   }}

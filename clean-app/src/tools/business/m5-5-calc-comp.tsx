@@ -207,7 +207,7 @@ export function M55CalcCompPanel({
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
           <MetricCard
             primary
-            accent="var(--accent-yellow)"
+            accent="var(--primary)"
             label="Total Compensation"
             value={formatMoney(commRes.totalCompensation, currencySymbol)}
             sub={`Commission + Base + Bonus`}
@@ -247,7 +247,7 @@ export function M55CalcCompPanel({
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
           <MetricCard
             primary
-            accent="var(--accent-yellow)"
+            accent="var(--primary)"
             label="Minimum Hourly Rate"
             value={formatMoney(frRes.hourlyRate, currencySymbol)}
             sub={`${frRes.annualHours.toLocaleString()} billable hrs/yr`}
@@ -303,7 +303,7 @@ export function M55CalcCompPanel({
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
         <MetricCard
           primary
-          accent="var(--accent-yellow)"
+          accent="var(--primary)"
           label="Annual Gross Salary"
           value={formatMoney(salRes.annualGross, currencySymbol)}
           sub={`Net Take-Home: ${formatMoney(salRes.annualNet, currencySymbol)}`}

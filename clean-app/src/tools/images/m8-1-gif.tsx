@@ -138,7 +138,7 @@ export function GifMakerTool({
           type="button"
           disabled={items.length === 0 || busy}
           onClick={() => void buildGif()}
-          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-sky)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer disabled:opacity-45"
+          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--primary-hover)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer disabled:opacity-45"
           style={{ borderRadius: 'var(--radius-sm)' }}
         >
           <Film className="w-3.5 h-3.5" aria-hidden="true" />

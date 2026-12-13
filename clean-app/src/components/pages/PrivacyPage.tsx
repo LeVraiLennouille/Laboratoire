@@ -47,7 +47,7 @@ export function PrivacyPage({ onNavigate }: PrivacyPageProps) {
           <button
             type="button"
             onClick={() => onNavigate('/settings/')}
-            className="inline-flex items-center gap-2 px-4 py-2 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+            className="inline-flex items-center gap-2 px-4 py-2 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
             style={{ border: '2px solid var(--line)', borderRadius: 'var(--radius-sm)' }}
           >
             <Settings className="w-4 h-4" aria-hidden="true" />

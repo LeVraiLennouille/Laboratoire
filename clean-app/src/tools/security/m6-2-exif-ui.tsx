@@ -61,7 +61,7 @@ export function ExifViewerView({ initialFile, onClearInitialFile }: ToolComponen
       />
 
       <div className="p-3 sm:p-4 jk-surface flex flex-wrap items-center gap-2.5">
-        <ActionBtn onClick={() => fileRef.current?.click()} bg="bg-[var(--accent-yellow)]">
+        <ActionBtn onClick={() => fileRef.current?.click()} bg="bg-[var(--primary)]">
           <FileUp className="w-3.5 h-3.5" aria-hidden="true" />
           <span>Choose Photo / Image</span>
         </ActionBtn>
@@ -185,7 +185,7 @@ export function ExifRemoverView({ initialFile, onClearInitialFile }: ToolCompone
       />
 
       <div className="p-3 sm:p-4 jk-surface flex flex-wrap items-center gap-3">
-        <ActionBtn onClick={() => fileRef.current?.click()} bg="bg-[var(--accent-yellow)]">
+        <ActionBtn onClick={() => fileRef.current?.click()} bg="bg-[var(--primary)]">
           <FileUp className="w-3.5 h-3.5" aria-hidden="true" />
           <span>Choose JPEG or PNG</span>
         </ActionBtn>

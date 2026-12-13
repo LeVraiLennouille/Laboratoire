@@ -234,7 +234,7 @@ export function CsvChartTool({ initialFile, onClearInitialFile }: ToolComponentP
                   type="button"
                   onClick={() => toggleYCol(h)}
                   className={`px-2 py-0.5 text-[11px] font-mono-jk font-bold cursor-pointer ${
-                    active ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]' : 'bg-[var(--bg-subtle)]'
+                    active ? 'bg-[var(--primary)] text-[var(--on-accent)]' : 'bg-[var(--bg-subtle)]'
                   }`}
                   style={{ border: '1.5px solid var(--ink)', borderRadius: 'var(--radius-sm)' }}
                 >
@@ -268,7 +268,7 @@ export function CsvChartTool({ initialFile, onClearInitialFile }: ToolComponentP
                 type="button"
                 onClick={exportSvg}
                 disabled={dataset.labels.length === 0}
-                className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer disabled:opacity-45"
+                className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer disabled:opacity-45"
                 style={{ borderRadius: 'var(--radius-sm)' }}
               >
                 <Download className="w-3.5 h-3.5" />

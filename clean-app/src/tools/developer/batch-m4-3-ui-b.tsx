@@ -390,14 +390,14 @@ export function HttpStatusReferenceTool() {
         {items.map((item) => (
           <div key={item.code} className="p-3.5 jk-surface space-y-1.5">
             <div className="flex items-center justify-between gap-2">
-              <div className="flex items-center gap-2"><span className="jk-pill bg-[var(--accent-yellow)] text-[var(--on-accent)]">{item.code}</span><span className="font-extrabold text-sm">{item.phrase}</span></div>
+              <div className="flex items-center gap-2"><span className="jk-pill bg-[var(--primary)] text-[var(--on-accent)]">{item.code}</span><span className="font-extrabold text-sm">{item.phrase}</span></div>
               <span className="font-mono-jk text-[11px] text-[var(--ink-muted)]">{item.spec}</span>
             </div>
             <p className="text-xs text-[var(--ink-muted)] leading-relaxed">{item.summary}</p>
             <div className="flex flex-wrap gap-1.5 pt-1 font-mono-jk text-[10px] font-bold">
               <span className="px-1.5 py-0.5 bg-[var(--bg-subtle)] rounded">{item.categoryName}</span>
               {item.cacheable && <span className="px-1.5 py-0.5 bg-[var(--accent-mint)] text-[var(--on-accent)] rounded">Cacheable</span>}
-              {item.retryable && <span className="px-1.5 py-0.5 bg-[var(--accent-sky)] text-[var(--on-accent)] rounded">Retryable</span>}
+              {item.retryable && <span className="px-1.5 py-0.5 bg-[var(--primary-hover)] text-[var(--on-accent)] rounded">Retryable</span>}
             </div>
           </div>
         ))}

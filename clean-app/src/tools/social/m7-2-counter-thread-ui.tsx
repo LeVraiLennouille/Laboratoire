@@ -105,7 +105,7 @@ export function SocialCharacterCounterWorkspace({
             const barColor = p.overLimit
               ? 'var(--accent-coral)'
               : p.percent >= 85
-                ? 'var(--accent-yellow)'
+                ? 'var(--primary)'
                 : 'var(--accent-mint)';
             return (
               <div key={p.id} data-platform-id={p.id} className="jk-surface p-3 space-y-2">

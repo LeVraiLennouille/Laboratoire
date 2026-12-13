@@ -177,7 +177,7 @@ export function PdfMergeTool({
           type="button"
           onClick={() => void loadSamplePair()}
           disabled={busy}
-          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
           style={{ borderRadius: 'var(--radius-sm)' }}
         >
           <Play className="w-3.5 h-3.5" aria-hidden="true" />
@@ -208,7 +208,7 @@ export function PdfMergeTool({
         <div data-testid="pdf-merge-queue" className="jk-surface divide-y-2 divide-[var(--ink)]">
           {items.map((item, idx) => (
             <div key={item.id} className="p-3 flex flex-wrap items-center gap-3">
-              <span className="jk-pill bg-[var(--accent-yellow)] text-[var(--on-accent)]">#{idx + 1}</span>
+              <span className="jk-pill bg-[var(--primary)] text-[var(--on-accent)]">#{idx + 1}</span>
               <div className="min-w-0 flex-1">
                 <div className="text-sm font-extrabold truncate">{item.name}</div>
                 <div className="font-mono-jk text-xs text-[var(--ink-muted)]">
@@ -348,7 +348,7 @@ export function PdfSplitTool({
                 type="button"
                 onClick={() => setMode(val)}
                 className={`px-3 py-1.5 text-xs font-extrabold jk-tactile-sm cursor-pointer ${
-                  mode === val ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'
+                  mode === val ? 'bg-[var(--primary)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'
                 }`}
                 style={{ borderRadius: 'var(--radius-sm)' }}
               >
@@ -404,7 +404,7 @@ export function PdfSplitTool({
                 <button
                   type="button"
                   onClick={downloadZip}
-                  className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
                   style={{ borderRadius: 'var(--radius-sm)' }}
                 >
                   <Archive className="w-3.5 h-3.5" aria-hidden="true" />
@@ -554,7 +554,7 @@ export function PdfInterleaveTool({
           type="button"
           onClick={() => void loadSamples()}
           disabled={busy}
-          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
           style={{ borderRadius: 'var(--radius-sm)' }}
         >
           <Play className="w-3.5 h-3.5" aria-hidden="true" />

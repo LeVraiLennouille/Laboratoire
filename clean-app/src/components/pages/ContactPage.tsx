@@ -17,7 +17,7 @@ export function ContactPage() {
   const cards: ContactCard[] = [
     {
       href: CONTACT_URL,
-      accentVar: 'var(--accent-yellow)',
+      accentVar: 'var(--primary)',
       icon: Mail,
       title: t('pages.contact.emailTitle'),
       desc: t('pages.contact.emailDesc'),
@@ -25,7 +25,7 @@ export function ContactPage() {
     },
     {
       href: REALS_URL,
-      accentVar: 'var(--accent-sky)',
+      accentVar: 'var(--primary-hover)',
       icon: FolderOpen,
       title: t('pages.contact.xTitle'),
       desc: t('pages.contact.xDesc'),

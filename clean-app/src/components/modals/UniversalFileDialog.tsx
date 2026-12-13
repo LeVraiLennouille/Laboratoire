@@ -99,7 +99,7 @@ export function UniversalFileDialog({
         <div
           className="flex items-center justify-between gap-3 px-5 py-3.5"
           style={{
-            backgroundColor: 'var(--accent-yellow)',
+            backgroundColor: 'var(--primary)',
             color: 'var(--on-accent)',
             borderBlockEnd: '2px solid var(--line)'
           }}

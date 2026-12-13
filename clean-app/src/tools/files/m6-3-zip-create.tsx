@@ -179,7 +179,7 @@ export function ZipCreateTool({
           <button
             type="button"
             onClick={() => existingZipRef.current?.click()}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold bg-[var(--accent-sky)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold bg-[var(--primary-hover)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             <Archive className="w-3.5 h-3.5" aria-hidden="true" />
@@ -197,7 +197,7 @@ export function ZipCreateTool({
                 .map((e) => ({ id: `${e.path}-${Math.random().toString(36).slice(2, 8)}`, path: e.path, data: e.data }))
             );
           }}
-          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
           style={{ borderRadius: 'var(--radius-sm)' }}
         >
           <Play className="w-3.5 h-3.5" aria-hidden="true" />
@@ -268,7 +268,7 @@ export function ZipCreateTool({
           <button
             type="button"
             onClick={handleAddTextEntry}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             <FilePlus2 className="w-3.5 h-3.5" aria-hidden="true" />

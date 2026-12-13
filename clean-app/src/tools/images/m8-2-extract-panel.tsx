@@ -54,7 +54,7 @@ export function M82ExtractPanel(props: {
                 onClick={() => onChange({ paletteAlgo: a.id })}
                 className={`px-2 py-1.5 text-xs font-bold jk-tactile-sm cursor-pointer ${
                   params.paletteAlgo === a.id
-                    ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]'
+                    ? 'bg-[var(--primary)] text-[var(--on-accent)]'
                     : 'bg-[var(--surface)]'
                 }`}
                 style={{ borderRadius: 'var(--radius-sm)' }}
@@ -282,7 +282,7 @@ export function M82ExtractPanel(props: {
               onClick={() => onChange({ sigInkHex: opt.val })}
               className={`px-2 py-1.5 text-xs font-bold jk-tactile-sm cursor-pointer ${
                 params.sigInkHex === opt.val
-                  ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]'
+                  ? 'bg-[var(--primary)] text-[var(--on-accent)]'
                   : 'bg-[var(--surface)]'
               }`}
               style={{ borderRadius: 'var(--radius-sm)' }}

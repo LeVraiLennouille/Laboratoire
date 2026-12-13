@@ -49,7 +49,7 @@ export function CopyDownloadBar({
 
   return (
     <div className="flex flex-wrap items-center gap-1.5">
-      <button type="button" onClick={() => void handleCopy()} disabled={!text} className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer disabled:opacity-45" style={{ borderRadius: 'var(--radius-sm)' }}>
+      <button type="button" onClick={() => void handleCopy()} disabled={!text} className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer disabled:opacity-45" style={{ borderRadius: 'var(--radius-sm)' }}>
         {copied ? <Check className="w-3.5 h-3.5" aria-hidden="true" /> : <Copy className="w-3.5 h-3.5" aria-hidden="true" />}
         <span>{copied ? 'Copied' : 'Copy'}</span>
       </button>
@@ -508,7 +508,7 @@ export function RequestGeneratorOrClientTool({ mode }: { mode: 'curl' | 'fetch' 
   return (
     <div className="max-w-7xl mx-auto space-y-4">
       {mode === 'client' && (
-        <div role="note" data-testid="http-client-cors-notice" className="p-3 bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-surface flex items-start gap-2.5 text-xs font-bold">
+        <div role="note" data-testid="http-client-cors-notice" className="p-3 bg-[var(--primary)] text-[var(--on-accent)] jk-surface flex items-start gap-2.5 text-xs font-bold">
           <ShieldAlert className="w-4 h-4 shrink-0 mt-0.5" aria-hidden="true" />
           <span>Offline &amp; CORS Notice: No network calls run on page load. Clicking <strong>Send</strong> calls browser <code>fetch()</code> directly—target APIs must allow CORS and require connectivity.</span>
         </div>

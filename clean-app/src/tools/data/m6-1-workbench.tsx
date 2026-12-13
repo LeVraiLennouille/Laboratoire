@@ -289,7 +289,7 @@ export function WorkbenchM61({ tool, initialFile, onClearInitialFile }: ToolComp
                     className={`px-2.5 py-1 text-xs font-extrabold uppercase cursor-pointer transition-colors ${
                       active
                         ? 'bg-[var(--ink)] text-[var(--surface)]'
-                        : 'bg-[var(--surface)] text-[var(--ink)] hover:bg-[var(--accent-yellow)] hover:text-[var(--on-accent)]'
+                        : 'bg-[var(--surface)] text-[var(--ink)] hover:bg-[var(--primary)] hover:text-[var(--on-accent)]'
                     }`}
                     style={{ border: 'var(--border)', borderRadius: 'var(--radius-sm)' }}
                   >
@@ -451,7 +451,7 @@ export function WorkbenchM61({ tool, initialFile, onClearInitialFile }: ToolComp
                     {csvProfile.columns.map((col) => (
                       <tr key={col.index}>
                         <td className="p-2 border border-[var(--ink)]/30 font-bold">{col.name}</td>
-                        <td className="p-2 border border-[var(--ink)]/30"><span className="px-1.5 py-0.5 bg-[var(--accent-sky)] text-[var(--on-accent)] font-bold rounded">{col.inferredType}</span></td>
+                        <td className="p-2 border border-[var(--ink)]/30"><span className="px-1.5 py-0.5 bg-[var(--primary-hover)] text-[var(--on-accent)] font-bold rounded">{col.inferredType}</span></td>
                         <td className="p-2 border border-[var(--ink)]/30 text-end">{col.nonNullCount} ({(100 - col.nullPct).toFixed(0)}%)</td>
                         <td className="p-2 border border-[var(--ink)]/30 text-end">{col.uniqueCount}</td>
                         <td className="p-2 border border-[var(--ink)]/30">

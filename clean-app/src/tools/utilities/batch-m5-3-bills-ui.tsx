@@ -239,7 +239,7 @@ export function BatchM53BillsPanel({
               type="button"
               onClick={addOption}
               disabled={unitOptions.length >= 6}
-              className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer disabled:opacity-40"
+              className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer disabled:opacity-40"
               style={{ borderRadius: 'var(--radius-sm)' }}
             >
               <Plus className="w-3.5 h-3.5" aria-hidden="true" />
@@ -283,7 +283,7 @@ export function BatchM53BillsPanel({
                 <div className="flex items-center justify-between gap-2">
                   <span className="font-extrabold text-sm truncate">{opt.name}</span>
                   {opt.isBest && (
-                    <span className="font-mono-jk text-[10px] font-extrabold uppercase px-2 py-0.5 bg-[var(--accent-yellow)] text-[var(--on-accent)] border border-[var(--line)] rounded">
+                    <span className="font-mono-jk text-[10px] font-extrabold uppercase px-2 py-0.5 bg-[var(--primary)] text-[var(--on-accent)] border border-[var(--line)] rounded">
                       Best Value
                     </span>
                   )}

@@ -135,7 +135,7 @@ export function M55DocStudio({
             data-testid="m55-download-pdf"
             disabled={generating}
             onClick={() => void handleDownloadPdf()}
-            className="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-extrabold uppercase bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer disabled:opacity-50"
+            className="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-extrabold uppercase bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer disabled:opacity-50"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             <Download className="w-4 h-4" aria-hidden="true" />
@@ -145,7 +145,7 @@ export function M55DocStudio({
             type="button"
             data-testid="m55-print-doc"
             onClick={() => window.print()}
-            className="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-extrabold uppercase bg-[var(--accent-sky)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+            className="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-extrabold uppercase bg-[var(--primary-hover)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             <Printer className="w-4 h-4" aria-hidden="true" />

@@ -245,7 +245,7 @@ export function ImageToAsciiTool({
               <button
                 type="button"
                 onClick={() => void navigator.clipboard?.writeText(ascii.text)}
-                className="px-3 py-1.5 text-xs font-bold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+                className="px-3 py-1.5 text-xs font-bold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
                 style={{ borderRadius: 'var(--radius-sm)' }}
               >
                 Copy ASCII
@@ -356,7 +356,7 @@ export function PlaceholderImageTool() {
           <button
             type="button"
             onClick={() => downloadTextFile(svg, `placeholder-${width}x${height}.svg`, 'image/svg+xml')}
-            className="px-3.5 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+            className="px-3.5 py-1.5 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             Download SVG

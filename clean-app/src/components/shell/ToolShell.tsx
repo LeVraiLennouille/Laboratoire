@@ -58,7 +58,7 @@ class ToolErrorBoundary extends Component<
           <button
             type="button"
             onClick={() => this.setState({ error: null })}
-            className="px-3 py-1.5 text-xs font-bold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+            className="px-3 py-1.5 text-xs font-bold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             Reset workspace
@@ -118,7 +118,7 @@ export function ToolTopBarHeader({ tool, onNavigate }: ToolHeaderBarProps) {
       >
         <Star
           className="w-4 h-4"
-          fill={starred ? 'var(--accent-yellow)' : 'none'}
+          fill={starred ? 'var(--primary)' : 'none'}
           aria-hidden="true"
         />
       </button>

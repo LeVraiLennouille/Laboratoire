@@ -301,7 +301,7 @@ export function PlaygroundWorkspace({
           <button
             type="button"
             onClick={handleDownload}
-            className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+            className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             <Download className="w-3.5 h-3.5" aria-hidden="true" />
@@ -404,7 +404,7 @@ export function PlaygroundWorkspace({
                         entry.level === 'error'
                           ? 'bg-[var(--accent-coral)]/20 border-[var(--accent-coral)]'
                           : entry.level === 'warn'
-                            ? 'bg-[var(--accent-yellow)]/25 border-[var(--accent-yellow)]'
+                            ? 'bg-[var(--primary)]/25 border-[var(--primary)]'
                             : 'bg-[var(--bg-subtle)] border-[var(--ink)]/20'
                       }`}
                     >

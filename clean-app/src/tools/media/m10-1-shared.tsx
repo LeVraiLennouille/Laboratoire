@@ -132,7 +132,7 @@ export function AudioInputPanel({
       }}
       style={
         dragOver
-          ? { backgroundColor: 'var(--accent-yellow)', color: 'var(--ink-on-accent)' }
+          ? { backgroundColor: 'var(--primary)', color: 'var(--ink-on-accent)' }
           : undefined
       }
     >
@@ -166,7 +166,7 @@ export function AudioInputPanel({
           <button
             type="button"
             onClick={() => void state.loadSample()}
-            className="px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-sky)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+            className="px-3 py-1.5 text-xs font-extrabold bg-[var(--primary-hover)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             {sampleLabel}
@@ -328,7 +328,7 @@ export function AudioOutputPlayer({
         <button
           type="button"
           onClick={() => triggerBlobDownload(wavBlob, filename)}
-          className="px-4 py-2 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+          className="px-4 py-2 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
           style={{ borderRadius: 'var(--radius-sm)' }}
         >
           Download WAV ({formatBytes(wavBlob.size)})

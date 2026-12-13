@@ -216,7 +216,7 @@ export function CronHelperView() {
         <ErrorBanner title="Invalid Cron Schedule" message={inspection.error ?? 'Invalid syntax'} />
       ) : (
         <>
-          <div className="p-4 jk-surface bg-[var(--accent-yellow)] text-[var(--on-accent)] space-y-2" data-testid="cron-description">
+          <div className="p-4 jk-surface bg-[var(--primary)] text-[var(--on-accent)] space-y-2" data-testid="cron-description">
             <div className="text-xs font-extrabold uppercase">Human-Readable Schedule</div>
             <div className="text-lg font-extrabold">{inspection.description}</div>
             <div className="grid grid-cols-5 gap-2 pt-1 font-mono-jk text-xs">

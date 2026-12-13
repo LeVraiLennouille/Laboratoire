@@ -427,7 +427,7 @@ export function PdfOverlayStudioTool({
                         if (btn.id !== 'highlight' && color === '#ffd84d') setColor('#111111');
                       }}
                       className={`inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-bold border-2 border-[var(--ink)] rounded cursor-pointer ${
-                        active ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]' : 'bg-[var(--bg-subtle)]'
+                        active ? 'bg-[var(--primary)] text-[var(--on-accent)]' : 'bg-[var(--bg-subtle)]'
                       }`}
                     >
                       <Icon className="w-3.5 h-3.5" />
@@ -743,7 +743,7 @@ export function PdfOverlayStudioTool({
                 <button
                   type="button"
                   onClick={() => placeTextAt(0.12, 0.22)}
-                  className="w-full py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+                  className="w-full py-1.5 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
                   style={{ borderRadius: 'var(--radius-sm)' }}
                 >
                   Add Text Box to Page
@@ -772,7 +772,7 @@ export function PdfOverlayStudioTool({
                   type="button"
                   disabled={!activeSig}
                   onClick={() => placeSignatureAt(0.28, 0.62)}
-                  className="w-full py-2 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer disabled:opacity-50"
+                  className="w-full py-2 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer disabled:opacity-50"
                   style={{ borderRadius: 'var(--radius-sm)' }}
                 >
                   Place Signature on Page {pdf.pageIndex + 1}
@@ -844,7 +844,7 @@ export function PdfOverlayStudioTool({
             {exportMessage && (
               <div
                 data-testid="pdf-editor-status"
-                className="p-2 bg-[var(--accent-yellow)] text-[var(--on-accent)] border-2 border-[var(--line)] rounded text-xs font-bold"
+                className="p-2 bg-[var(--primary)] text-[var(--on-accent)] border-2 border-[var(--line)] rounded text-xs font-bold"
               >
                 {exportMessage}
               </div>

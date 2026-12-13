@@ -153,7 +153,7 @@ function PdfBoxEdgesTool({ mode, ...props }: ToolProps & { mode: 'crop' | 'margi
                   type="button"
                   onClick={() => setUnit(u)}
                   className={`px-2.5 py-1 text-xs font-extrabold uppercase jk-tactile-sm cursor-pointer ${
-                    unit === u ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'
+                    unit === u ? 'bg-[var(--primary)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'
                   }`}
                   style={btnStyle}
                 >
@@ -253,7 +253,7 @@ export function PdfResizeTool(props: ToolProps) {
                 type="button"
                 onClick={() => { setPreset(p); state.setOutput(null); }}
                 className={`px-3 py-1.5 text-xs font-extrabold jk-tactile-sm cursor-pointer ${
-                  preset === p ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'
+                  preset === p ? 'bg-[var(--primary)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'
                 }`}
                 style={btnStyle}
               >
@@ -341,7 +341,7 @@ export function PdfNUpTool(props: ToolProps) {
                 type="button"
                 onClick={() => { setNUp(n); state.setOutput(null); }}
                 className={`px-3 py-1.5 text-xs font-extrabold jk-tactile-sm cursor-pointer ${
-                  nUp === n ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'
+                  nUp === n ? 'bg-[var(--primary)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'
                 }`}
                 style={btnStyle}
               >
@@ -429,7 +429,7 @@ export function PdfBookletTool(props: ToolProps) {
                 type="button"
                 onClick={() => setSheetPreset(preset)}
                 className={`px-3 py-1.5 text-xs font-extrabold jk-tactile-sm cursor-pointer ${
-                  sheetPreset === preset ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'
+                  sheetPreset === preset ? 'bg-[var(--primary)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'
                 }`}
                 style={btnStyle}
               >
@@ -510,7 +510,7 @@ export function PdfFlattenTool(props: ToolProps) {
                 type="button"
                 onClick={() => { setMode(val); state.setOutput(null); }}
                 className={`px-3 py-1.5 text-xs font-extrabold jk-tactile-sm cursor-pointer ${
-                  mode === val ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'
+                  mode === val ? 'bg-[var(--primary)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'
                 }`}
                 style={btnStyle}
               >

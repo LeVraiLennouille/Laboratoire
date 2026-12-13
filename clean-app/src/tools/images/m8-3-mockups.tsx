@@ -150,7 +150,7 @@ export function MockupStudioTool({
                         type="button"
                         onClick={() => setOpts({ ...opts, theme: t })}
                         className={`px-2.5 py-1 font-bold uppercase cursor-pointer ${
-                          opts.theme === t ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]' : 'bg-[var(--bg-subtle)]'
+                          opts.theme === t ? 'bg-[var(--primary)] text-[var(--on-accent)]' : 'bg-[var(--bg-subtle)]'
                         }`}
                         style={{ border: 'var(--border)', borderRadius: 'var(--radius-sm)' }}
                       >

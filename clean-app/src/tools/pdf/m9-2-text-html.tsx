@@ -100,7 +100,7 @@ function PdfTextHtmlTool({
               <button
                 type="button"
                 onClick={() => void handleCopy()}
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-sky)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--primary-hover)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
                 style={{ borderRadius: 'var(--radius-sm)' }}
               >
                 {copied ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
@@ -168,7 +168,7 @@ function PdfTextHtmlTool({
               type="button"
               onClick={() => void handleRerun()}
               disabled={source.loading}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
               style={{ borderRadius: 'var(--radius-sm)' }}
             >
               {mode === 'html' ? <FileCode2 className="w-3.5 h-3.5" /> : <FileText className="w-3.5 h-3.5" />}
@@ -189,7 +189,7 @@ function PdfTextHtmlTool({
                       type="button"
                       onClick={() => setViewMode(m)}
                       className={`px-3 py-1 text-xs font-extrabold cursor-pointer ${
-                        viewMode === m ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'
+                        viewMode === m ? 'bg-[var(--primary)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'
                       }`}
                     >
                       {mode === 'html'

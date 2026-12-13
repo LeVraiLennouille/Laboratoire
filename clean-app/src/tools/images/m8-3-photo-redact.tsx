@@ -230,7 +230,7 @@ export function PhotoEditorTool({
                   type="button"
                   onClick={() => setMode(tab)}
                   className={`py-1.5 text-xs font-extrabold uppercase cursor-pointer ${
-                    mode === tab ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]' : 'bg-[var(--bg-subtle)]'
+                    mode === tab ? 'bg-[var(--primary)] text-[var(--on-accent)]' : 'bg-[var(--bg-subtle)]'
                   }`}
                   style={{ border: 'var(--border)', borderRadius: 'var(--radius-sm)' }}
                 >

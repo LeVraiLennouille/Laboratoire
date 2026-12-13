@@ -96,7 +96,7 @@ function BorderRadiusPanel() {
             data-testid="border-radius-preview"
             className="w-48 h-48 grid place-items-center font-extrabold text-sm text-[var(--on-accent)]"
             style={{
-              background: 'linear-gradient(135deg, var(--accent-yellow), var(--accent-pink))',
+              background: 'linear-gradient(135deg, var(--primary), var(--accent-pink))',
               border: '3px solid var(--line)',
               borderRadius: result.value
             }}
@@ -541,7 +541,7 @@ function BlobGeneratorPanel() {
             <button
               type="button"
               onClick={() => setSeed((s) => s + 17)}
-              className="px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+              className="px-3 py-1.5 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
               style={{ borderRadius: 'var(--radius-sm)' }}
             >
               Randomize Shape

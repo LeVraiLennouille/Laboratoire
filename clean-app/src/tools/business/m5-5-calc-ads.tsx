@@ -171,7 +171,7 @@ export function M55CalcAdsPanel({
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
           <MetricCard
             primary
-            accent="var(--accent-yellow)"
+            accent="var(--primary)"
             label="Conversion Rate"
             value={`${fmtNum(cvRes.ratePct)}%`}
             sub={`1 conversion per ${fmtNum(cvRes.visitorsPerConversion, 1)} visitors`}
@@ -210,7 +210,7 @@ export function M55CalcAdsPanel({
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
           <MetricCard
             primary
-            accent="var(--accent-yellow)"
+            accent="var(--primary)"
             label="Cost Per Click (CPC)"
             value={formatMoney(cpcRes.cpc, currencySymbol)}
             sub={`${fmtNum(cpcRes.clicksPer100, 1)} clicks per ${currencySymbol}100`}
@@ -273,7 +273,7 @@ export function M55CalcAdsPanel({
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
           <MetricCard
             primary
-            accent="var(--accent-yellow)"
+            accent="var(--primary)"
             label={cpmSolve === 'cpm' ? 'Calculated CPM' : cpmSolve === 'cost' ? 'Total Ad Spend' : 'Estimated Impressions'}
             value={
               cpmSolve === 'cpm'
@@ -316,7 +316,7 @@ export function M55CalcAdsPanel({
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
           <MetricCard
             primary
-            accent="var(--accent-yellow)"
+            accent="var(--primary)"
             label="Click-Through Rate (CTR)"
             value={`${fmtNum(ctrRes.ctrPct)}%`}
             sub={`${fmtInt(ctrClicks)} clicks / ${fmtInt(ctrImp)} views`}
@@ -352,7 +352,7 @@ export function M55CalcAdsPanel({
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
         <MetricCard
           primary
-          accent="var(--accent-yellow)"
+          accent="var(--primary)"
           label="Return on Ad Spend (ROAS)"
           value={`${fmtNum(roasRes.roasRatio)}x`}
           sub={`${fmtNum(roasRes.roasPct)}% · ACoS ${fmtNum(roasRes.acosPct)}%`}

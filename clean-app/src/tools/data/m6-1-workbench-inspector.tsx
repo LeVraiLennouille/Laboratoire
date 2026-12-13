@@ -192,7 +192,7 @@ export function WorkbenchInspector(props: WorkbenchInspectorProps) {
               <button
                 type="button"
                 onClick={() => onApplyCsvAction('rfc')}
-                className="py-1.5 px-2 text-xs font-extrabold bg-[var(--accent-sky)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+                className="py-1.5 px-2 text-xs font-extrabold bg-[var(--primary-hover)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
                 style={{ borderRadius: 'var(--radius-sm)' }}
               >
                 Normalize
@@ -249,7 +249,7 @@ export function WorkbenchInspector(props: WorkbenchInspectorProps) {
               <button
                 type="button"
                 onClick={() => onApplyJsonFormat('min', sortKeys)}
-                className="py-1.5 px-2 text-xs font-extrabold bg-[var(--accent-sky)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+                className="py-1.5 px-2 text-xs font-extrabold bg-[var(--primary-hover)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
                 style={{ borderRadius: 'var(--radius-sm)' }}
               >
                 Minify
@@ -263,7 +263,7 @@ export function WorkbenchInspector(props: WorkbenchInspectorProps) {
             type="button"
             onClick={onCopy}
             disabled={!canExport}
-            className="inline-flex items-center justify-center gap-1 py-1.5 px-2 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer disabled:opacity-45"
+            className="inline-flex items-center justify-center gap-1 py-1.5 px-2 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer disabled:opacity-45"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             {copied ? <Check className="w-3.5 h-3.5" aria-hidden="true" /> : <Copy className="w-3.5 h-3.5" aria-hidden="true" />}

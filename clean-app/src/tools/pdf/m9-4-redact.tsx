@@ -318,7 +318,7 @@ export function PdfRedactTool({
                   type="button"
                   disabled={busy || !searchQuery.trim()}
                   onClick={() => void handleFindAndMark()}
-                  className="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer shrink-0 disabled:opacity-50"
+                  className="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer shrink-0 disabled:opacity-50"
                   style={{ borderRadius: 'var(--radius-sm)' }}
                 >
                   <Search className="w-3.5 h-3.5" />
@@ -460,7 +460,7 @@ export function PdfRedactTool({
             {verificationMsg && (
               <div
                 data-testid="pdf-redact-status"
-                className="p-2.5 bg-[var(--accent-yellow)] text-[var(--on-accent)] border-2 border-[var(--line)] rounded text-xs font-bold flex items-start gap-2"
+                className="p-2.5 bg-[var(--primary)] text-[var(--on-accent)] border-2 border-[var(--line)] rounded text-xs font-bold flex items-start gap-2"
               >
                 <ShieldCheck className="w-4 h-4 shrink-0 mt-0.5" />
                 <span>{verificationMsg}</span>

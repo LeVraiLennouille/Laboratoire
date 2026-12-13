@@ -386,7 +386,7 @@ export function ScreenRecorderTool() {
         <FormatBitrateSelects disabled={session.recState !== 'idle'} format={format} onFormat={setFormat} kbps={kbps} onKbps={setKbps} />
         <div className="ms-auto flex flex-wrap items-center gap-2">
           {session.recState === 'idle' ? (
-            <button type="button" disabled={!caps.hasGetDisplayMedia || !caps.hasMediaRecorder} onClick={() => void startRecording()} className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm rounded cursor-pointer disabled:opacity-50">
+            <button type="button" disabled={!caps.hasGetDisplayMedia || !caps.hasMediaRecorder} onClick={() => void startRecording()} className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm rounded cursor-pointer disabled:opacity-50">
               <Monitor className="w-3.5 h-3.5" aria-hidden="true" />
               <span>Start Screen Recording</span>
             </button>
@@ -396,7 +396,7 @@ export function ScreenRecorderTool() {
         </div>
       </div>
       {error && <div className="p-3 bg-[var(--accent-coral)] text-[var(--on-accent)] font-bold text-xs rounded border-2 border-[var(--line)]">{error}</div>}
-      {notice && <div className="p-3 bg-[var(--accent-yellow)] text-[var(--on-accent)] font-bold text-xs rounded border-2 border-[var(--line)]">{notice}</div>}
+      {notice && <div className="p-3 bg-[var(--primary)] text-[var(--on-accent)] font-bold text-xs rounded border-2 border-[var(--line)]">{notice}</div>}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
         <div className="jk-surface p-4 space-y-2">
           <div className="font-mono-jk text-xs font-bold uppercase">Live Screen Preview</div>
@@ -493,12 +493,12 @@ export function WebcamPhotoTool() {
         <label className="inline-flex items-center gap-1.5 text-xs font-bold"><span>Format:</span><select value={format} onChange={(e) => setFormat(e.target.value as 'png' | 'jpg')} className="jk-select py-1 text-xs"><option value="png">PNG</option><option value="jpg">JPEG</option></select></label>
         <div className="ms-auto flex flex-wrap gap-2">
           {!cam.active ? (
-            <button type="button" disabled={!caps.hasGetUserMedia} onClick={() => void cam.start(false)} className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-extrabold bg-[var(--accent-sky)] text-[var(--on-accent)] jk-tactile-sm rounded cursor-pointer disabled:opacity-50">
+            <button type="button" disabled={!caps.hasGetUserMedia} onClick={() => void cam.start(false)} className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-extrabold bg-[var(--primary-hover)] text-[var(--on-accent)] jk-tactile-sm rounded cursor-pointer disabled:opacity-50">
               <Camera className="w-3.5 h-3.5" aria-hidden="true" /><span>Start Camera</span>
             </button>
           ) : (
             <>
-              <button type="button" onClick={handleCaptureClick} disabled={countdownLeft !== null} className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm rounded cursor-pointer disabled:opacity-50">
+              <button type="button" onClick={handleCaptureClick} disabled={countdownLeft !== null} className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm rounded cursor-pointer disabled:opacity-50">
                 <Camera className="w-3.5 h-3.5" aria-hidden="true" /><span>{countdownLeft !== null ? `Capturing in ${countdownLeft}...` : 'Take Photo'}</span>
               </button>
               <button type="button" onClick={stopAll} className="px-3 py-2 text-xs font-bold bg-[var(--surface)] jk-tactile-sm rounded cursor-pointer">Stop Camera</button>
@@ -509,7 +509,7 @@ export function WebcamPhotoTool() {
       {cam.error && <div className="p-3 bg-[var(--accent-coral)] text-[var(--on-accent)] font-bold text-xs rounded border-2 border-[var(--line)]">{cam.error}</div>}
       <div className="jk-surface p-4 flex flex-col items-center justify-center">
         <video ref={cam.videoRef} muted autoPlay playsInline className="w-full max-w-2xl aspect-video rounded border-2 border-[var(--ink)] bg-black object-cover" style={{ transform: mirror ? 'scaleX(-1)' : undefined, filter: PHOTO_FILTERS[filter].css }} />
-        {countdownLeft !== null && <div className="mt-2 px-4 py-1 font-mono-jk text-lg font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] rounded border-2 border-[var(--line)]">{countdownLeft}</div>}
+        {countdownLeft !== null && <div className="mt-2 px-4 py-1 font-mono-jk text-lg font-extrabold bg-[var(--primary)] text-[var(--on-accent)] rounded border-2 border-[var(--line)]">{countdownLeft}</div>}
       </div>
       {photos.length > 0 && (
         <div className="p-4 jk-surface space-y-3">
@@ -524,7 +524,7 @@ export function WebcamPhotoTool() {
               <div key={p.id} className="p-2.5 bg-[var(--bg-subtle)] rounded border border-[var(--ink)] space-y-2">
                 <img src={p.dataUrl} alt={p.filename} className="w-full aspect-video object-cover rounded border border-[var(--ink)]" />
                 <div className="flex items-center gap-1.5">
-                  <button type="button" onClick={() => triggerDownloadBytes(p.bytes, p.filename, p.mime)} className="flex-1 inline-flex items-center justify-center gap-1 px-2 py-1 text-[11px] font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm rounded cursor-pointer">
+                  <button type="button" onClick={() => triggerDownloadBytes(p.bytes, p.filename, p.mime)} className="flex-1 inline-flex items-center justify-center gap-1 px-2 py-1 text-[11px] font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm rounded cursor-pointer">
                     <Download className="w-3 h-3" /><span>{formatBytes(p.bytes.length)}</span>
                   </button>
                   <button type="button" aria-label="Delete photo" onClick={() => setPhotos((prev) => prev.filter((x) => x.id !== p.id))} className="p-1 bg-[var(--accent-coral)] text-[var(--on-accent)] jk-tactile-sm rounded cursor-pointer">
@@ -569,12 +569,12 @@ export function WebcamRecorderTool() {
         <FormatBitrateSelects disabled={session.recState !== 'idle'} format={format} onFormat={setFormat} kbps={kbps} onKbps={setKbps} />
         <div className="ms-auto flex flex-wrap items-center gap-2">
           {!cam.active ? (
-            <button type="button" disabled={!caps.hasGetUserMedia || !caps.hasMediaRecorder} onClick={() => void cam.start(includeMic)} className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-extrabold bg-[var(--accent-sky)] text-[var(--on-accent)] jk-tactile-sm rounded cursor-pointer disabled:opacity-50">
+            <button type="button" disabled={!caps.hasGetUserMedia || !caps.hasMediaRecorder} onClick={() => void cam.start(includeMic)} className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-extrabold bg-[var(--primary-hover)] text-[var(--on-accent)] jk-tactile-sm rounded cursor-pointer disabled:opacity-50">
               <Video className="w-3.5 h-3.5" aria-hidden="true" /><span>Enable Camera</span>
             </button>
           ) : session.recState === 'idle' ? (
             <>
-              <button type="button" onClick={() => cam.streamRef.current && session.start(cam.streamRef.current, format, kbps)} className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm rounded cursor-pointer">
+              <button type="button" onClick={() => cam.streamRef.current && session.start(cam.streamRef.current, format, kbps)} className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm rounded cursor-pointer">
                 <Video className="w-3.5 h-3.5" aria-hidden="true" /><span>Start Recording</span>
               </button>
               <button type="button" onClick={stopCamera} className="px-3 py-2 text-xs font-bold bg-[var(--surface)] jk-tactile-sm rounded cursor-pointer">Stop Camera</button>

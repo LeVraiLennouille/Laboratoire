@@ -233,7 +233,7 @@ export function DecryptTextView({ initialFile, onClearInitialFile }: ToolCompone
         <ActionBtn
           onClick={() => void handleDecrypt()}
           disabled={busy || !password || !ciphertext.trim()}
-          bg="bg-[var(--accent-yellow)]"
+          bg="bg-[var(--primary)]"
         >
           <Unlock className="w-3.5 h-3.5" aria-hidden="true" />
           <span>{busy ? 'Decrypting…' : 'Decrypt Text'}</span>
@@ -368,7 +368,7 @@ export function EncryptFileView({ initialFile, onClearInitialFile }: ToolCompone
 
       <div className="p-4 jk-surface space-y-3">
         <div className="flex flex-wrap items-center gap-3">
-          <ActionBtn onClick={() => fileRef.current?.click()} bg="bg-[var(--accent-yellow)]">
+          <ActionBtn onClick={() => fileRef.current?.click()} bg="bg-[var(--primary)]">
             <FileUp className="w-3.5 h-3.5" aria-hidden="true" />
             <span>Choose File</span>
           </ActionBtn>
@@ -491,7 +491,7 @@ export function DecryptFileView({ initialFile, onClearInitialFile }: ToolCompone
 
       <div className="p-4 jk-surface space-y-3">
         <div className="flex flex-wrap items-center gap-3">
-          <ActionBtn onClick={() => fileRef.current?.click()} bg="bg-[var(--accent-yellow)]">
+          <ActionBtn onClick={() => fileRef.current?.click()} bg="bg-[var(--primary)]">
             <FileUp className="w-3.5 h-3.5" aria-hidden="true" />
             <span>Open .jkenc File</span>
           </ActionBtn>

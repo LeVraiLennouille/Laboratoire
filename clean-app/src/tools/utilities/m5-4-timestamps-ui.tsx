@@ -272,7 +272,7 @@ export function M54TimestampsUi({
             </div>
           </div>
 
-          <div data-testid="m54-primary-output" className="p-5 jk-surface bg-[var(--accent-yellow)] text-[var(--on-accent)]">
+          <div data-testid="m54-primary-output" className="p-5 jk-surface bg-[var(--primary)] text-[var(--on-accent)]">
             <div className="font-mono-jk text-xs font-extrabold uppercase">Relative Phrase</div>
             <div className="text-2xl sm:text-3xl font-extrabold font-mono-jk mt-1">
               {relState?.res ? relState.res.primary : '—'}

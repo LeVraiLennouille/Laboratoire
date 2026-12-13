@@ -132,7 +132,7 @@ export function DocxToPdfTool({
           type="button"
           onClick={loadSample}
           disabled={busy}
-          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
           style={{ borderRadius: 'var(--radius-sm)' }}
         >
           <Play className="w-3.5 h-3.5" aria-hidden="true" />
@@ -152,7 +152,7 @@ export function DocxToPdfTool({
                   setCopiedHtml(true);
                   setTimeout(() => setCopiedHtml(false), 1800);
                 }}
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-sky)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--primary-hover)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
                 style={{ borderRadius: 'var(--radius-sm)' }}
               >
                 {copiedHtml ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
@@ -208,7 +208,7 @@ export function DocxToPdfTool({
             </label>
 
             {warnings.length > 0 && (
-              <span className="jk-pill bg-[var(--accent-yellow)] text-[var(--on-accent)]">
+              <span className="jk-pill bg-[var(--primary)] text-[var(--on-accent)]">
                 {warnings.length} Mammoth warning(s)
               </span>
             )}
@@ -338,7 +338,7 @@ export function PptxToPdfTool({
           type="button"
           onClick={loadSample}
           disabled={busy}
-          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
           style={{ borderRadius: 'var(--radius-sm)' }}
         >
           <Play className="w-3.5 h-3.5" aria-hidden="true" />

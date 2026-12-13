@@ -189,7 +189,7 @@ export function PdfRenderImagesTool({
                 <button
                   type="button"
                   onClick={() => downloadPdfBytes(pages[0].fileName, pages[0].bytes, pages[0].mime)}
-                  className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-sky)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--primary-hover)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
                   style={{ borderRadius: 'var(--radius-sm)' }}
                 >
                   <Download className="w-3.5 h-3.5" aria-hidden="true" />
@@ -300,7 +300,7 @@ export function PdfRenderImagesTool({
               type="button"
               onClick={() => void handleRerender()}
               disabled={source.loading}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer disabled:opacity-60"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer disabled:opacity-60"
               style={{ borderRadius: 'var(--radius-sm)' }}
             >
               {mode === 'screenshot' ? <Camera className="w-3.5 h-3.5" /> : <RefreshCw className="w-3.5 h-3.5" />}
@@ -472,7 +472,7 @@ export function PdfExtractImagesTool({
               type="button"
               onClick={() => void handleRerun()}
               disabled={source.loading}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
               style={{ borderRadius: 'var(--radius-sm)' }}
             >
               <ImageIcon className="w-3.5 h-3.5" />
@@ -497,7 +497,7 @@ export function PdfExtractImagesTool({
                 <div key={img.id} className="p-3 jk-surface space-y-2.5 flex flex-col">
                   <div className="flex items-center justify-between gap-2 font-mono-jk text-xs">
                     <span className="font-extrabold">Page {img.pageNumber}</span>
-                    <span className="jk-pill bg-[var(--accent-yellow)] text-[var(--on-accent)] py-0.5 px-1.5 text-[10px]">
+                    <span className="jk-pill bg-[var(--primary)] text-[var(--on-accent)] py-0.5 px-1.5 text-[10px]">
                       {img.source}
                     </span>
                   </div>

@@ -99,7 +99,7 @@ export function TotpGeneratorView() {
           </label>
           <ActionBtn
             onClick={() => setSecret(generateTotpSecret(20))}
-            bg="bg-[var(--accent-yellow)]"
+            bg="bg-[var(--primary)]"
           >
             <RefreshCw className="w-3.5 h-3.5" aria-hidden="true" />
             <span>New Secret</span>
@@ -192,7 +192,7 @@ export function TotpGeneratorView() {
 
             <div className="w-full h-3 bg-[var(--bg-subtle)] overflow-hidden" style={{ border: 'var(--border)', borderRadius: 'var(--radius-sm)' }}>
               <div
-                className="h-full bg-[var(--accent-yellow)] transition-[width] duration-300 ease-linear"
+                className="h-full bg-[var(--primary)] transition-[width] duration-300 ease-linear"
                 style={{ width: `${progressPct}%` }}
               />
             </div>

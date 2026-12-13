@@ -22,7 +22,7 @@ export function CareerSponsorsPage() {
       <section
         className="p-6 jk-surface-lg space-y-4"
         style={{
-          backgroundColor: 'var(--accent-yellow)',
+          backgroundColor: 'var(--primary)',
           color: 'var(--on-accent)',
           border: '2px solid var(--line)'
         }}

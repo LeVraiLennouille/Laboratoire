@@ -90,7 +90,7 @@ export function FileHashView({ initialFile, onClearInitialFile }: ToolComponentP
 
       <div className="p-3 sm:p-4 jk-surface space-y-3">
         <div className="flex flex-wrap items-center gap-2.5">
-          <ActionBtn onClick={() => fileRef.current?.click()} bg="bg-[var(--accent-yellow)]">
+          <ActionBtn onClick={() => fileRef.current?.click()} bg="bg-[var(--primary)]">
             <FileUp className="w-3.5 h-3.5" aria-hidden="true" />
             <span>Select Local File</span>
           </ActionBtn>

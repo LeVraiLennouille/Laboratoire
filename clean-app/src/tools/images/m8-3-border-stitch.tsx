@@ -210,7 +210,7 @@ export function ImageWatermarkTool({
                   type="button"
                   onClick={() => setMode(m)}
                   className={`py-1.5 font-bold uppercase cursor-pointer ${
-                    mode === m ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]' : 'bg-[var(--bg-subtle)]'
+                    mode === m ? 'bg-[var(--primary)] text-[var(--on-accent)]' : 'bg-[var(--bg-subtle)]'
                   }`}
                   style={{ border: 'var(--border)', borderRadius: 'var(--radius-sm)' }}
                 >
@@ -366,7 +366,7 @@ export function MultiImageStitchTool({
     <div className="space-y-4">
       <div className="flex flex-wrap items-center justify-between gap-2 p-3 bg-[var(--surface)] jk-surface">
         <div className="flex flex-wrap items-center gap-2">
-          <label className="px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
+          <label className="px-3 py-1.5 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
             Add Images
             <input
               type="file"
@@ -415,7 +415,7 @@ export function MultiImageStitchTool({
           <button
             type="button"
             onClick={() => void loadSampleSet()}
-            className="px-4 py-2 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+            className="px-4 py-2 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             Load Sample Images
@@ -435,7 +435,7 @@ export function MultiImageStitchTool({
                   type="button"
                   onClick={() => setDirection(dir)}
                   className={`py-1.5 font-bold uppercase cursor-pointer ${
-                    direction === dir ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]' : 'bg-[var(--bg-subtle)]'
+                    direction === dir ? 'bg-[var(--primary)] text-[var(--on-accent)]' : 'bg-[var(--bg-subtle)]'
                   }`}
                   style={{ border: 'var(--border)', borderRadius: 'var(--radius-sm)' }}
                 >

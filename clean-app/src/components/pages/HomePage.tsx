@@ -292,7 +292,7 @@ export function HomePage({
                       >
                         <Star
                           className="w-4 h-4"
-                          fill={starred ? 'var(--accent-yellow)' : 'none'}
+                          fill={starred ? 'var(--primary)' : 'none'}
                           aria-hidden="true"
                         />
                       </button>

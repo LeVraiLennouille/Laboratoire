@@ -16,7 +16,7 @@ import { AudioOutputPlayer } from './m10-1-shared';
 
 const RADIUS_SM = { borderRadius: 'var(--radius-sm)' } as const;
 
-function ActionBtn({ onClick, tone = 'var(--accent-sky)', children }: { onClick: () => void; tone?: string; children: ReactNode }) {
+function ActionBtn({ onClick, tone = 'var(--primary-hover)', children }: { onClick: () => void; tone?: string; children: ReactNode }) {
   return (
     <button type="button" onClick={onClick} className="px-4 py-2 text-xs font-extrabold text-[var(--on-accent)] jk-tactile-sm cursor-pointer" style={{ ...RADIUS_SM, backgroundColor: tone }}>
       {children}
@@ -251,7 +251,7 @@ export function DtmfGeneratorTool() {
           {KEYPAD_KEYS.map((key) => {
             const pair = DTMF_FREQUENCIES[key];
             return (
-              <button key={key} type="button" onClick={() => triggerKey(key)} className="py-2.5 px-2 bg-[var(--bg-subtle)] hover:bg-[var(--accent-yellow)] hover:text-[var(--on-accent)] jk-tactile-sm cursor-pointer text-center" style={RADIUS_SM}>
+              <button key={key} type="button" onClick={() => triggerKey(key)} className="py-2.5 px-2 bg-[var(--bg-subtle)] hover:bg-[var(--primary)] hover:text-[var(--on-accent)] jk-tactile-sm cursor-pointer text-center" style={RADIUS_SM}>
                 <div className="text-base font-extrabold font-mono-jk">{key}</div>
                 <div className="text-[10px] font-mono-jk text-[var(--ink-muted)]">{pair[0]}+{pair[1]}</div>
               </button>
@@ -459,7 +459,7 @@ export function MetronomeTool() {
             <span className="text-3xl font-extrabold font-mono-jk">{bpm} BPM</span>
             <div className="flex items-center gap-2" data-testid="metronome-beats">
               {Array.from({ length: beatsPerBar }, (_, idx) => (
-                <span key={idx} className="w-5 h-5 inline-block" style={{ border: 'var(--border)', borderRadius: '999px', backgroundColor: activeBeat === idx ? (idx === 0 ? 'var(--accent-coral)' : 'var(--accent-yellow)') : 'var(--bg-subtle)' }} />
+                <span key={idx} className="w-5 h-5 inline-block" style={{ border: 'var(--border)', borderRadius: '999px', backgroundColor: activeBeat === idx ? (idx === 0 ? 'var(--accent-coral)' : 'var(--primary)') : 'var(--bg-subtle)' }} />
               ))}
             </div>
           </div>

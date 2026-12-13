@@ -320,7 +320,7 @@ export function M54TimersUi({
           <div
             data-testid="m54-primary-output"
             className={`p-6 jk-surface text-center ${
-              timerFinished ? 'bg-[var(--accent-coral)] text-[var(--on-accent)]' : 'bg-[var(--accent-yellow)] text-[var(--on-accent)]'
+              timerFinished ? 'bg-[var(--accent-coral)] text-[var(--on-accent)]' : 'bg-[var(--primary)] text-[var(--on-accent)]'
             }`}
           >
             <div className="font-mono-jk text-5xl sm:text-6xl font-extrabold tracking-tight">
@@ -394,7 +394,7 @@ export function M54TimersUi({
               { label: 'Minutes', value: countdownBreakdown.minutes },
               { label: 'Seconds', value: countdownBreakdown.seconds }
             ].map((b) => (
-              <div key={b.label} className="p-4 jk-surface bg-[var(--accent-yellow)] text-[var(--on-accent)] text-center">
+              <div key={b.label} className="p-4 jk-surface bg-[var(--primary)] text-[var(--on-accent)] text-center">
                 <div className="font-mono-jk text-3xl sm:text-4xl font-extrabold">
                   {String(b.value).padStart(2, '0')}
                 </div>
@@ -407,7 +407,7 @@ export function M54TimersUi({
 
       {mode === 'stopwatch' && (
         <div className="p-5 jk-surface space-y-4">
-          <div data-testid="m54-primary-output" className="p-6 jk-surface bg-[var(--accent-yellow)] text-[var(--on-accent)] text-center">
+          <div data-testid="m54-primary-output" className="p-6 jk-surface bg-[var(--primary)] text-[var(--on-accent)] text-center">
             <div className="font-mono-jk text-5xl sm:text-6xl font-extrabold tracking-tight">
               {formatStopwatchMs(swElapsedMs)}
             </div>
@@ -427,7 +427,7 @@ export function M54TimersUi({
               type="button"
               onClick={recordLap}
               disabled={swElapsedMs === 0 && !swRunning}
-              className="inline-flex items-center gap-1.5 px-4 py-2 text-sm font-extrabold bg-[var(--accent-sky)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer disabled:opacity-45"
+              className="inline-flex items-center gap-1.5 px-4 py-2 text-sm font-extrabold bg-[var(--primary-hover)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer disabled:opacity-45"
               style={{ borderRadius: 'var(--radius-sm)' }}
             >
               <Flag className="w-4 h-4" />
@@ -516,7 +516,7 @@ export function M54TimersUi({
             ))}
           </div>
 
-          <div data-testid="m54-primary-output" className="p-6 jk-surface bg-[var(--accent-yellow)] text-[var(--on-accent)] text-center">
+          <div data-testid="m54-primary-output" className="p-6 jk-surface bg-[var(--primary)] text-[var(--on-accent)] text-center">
             <div className="font-mono-jk text-xs font-extrabold uppercase">
               {pomoPhase.replace('-', ' ')} · Completed Cycles: {pomoCompletedCycles}
             </div>

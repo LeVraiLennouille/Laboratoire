@@ -97,7 +97,7 @@ export function CopyButton({
       type="button"
       onClick={() => void handleCopy()}
       disabled={!text}
-      className={`inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer disabled:opacity-45 ${className}`}
+      className={`inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer disabled:opacity-45 ${className}`}
       style={SM_RADIUS}
     >
       {copied ? (
@@ -179,7 +179,7 @@ export function ErrorBanner({ title = 'Error', message }: { title?: string; mess
 export function NoticeBanner({
   title = 'Notice',
   message,
-  bg = 'bg-[var(--accent-yellow)]'
+  bg = 'bg-[var(--primary)]'
 }: {
   title?: string;
   message: string;
@@ -242,7 +242,7 @@ export function EntropyMeter({ report }: { report: EntropyReport }) {
     report.strength === 'Maximum' || report.strength === 'Very Strong'
       ? 'bg-[var(--accent-mint)]'
       : report.strength === 'Strong'
-        ? 'bg-[var(--accent-yellow)]'
+        ? 'bg-[var(--primary)]'
         : report.strength === 'Fair'
           ? 'bg-[var(--accent-orange)]'
           : 'bg-[var(--accent-coral)]';

@@ -60,7 +60,7 @@ export function SettingsPage({ onOpenSupportDialog }: SettingsPageProps) {
                 className="flex items-center justify-center gap-2 px-3 py-2.5 text-sm font-extrabold jk-tactile-sm cursor-pointer"
                 style={{
                   borderRadius: 'var(--radius-sm)',
-                  backgroundColor: active ? 'var(--accent-yellow)' : 'var(--bg-subtle)',
+                  backgroundColor: active ? 'var(--primary)' : 'var(--bg-subtle)',
                   color: active ? '#111111' : 'var(--ink)',
                   border: active ? '2px solid var(--line)' : 'var(--border)'
                 }}
@@ -96,7 +96,7 @@ export function SettingsPage({ onOpenSupportDialog }: SettingsPageProps) {
               resetSupportDismissed();
               onOpenSupportDialog();
             }}
-            className="px-3.5 py-2 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+            className="px-3.5 py-2 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
             style={{ border: '2px solid var(--line)', borderRadius: 'var(--radius-sm)' }}
           >
             {t('pages.settings.supportResetBtn')}

@@ -172,7 +172,7 @@ export function M54TimezonesUi({
             </div>
           </div>
 
-          <div data-testid="m54-primary-output" className="p-5 jk-surface bg-[var(--accent-yellow)] text-[var(--on-accent)]">
+          <div data-testid="m54-primary-output" className="p-5 jk-surface bg-[var(--primary)] text-[var(--on-accent)]">
             <div className="font-mono-jk text-xs font-extrabold uppercase">Total Time</div>
             <div className="text-3xl font-extrabold font-mono-jk mt-1">
               {timeCalcState?.res ? timeCalcState.res.formattedHms : '—'}
@@ -217,7 +217,7 @@ export function M54TimezonesUi({
             </div>
           </div>
 
-          <div data-testid="m54-primary-output" className="p-5 jk-surface bg-[var(--accent-yellow)] text-[var(--on-accent)]">
+          <div data-testid="m54-primary-output" className="p-5 jk-surface bg-[var(--primary)] text-[var(--on-accent)]">
             <div className="font-mono-jk text-xs font-extrabold uppercase">Elapsed Duration</div>
             <div className="text-2xl sm:text-3xl font-extrabold font-mono-jk mt-1">
               {durState?.res
@@ -284,7 +284,7 @@ export function M54TimezonesUi({
                   setToTz(fromTz);
                 }}
                 aria-label="Swap time zones"
-                className="px-3 py-2.5 bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer inline-flex items-center justify-center"
+                className="px-3 py-2.5 bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer inline-flex items-center justify-center"
                 style={{ borderRadius: 'var(--radius-sm)' }}
               >
                 <ArrowLeftRight className="w-4 h-4" aria-hidden="true" />
@@ -310,7 +310,7 @@ export function M54TimezonesUi({
             </div>
           </div>
 
-          <div data-testid="m54-primary-output" className="p-5 jk-surface bg-[var(--accent-yellow)] text-[var(--on-accent)]">
+          <div data-testid="m54-primary-output" className="p-5 jk-surface bg-[var(--primary)] text-[var(--on-accent)]">
             <div className="font-mono-jk text-xs font-extrabold uppercase">Converted Time ({toTz})</div>
             <div className="text-xl sm:text-2xl font-extrabold font-mono-jk mt-1">
               {tzState?.res ? tzState.res.toFormatted : '—'}

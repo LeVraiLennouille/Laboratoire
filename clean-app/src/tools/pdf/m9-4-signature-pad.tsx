@@ -134,7 +134,7 @@ export function SignaturePadPanel({
           type="button"
           onClick={() => setTab('draw')}
           className={`inline-flex items-center justify-center gap-1 py-1.5 text-[11px] font-bold border-2 border-[var(--ink)] rounded cursor-pointer ${
-            tab === 'draw' ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'
+            tab === 'draw' ? 'bg-[var(--primary)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'
           }`}
         >
           <PenTool className="w-3 h-3" />
@@ -144,7 +144,7 @@ export function SignaturePadPanel({
           type="button"
           onClick={() => setTab('type')}
           className={`inline-flex items-center justify-center gap-1 py-1.5 text-[11px] font-bold border-2 border-[var(--ink)] rounded cursor-pointer ${
-            tab === 'type' ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'
+            tab === 'type' ? 'bg-[var(--primary)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'
           }`}
         >
           <Type className="w-3 h-3" />
@@ -154,7 +154,7 @@ export function SignaturePadPanel({
           type="button"
           onClick={() => setTab('upload')}
           className={`inline-flex items-center justify-center gap-1 py-1.5 text-[11px] font-bold border-2 border-[var(--ink)] rounded cursor-pointer ${
-            tab === 'upload' ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'
+            tab === 'upload' ? 'bg-[var(--primary)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'
           }`}
         >
           <Upload className="w-3 h-3" />

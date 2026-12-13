@@ -285,7 +285,7 @@ export function TextFaviconTool() {
           <button
             type="button"
             onClick={() => downloadTextFile(svgString, 'favicon.svg', 'image/svg+xml')}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             <Download className="w-3.5 h-3.5" aria-hidden="true" /> Download SVG
@@ -293,7 +293,7 @@ export function TextFaviconTool() {
           <button
             type="button"
             onClick={() => void exportPng(512)}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-sky)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--primary-hover)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             <Download className="w-3.5 h-3.5" aria-hidden="true" /> Download PNG (512px)
@@ -328,7 +328,7 @@ export function TextFaviconTool() {
               type="button"
               onClick={() => setOpts({ ...opts, shape })}
               className={`py-1.5 font-bold uppercase cursor-pointer ${
-                opts.shape === shape ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]' : 'bg-[var(--bg-subtle)]'
+                opts.shape === shape ? 'bg-[var(--primary)] text-[var(--on-accent)]' : 'bg-[var(--bg-subtle)]'
               }`}
               style={{ border: 'var(--border)', borderRadius: 'var(--radius-sm)' }}
             >

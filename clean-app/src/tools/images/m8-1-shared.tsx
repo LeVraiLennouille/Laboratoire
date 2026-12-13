@@ -272,7 +272,7 @@ export function ImageDropBar({
       onDrop={handleDrop}
       data-drag-over={dragOver ? 'true' : 'false'}
       className="p-3.5 jk-surface flex flex-wrap items-center gap-2.5 transition-colors"
-      style={dragOver ? { backgroundColor: 'var(--accent-yellow)', color: '#111111' } : undefined}
+      style={dragOver ? { backgroundColor: 'var(--primary)', color: '#111111' } : undefined}
     >
       <input
         ref={inputRef}
@@ -302,7 +302,7 @@ export function ImageDropBar({
       <button
         type="button"
         onClick={onLoadSample}
-        className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+        className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
         style={{ borderRadius: 'var(--radius-sm)' }}
       >
         <Play className="w-3.5 h-3.5" aria-hidden="true" />

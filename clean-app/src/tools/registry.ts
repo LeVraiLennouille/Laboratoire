@@ -6,14 +6,14 @@ export const CATEGORY_METAS: readonly CategoryMeta[] = [
   { id: 'pdf', accent: '#ff6b5e', accentVar: 'var(--accent-coral)', order: 2 },
   { id: 'data', accent: '#b8f34a', accentVar: 'var(--accent-lime)', order: 3 },
   { id: 'developer', accent: '#c4b5fd', accentVar: 'var(--accent-lavender)', order: 4 },
-  { id: 'text', accent: '#ffd84d', accentVar: 'var(--accent-yellow)', order: 5 },
+  { id: 'text', accent: '#ffd84d', accentVar: 'var(--primary)', order: 5 },
   { id: 'design', accent: '#ff5c8a', accentVar: 'var(--accent-pink)', order: 6 },
   { id: 'files', accent: '#6ee7b7', accentVar: 'var(--accent-mint)', order: 7 },
   { id: 'utilities', accent: '#ffa94d', accentVar: 'var(--accent-orange)', order: 8 },
-  { id: 'media', accent: '#7fd8ff', accentVar: 'var(--accent-sky)', order: 9 },
-  { id: 'business', accent: '#ffd84d', accentVar: 'var(--accent-yellow)', order: 10 },
+  { id: 'media', accent: '#7fd8ff', accentVar: 'var(--primary-hover)', order: 9 },
+  { id: 'business', accent: '#ffd84d', accentVar: 'var(--primary)', order: 10 },
   { id: 'security', accent: '#6ee7b7', accentVar: 'var(--accent-mint)', order: 11 },
-  { id: 'social', accent: '#7fd8ff', accentVar: 'var(--accent-sky)', order: 12 }
+  { id: 'social', accent: '#7fd8ff', accentVar: 'var(--primary-hover)', order: 12 }
 ] as const;
 
 const CATEGORY_MAP = new Map<CategoryId, CategoryMeta>(

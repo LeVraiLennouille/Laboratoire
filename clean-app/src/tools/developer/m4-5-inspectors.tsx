@@ -88,7 +88,7 @@ export function KeyboardTesterWorkspace() {
         <button
           type="button"
           onClick={handleReset}
-          className="ms-auto inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+          className="ms-auto inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
           style={{ borderRadius: 'var(--radius-sm)' }}
         >
           <RotateCcw className="w-3.5 h-3.5" aria-hidden="true" />
@@ -133,7 +133,7 @@ export function KeyboardTesterWorkspace() {
                     }}
                     className={`h-11 px-1.5 flex items-center justify-center font-mono-jk text-xs font-extrabold select-none transition-colors ${
                       isPressed
-                        ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]'
+                        ? 'bg-[var(--primary)] text-[var(--on-accent)]'
                         : isTested
                           ? 'bg-[var(--accent-mint)] text-[var(--on-accent)]'
                           : 'bg-[var(--surface)] text-[var(--ink)]'
@@ -213,7 +213,7 @@ export function BrowserInfoWorkspace() {
           <button
             type="button"
             onClick={() => void handleCopy()}
-            className="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-bold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+            className="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-bold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             {copied ? <Check className="w-3.5 h-3.5" aria-hidden="true" /> : <Copy className="w-3.5 h-3.5" aria-hidden="true" />}
@@ -348,7 +348,7 @@ export function UserAgentWorkspace({
         <button
           type="button"
           onClick={() => setUaInput(typeof navigator !== 'undefined' ? navigator.userAgent : USER_AGENT_PRESETS[0].ua)}
-          className="px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+          className="px-3 py-1.5 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
           style={{ borderRadius: 'var(--radius-sm)' }}
         >
           My User-Agent
@@ -370,7 +370,7 @@ export function UserAgentWorkspace({
           <button
             type="button"
             onClick={() => void handleCopy()}
-            className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+            className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             {copied ? <Check className="w-3.5 h-3.5" aria-hidden="true" /> : <Copy className="w-3.5 h-3.5" aria-hidden="true" />}

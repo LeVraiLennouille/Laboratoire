@@ -85,7 +85,7 @@ function ZipTreeBranch({
               type="button"
               onClick={() => node.entry && onSelect(node.entry)}
               className={`w-full flex items-center gap-1.5 py-1 px-2 text-start text-xs font-mono-jk rounded cursor-pointer ${
-                active ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)] font-extrabold' : 'hover:bg-[var(--bg-subtle)]'
+                active ? 'bg-[var(--primary)] text-[var(--on-accent)] font-extrabold' : 'hover:bg-[var(--bg-subtle)]'
               }`}
               style={{ paddingInlineStart: `${depth * 14 + 22}px` }}
             >
@@ -246,7 +246,7 @@ export function ZipBrowserTool({ initialFile, onClearInitialFile }: { initialFil
         <button
           type="button"
           onClick={() => loadZipBytes(buildSampleZipBytes(), 'sample-archive.zip')}
-          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
           style={{ borderRadius: 'var(--radius-sm)' }}
         >
           <Play className="w-3.5 h-3.5" aria-hidden="true" />
@@ -287,7 +287,7 @@ export function ZipBrowserTool({ initialFile, onClearInitialFile }: { initialFil
                         type="button"
                         onClick={() => setSelected(entry)}
                         className={`w-full flex items-center justify-between gap-2 px-2 py-1 text-xs font-mono-jk rounded cursor-pointer ${
-                          selected?.path === entry.path ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)] font-bold' : 'hover:bg-[var(--bg-subtle)]'
+                          selected?.path === entry.path ? 'bg-[var(--primary)] text-[var(--on-accent)] font-bold' : 'hover:bg-[var(--bg-subtle)]'
                         }`}
                       >
                         <span className="truncate">{entry.path}</span>

@@ -163,7 +163,7 @@ function PdfPageSubsetTool({ mode, ...props }: ToolProps & { mode: 'delete' | 'e
             <button type="button" onClick={() => syncSelection([])} className="px-2.5 py-1 text-xs font-bold bg-[var(--bg-subtle)] jk-tactile-sm cursor-pointer" style={btnStyle}>
               Clear
             </button>
-            <span className="jk-pill bg-[var(--accent-yellow)] text-[var(--on-accent)]">
+            <span className="jk-pill bg-[var(--primary)] text-[var(--on-accent)]">
               Output: {outCount} {outCount === 1 ? 'page' : 'pages'}
             </span>
           </div>
@@ -244,7 +244,7 @@ export function PdfExtractOddEvenTool(props: ToolProps) {
                 type="button"
                 onClick={() => { setMode(val); state.setOutput(null); }}
                 className={`px-3 py-1.5 text-xs font-extrabold uppercase jk-tactile-sm cursor-pointer ${
-                  mode === val ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'
+                  mode === val ? 'bg-[var(--primary)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'
                 }`}
                 style={btnStyle}
               >
@@ -302,7 +302,7 @@ export function PdfReverseTool(props: ToolProps) {
         <div className="p-4 jk-surface space-y-3">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <span className="font-mono-jk text-xs font-extrabold uppercase">Reversed Output Preview</span>
-            <span className="jk-pill bg-[var(--accent-yellow)] text-[var(--on-accent)]">
+            <span className="jk-pill bg-[var(--primary)] text-[var(--on-accent)]">
               New Order: {reversedPages.map((p) => p.pageNumber).join(' → ')}
             </span>
           </div>
@@ -365,7 +365,7 @@ export function PdfDuplicateTool(props: ToolProps) {
                 type="button"
                 onClick={() => { setMode(val); state.setOutput(null); }}
                 className={`px-3 py-1.5 text-xs font-extrabold jk-tactile-sm cursor-pointer ${
-                  mode === val ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'
+                  mode === val ? 'bg-[var(--primary)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'
                 }`}
                 style={btnStyle}
               >
@@ -490,7 +490,7 @@ export function PdfDeleteBlankTool(props: ToolProps) {
               type="button"
               disabled={analyzing}
               onClick={() => void runDetection(session.bytes, varianceThreshold, nonWhiteThreshold)}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
               style={btnStyle}
             >
               <FileSearch className="w-3.5 h-3.5" aria-hidden="true" />

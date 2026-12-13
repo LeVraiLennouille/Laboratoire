@@ -86,7 +86,7 @@ function VideoSummaryStrip({ videoState }: { videoState: LoadedVideoState }) {
       <span><strong>Duration:</strong> {videoState.duration.toFixed(2)}s</span>
       <span><strong>Size:</strong> {formatBytes(videoState.file.size)}</span>
       {!videoState.playable && (
-        <span className="px-2 py-0.5 bg-[var(--accent-yellow)] text-[var(--on-accent)] font-bold rounded border border-[var(--line)]">
+        <span className="px-2 py-0.5 bg-[var(--primary)] text-[var(--on-accent)] font-bold rounded border border-[var(--line)]">
           Header-only / non-playable in browser
         </span>
       )}
@@ -206,7 +206,7 @@ function VideoTransformWorkspace({
             {mode === 'resize' && (
               <div className="flex flex-wrap items-center gap-3">
                 {[1280, 854, 640, 480, 320].map((w) => (
-                  <button key={w} type="button" onClick={() => setTargetWidth(w)} className={`${BTN_CHIP} ${targetWidth === w ? 'bg-[var(--accent-sky)] text-[var(--on-accent)]' : 'bg-[var(--bg-subtle)]'}`}>{w}w</button>
+                  <button key={w} type="button" onClick={() => setTargetWidth(w)} className={`${BTN_CHIP} ${targetWidth === w ? 'bg-[var(--primary-hover)] text-[var(--on-accent)]' : 'bg-[var(--bg-subtle)]'}`}>{w}w</button>
                 ))}
                 <NumField label="Width:" value={targetWidth} min={32} max={3840} onChange={(n) => setTargetWidth(Math.max(32, n || 320))} />
                 {!keepAspect && <NumField label="Height:" value={targetHeight} min={32} max={2160} onChange={(n) => setTargetHeight(Math.max(32, n || 180))} />}
@@ -218,7 +218,7 @@ function VideoTransformWorkspace({
             {mode === 'rotate' && (
               <div className="flex flex-wrap items-center gap-3">
                 {([0, 90, 180, 270] as const).map((deg) => (
-                  <button key={deg} type="button" onClick={() => setRotateDeg(deg)} className={`${BTN_CHIP} ${rotateDeg === deg ? 'bg-[var(--accent-sky)] text-[var(--on-accent)]' : 'bg-[var(--bg-subtle)]'}`}>{deg}°</button>
+                  <button key={deg} type="button" onClick={() => setRotateDeg(deg)} className={`${BTN_CHIP} ${rotateDeg === deg ? 'bg-[var(--primary-hover)] text-[var(--on-accent)]' : 'bg-[var(--bg-subtle)]'}`}>{deg}°</button>
                 ))}
                 <label className="inline-flex items-center gap-1.5 text-xs font-bold cursor-pointer"><input type="checkbox" checked={flipH} onChange={(e) => setFlipH(e.target.checked)} /><span>Flip Horizontal</span></label>
                 <label className="inline-flex items-center gap-1.5 text-xs font-bold cursor-pointer"><input type="checkbox" checked={flipV} onChange={(e) => setFlipV(e.target.checked)} /><span>Flip Vertical</span></label>
@@ -229,7 +229,7 @@ function VideoTransformWorkspace({
             {mode === 'speed' && (
               <div className="flex flex-wrap items-center gap-3">
                 {[0.5, 0.75, 1.25, 1.5, 2, 3].map((spd) => (
-                  <button key={spd} type="button" onClick={() => setSpeed(spd)} className={`${BTN_CHIP} ${speed === spd ? 'bg-[var(--accent-sky)] text-[var(--on-accent)]' : 'bg-[var(--bg-subtle)]'}`}>{spd}×</button>
+                  <button key={spd} type="button" onClick={() => setSpeed(spd)} className={`${BTN_CHIP} ${speed === spd ? 'bg-[var(--primary-hover)] text-[var(--on-accent)]' : 'bg-[var(--bg-subtle)]'}`}>{spd}×</button>
                 ))}
                 <NumField label="Custom:" value={speed} min={0.25} max={4} step={0.05} onChange={(n) => setSpeed(Math.max(0.25, Math.min(4, n || 1)))} />
                 <span className="font-mono-jk text-xs text-[var(--ink-muted)]">Est. duration: {(videoState.duration / speed).toFixed(2)}s</span>
@@ -280,7 +280,7 @@ function VideoTransformWorkspace({
             )}
 
             <div className="flex flex-wrap items-center gap-3 pt-1">
-              <button type="button" disabled={runner.busy || !videoState.playable} onClick={handleRun} className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm rounded cursor-pointer disabled:opacity-50">
+              <button type="button" disabled={runner.busy || !videoState.playable} onClick={handleRun} className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm rounded cursor-pointer disabled:opacity-50">
                 {actionIcon}<span>{runner.busy ? `Processing ${runner.progress}%...` : actionLabel}</span>
               </button>
               {runner.result && (
@@ -375,7 +375,7 @@ export function VideoInspectorTool({ initialFile, onClearInitialFile }: VideoToo
               <div className="inline-flex items-center gap-2 font-extrabold text-sm"><Info className="w-4 h-4" aria-hidden="true" /><span>Container & Stream Metadata</span></div>
               <div className="flex flex-wrap gap-2">
                 <button type="button" onClick={() => void loadSampleHeader('webm')} className={`${BTN_CHIP} bg-[var(--bg-subtle)]`}>Sample WebM</button>
-                <button type="button" onClick={() => void handleCopyJson()} className={`${BTN_CHIP} inline-flex items-center gap-1 bg-[var(--accent-yellow)] text-[var(--on-accent)]`}>
+                <button type="button" onClick={() => void handleCopyJson()} className={`${BTN_CHIP} inline-flex items-center gap-1 bg-[var(--primary)] text-[var(--on-accent)]`}>
                   <Copy className="w-3.5 h-3.5" aria-hidden="true" /><span>{copied ? 'Copied!' : 'Copy JSON'}</span>
                 </button>
               </div>
@@ -485,7 +485,7 @@ function VideoFrameExtractorBase({ mode, initialFile, onClearInitialFile }: Vide
                 <label className="inline-flex items-center gap-1.5 text-xs font-bold cursor-pointer"><input type="checkbox" checked={showTimestamps} onChange={(e) => setShowTimestamps(e.target.checked)} /><span>Timestamps</span></label>
               </>
             )}
-            <button type="button" disabled={busy || !videoState.playable} onClick={() => void handleRun()} className="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm rounded cursor-pointer disabled:opacity-50">
+            <button type="button" disabled={busy || !videoState.playable} onClick={() => void handleRun()} className="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm rounded cursor-pointer disabled:opacity-50">
               {mode === 'thumbnails' ? <Grid className="w-3.5 h-3.5" aria-hidden="true" /> : <ImageIcon className="w-3.5 h-3.5" aria-hidden="true" />}
               <span>{busy ? 'Extracting...' : mode === 'thumbnails' ? 'Generate Contact Sheet' : 'Extract Frames'}</span>
             </button>
@@ -519,7 +519,7 @@ function VideoFrameExtractorBase({ mode, initialFile, onClearInitialFile }: Vide
                     <span className="font-bold">#{f.index + 1}</span>
                     <span className="text-[var(--ink-muted)]">{formatTimecode(f.timeSec)}</span>
                   </div>
-                  <button type="button" onClick={() => triggerDownloadBytes(f.bytes, f.filename, f.mime)} className="w-full inline-flex items-center justify-center gap-1 px-2 py-1.5 text-[11px] font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm rounded cursor-pointer">
+                  <button type="button" onClick={() => triggerDownloadBytes(f.bytes, f.filename, f.mime)} className="w-full inline-flex items-center justify-center gap-1 px-2 py-1.5 text-[11px] font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm rounded cursor-pointer">
                     <Download className="w-3 h-3" aria-hidden="true" /><span>{formatBytes(f.bytes.length)}</span>
                   </button>
                 </div>

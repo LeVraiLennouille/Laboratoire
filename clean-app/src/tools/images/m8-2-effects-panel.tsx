@@ -112,7 +112,7 @@ export function M82EffectsPanel(props: {
                 onClick={() => onChange({ halftoneMode: m })}
                 className={`px-2 py-1.5 text-xs font-bold uppercase jk-tactile-sm cursor-pointer ${
                   params.halftoneMode === m
-                    ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]'
+                    ? 'bg-[var(--primary)] text-[var(--on-accent)]'
                     : 'bg-[var(--surface)]'
                 }`}
                 style={{ borderRadius: 'var(--radius-sm)' }}
@@ -159,7 +159,7 @@ export function M82EffectsPanel(props: {
                 onClick={() => onChange({ pixelateShape: s })}
                 className={`px-2 py-1.5 text-xs font-bold uppercase jk-tactile-sm cursor-pointer ${
                   params.pixelateShape === s
-                    ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]'
+                    ? 'bg-[var(--primary)] text-[var(--on-accent)]'
                     : 'bg-[var(--surface)]'
                 }`}
                 style={{ borderRadius: 'var(--radius-sm)' }}
@@ -257,7 +257,7 @@ export function M82EffectsPanel(props: {
                 onClick={() => onChange({ filterPreset: p.id })}
                 className={`px-2 py-1.5 text-xs font-bold jk-tactile-sm cursor-pointer ${
                   params.filterPreset === p.id
-                    ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]'
+                    ? 'bg-[var(--primary)] text-[var(--on-accent)]'
                     : 'bg-[var(--surface)]'
                 }`}
                 style={{ borderRadius: 'var(--radius-sm)' }}

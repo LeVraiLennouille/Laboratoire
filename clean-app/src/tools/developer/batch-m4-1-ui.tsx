@@ -99,7 +99,7 @@ function AsciiTableView() {
               type="button"
               onClick={() => setCategory(cat)}
               className={`px-2.5 py-1 text-xs font-bold font-mono-jk cursor-pointer jk-tactile-sm ${
-                category === cat ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'
+                category === cat ? 'bg-[var(--primary)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'
               }`}
               style={SM_RADIUS}
             >
@@ -400,7 +400,7 @@ function ConverterWorkspace({ slug, initialFile, onClearInitialFile }: { slug: s
                   className={`px-3 py-1.5 text-xs font-extrabold cursor-pointer ${
                     direction === dir
                       ? dir === 'encode'
-                        ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]'
+                        ? 'bg-[var(--primary)] text-[var(--on-accent)]'
                         : 'bg-[var(--accent-mint)] text-[var(--on-accent)]'
                       : 'bg-[var(--surface)]'
                   }`}
@@ -492,7 +492,7 @@ function ConverterWorkspace({ slug, initialFile, onClearInitialFile }: { slug: s
           )}
           {slug === 'morse-code' && (
             <div className="inline-flex items-center gap-2">
-              <ActionBtn onClick={handleToggleMorseAudio} disabled={!(direction === 'encode' ? output : input).trim()} bg="bg-[var(--accent-sky)]">
+              <ActionBtn onClick={handleToggleMorseAudio} disabled={!(direction === 'encode' ? output : input).trim()} bg="bg-[var(--primary-hover)]">
                 {isPlayingMorse ? <Square className="w-3.5 h-3.5" aria-hidden="true" /> : <Play className="w-3.5 h-3.5" aria-hidden="true" />}
                 <span>{isPlayingMorse ? 'Stop' : 'Play Audio'}</span>
               </ActionBtn>
@@ -550,7 +550,7 @@ function ConverterWorkspace({ slug, initialFile, onClearInitialFile }: { slug: s
           <div className="flex items-center justify-between gap-2">
             <label htmlFor="m41-output" className="font-mono-jk text-xs font-extrabold uppercase">Output</label>
             <div className="flex items-center gap-1.5">
-              <ActionBtn onClick={() => void handleCopy()} disabled={!output} bg="bg-[var(--accent-yellow)]">
+              <ActionBtn onClick={() => void handleCopy()} disabled={!output} bg="bg-[var(--primary)]">
                 {copied ? <Check className="w-3.5 h-3.5" aria-hidden="true" /> : <Copy className="w-3.5 h-3.5" aria-hidden="true" />}
                 <span>{copied ? 'Copied' : 'Copy'}</span>
               </ActionBtn>

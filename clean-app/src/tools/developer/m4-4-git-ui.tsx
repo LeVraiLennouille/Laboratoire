@@ -56,7 +56,7 @@ export function ConventionalCommitView() {
         <button
           type="button"
           onClick={() => setMode('build')}
-          className={`px-3 py-1.5 text-xs font-extrabold jk-tactile-sm cursor-pointer ${mode === 'build' ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'}`}
+          className={`px-3 py-1.5 text-xs font-extrabold jk-tactile-sm cursor-pointer ${mode === 'build' ? 'bg-[var(--primary)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'}`}
           style={SM_RADIUS}
         >
           Commit Builder
@@ -64,7 +64,7 @@ export function ConventionalCommitView() {
         <button
           type="button"
           onClick={() => setMode('parse')}
-          className={`px-3 py-1.5 text-xs font-extrabold jk-tactile-sm cursor-pointer ${mode === 'parse' ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'}`}
+          className={`px-3 py-1.5 text-xs font-extrabold jk-tactile-sm cursor-pointer ${mode === 'parse' ? 'bg-[var(--primary)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'}`}
           style={SM_RADIUS}
         >
           Validate / Parse Existing

@@ -29,7 +29,7 @@ const PERM_LABELS: Array<{ key: keyof PdfPermissionsOptions; label: string }> = 
   { key: 'allowAssembly', label: 'Page Assembly' }
 ];
 
-const BTN_PRIMARY = 'inline-flex items-center gap-1.5 px-4 py-2 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer disabled:opacity-50';
+const BTN_PRIMARY = 'inline-flex items-center gap-1.5 px-4 py-2 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer disabled:opacity-50';
 const SM = { borderRadius: 'var(--radius-sm)' } as const;
 const deriveName = (fileName: string, suffix: string) => `${(fileName || 'document.pdf').replace(/\.pdf$/i, '')}-${suffix}.pdf`;
 
@@ -382,7 +382,7 @@ export function PdfCompressTool({ initialFile, onClearInitialFile }: PdfToolProp
         <div className="p-4 bg-[var(--surface)] jk-surface space-y-4">
           <div className="flex flex-wrap gap-2">
             {([['lossless', 'Lossless (Object Streams)'], ['ebook', 'eBook (150 DPI)'], ['screen', 'Screen (72 DPI)']] as const).map(([id, label]) => (
-              <button key={id} type="button" onClick={() => selectPreset(id)} className={`px-3 py-1.5 text-xs font-extrabold jk-tactile-sm cursor-pointer ${preset === id ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]' : 'bg-[var(--bg-subtle)]'}`} style={SM}>
+              <button key={id} type="button" onClick={() => selectPreset(id)} className={`px-3 py-1.5 text-xs font-extrabold jk-tactile-sm cursor-pointer ${preset === id ? 'bg-[var(--primary)] text-[var(--on-accent)]' : 'bg-[var(--bg-subtle)]'}`} style={SM}>
                 {label}
               </button>
             ))}
@@ -419,7 +419,7 @@ export function PdfCompressTool({ initialFile, onClearInitialFile }: PdfToolProp
             items={[
               { label: 'Original', value: formatBytes(result.originalBytes) },
               { label: 'Compressed', value: formatBytes(result.compressedBytes) },
-              { label: 'Size Delta', value: `${result.savingsPct >= 0 ? '-' : '+'}${Math.abs(result.savingsPct)}%`, accent: result.savingsPct > 0 ? 'var(--accent-mint)' : 'var(--accent-sky)' },
+              { label: 'Size Delta', value: `${result.savingsPct >= 0 ? '-' : '+'}${Math.abs(result.savingsPct)}%`, accent: result.savingsPct > 0 ? 'var(--accent-mint)' : 'var(--primary-hover)' },
               { label: 'Pages', value: String(result.pageCount) }
             ]}
           />

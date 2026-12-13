@@ -275,11 +275,11 @@ function GoldenRatioPanel() {
 
       <div className="jk-surface p-4 space-y-3" data-testid="m71-output">
         <div className="flex h-20 overflow-hidden" style={{ border: 'var(--border)', borderRadius: 'var(--radius-sm)' }}>
-          <div className="bg-[var(--accent-yellow)] text-[var(--on-accent)] p-3 flex flex-col justify-center font-extrabold" style={{ width: `${res.majorPercent}%`, borderInlineEnd: '2px solid var(--line)' }}>
+          <div className="bg-[var(--primary)] text-[var(--on-accent)] p-3 flex flex-col justify-center font-extrabold" style={{ width: `${res.majorPercent}%`, borderInlineEnd: '2px solid var(--line)' }}>
             <span className="text-xs">Major A ({res.majorPercent}%)</span>
             <span className="font-mono-jk text-lg">{res.major}</span>
           </div>
-          <div className="bg-[var(--accent-sky)] text-[var(--on-accent)] p-3 flex flex-col justify-center font-extrabold" style={{ width: `${res.minorPercent}%` }}>
+          <div className="bg-[var(--primary-hover)] text-[var(--on-accent)] p-3 flex flex-col justify-center font-extrabold" style={{ width: `${res.minorPercent}%` }}>
             <span className="text-xs">Minor B ({res.minorPercent}%)</span>
             <span className="font-mono-jk text-lg">{res.minor}</span>
           </div>

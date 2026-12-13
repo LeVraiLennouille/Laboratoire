@@ -83,7 +83,7 @@ function DataTable({ headers, rows }: { headers: string[]; rows: string[][] }) {
   );
 }
 
-function PillTabs<T extends string>({ items, value, onChange, activeBg = 'var(--accent-yellow)' }: {
+function PillTabs<T extends string>({ items, value, onChange, activeBg = 'var(--primary)' }: {
   items: ReadonlyArray<{ id: T; label: string }>; value: T; onChange: (next: T) => void; activeBg?: string;
 }) {
   return (
@@ -156,7 +156,7 @@ export function PdfInspectorTool({ initialFile, onClearInitialFile }: PdfToolPro
       {data && (
         <div className="space-y-4">
           <PillTabs value={tab} onChange={setTab} items={[{ id: 'overview', label: 'Overview' }, { id: 'metadata', label: 'Metadata' }, { id: 'fonts', label: 'Fonts' }, { id: 'size', label: 'Size' }, { id: 'structure', label: 'Structure' }]} />
-          {tab === 'overview' && <StatRow cols="grid-cols-2 sm:grid-cols-3 lg:grid-cols-6" items={[st('PDF Version', data.version.effectiveVersion, 'var(--accent-yellow)'), st('Pages', String(data.dimensions.length)), st('File Size', formatBytes(data.sizeAnalysis.totalFileBytes)), st('Fonts', String(data.fonts.length)), st('Color Spaces', String(data.colorSpaces.length)), st('Attachments', String(data.attachments.length))]} />}
+          {tab === 'overview' && <StatRow cols="grid-cols-2 sm:grid-cols-3 lg:grid-cols-6" items={[st('PDF Version', data.version.effectiveVersion, 'var(--primary)'), st('Pages', String(data.dimensions.length)), st('File Size', formatBytes(data.sizeAnalysis.totalFileBytes)), st('Fonts', String(data.fonts.length)), st('Color Spaces', String(data.colorSpaces.length)), st('Attachments', String(data.attachments.length))]} />}
           {tab === 'metadata' && <StatRow cols="grid-cols-1 sm:grid-cols-3" items={[st('Title', data.metadata.title || '—'), st('Author', data.metadata.author || '—'), st('Creator', data.metadata.creator || '—'), st('Producer', data.metadata.producer || '—'), st('Info Entries', String(data.metadata.infoEntryCount)), st('XMP Stream', data.metadata.hasXmpMetadata ? `${data.metadata.xmpBytes} B` : 'None')]} />}
           {tab === 'fonts' && <DataTable headers={['Font', 'Subtype', 'Embedded', 'Pages']} rows={data.fonts.map((f) => [f.baseName, f.subtype, f.isEmbedded ? 'Yes' : 'No', f.pages.join(', ')])} />}
           {tab === 'size' && <DataTable headers={['Category', 'Objects', 'Bytes', 'Share']} rows={data.sizeAnalysis.categories.map((c) => [c.category, String(c.objectCount), formatBytes(c.bytes), `${c.percent}%`])} />}
@@ -179,7 +179,7 @@ export function PdfVersionTool({ initialFile, onClearInitialFile }: PdfToolProps
         <div className="space-y-3">
           <PillTabs value={filter} onChange={setFilter} items={[{ id: 'all', label: 'All Metrics' }, { id: 'flags', label: 'Compliance Flags' }]} />
           <StatRow items={[
-            ...(filter === 'all' ? [st('Effective Version', `PDF ${data.effectiveVersion}`, 'var(--accent-yellow)'), st('Header Version', `%PDF-${data.headerVersion}`), st('Catalog /Version', data.catalogVersion ?? 'None'), st('File Size', formatBytes(data.fileSizeBytes))] : []),
+            ...(filter === 'all' ? [st('Effective Version', `PDF ${data.effectiveVersion}`, 'var(--primary)'), st('Header Version', `%PDF-${data.headerVersion}`), st('Catalog /Version', data.catalogVersion ?? 'None'), st('File Size', formatBytes(data.fileSizeBytes))] : []),
             st('Encrypted', data.isEncrypted ? 'Yes' : 'No', data.isEncrypted ? 'var(--accent-coral)' : 'var(--accent-mint)'),
             st('Linearized', data.isLinearized ? 'Yes' : 'No'), st('XRef Stream', data.hasXrefStream ? 'Present' : 'Classic XRef'), st('%%EOF Marker', data.hasEofMarker ? 'Valid' : 'Missing')
           ]} />
@@ -207,7 +207,7 @@ export function PdfPageCounterTool({ initialFile, onClearInitialFile }: PdfToolP
     <InspectShell pdf={pdf} title="Count total PDF pages, orientations, and per-page word totals locally" downloadName={`${outStem(pdf.fileName)}-pages.txt`} reportText={summary} reportMime="text/plain" copyLabel="Copy Summary" error={error} busy={busy}>
       {data && (
         <div className="space-y-4">
-          <StatRow items={[st('Total Pages', String(data.dims.length), 'var(--accent-yellow)'), st('Portrait', String(data.dims.filter((d) => d.orientation === 'Portrait').length)), st('Landscape', String(data.dims.filter((d) => d.orientation === 'Landscape').length)), st('Total Words', data.words ? String(data.words.totalWords) : 'N/A')]} />
+          <StatRow items={[st('Total Pages', String(data.dims.length), 'var(--primary)'), st('Portrait', String(data.dims.filter((d) => d.orientation === 'Portrait').length)), st('Landscape', String(data.dims.filter((d) => d.orientation === 'Landscape').length)), st('Total Words', data.words ? String(data.words.totalWords) : 'N/A')]} />
           <PillTabs value={orientFilter} onChange={setOrientFilter} activeBg="var(--accent-mint)" items={[{ id: 'All', label: 'All' }, { id: 'Portrait', label: 'Portrait' }, { id: 'Landscape', label: 'Landscape' }]} />
           <DataTable headers={['Page', 'Paper Format', 'Orientation', 'Words']} rows={filtered.map((p) => [`#${p.pageNumber}`, p.paperFormat, p.orientation, String(data.words?.pages.find((w) => w.pageNumber === p.pageNumber)?.words ?? '—')])} />
         </div>
@@ -262,7 +262,7 @@ export function PdfWordCounterTool({ initialFile, onClearInitialFile }: PdfToolP
     <InspectShell pdf={pdf} title="Count words, characters, lines, and estimated reading time per PDF page" downloadName={`${outStem(pdf.fileName)}-words.txt`} reportText={data?.fullText ?? ''} reportMime="text/plain" copyLabel="Copy Full Text" error={error} busy={busy}>
       {data && (
         <div className="space-y-4">
-          <StatRow cols="grid-cols-2 sm:grid-cols-5" items={[st('Words', String(data.totalWords), 'var(--accent-yellow)'), st('Characters', String(data.totalCharacters)), st('No Spaces', String(data.totalCharactersNoSpaces)), st('Lines', String(data.totalLines)), st(`Read Time (${wpm} WPM)`, readingLabel, 'var(--accent-mint)')]} />
+          <StatRow cols="grid-cols-2 sm:grid-cols-5" items={[st('Words', String(data.totalWords), 'var(--primary)'), st('Characters', String(data.totalCharacters)), st('No Spaces', String(data.totalCharactersNoSpaces)), st('Lines', String(data.totalLines)), st(`Read Time (${wpm} WPM)`, readingLabel, 'var(--accent-mint)')]} />
           <div className="p-3 bg-[var(--surface)] jk-surface flex flex-wrap items-center justify-between gap-3">
             <label className="flex items-center gap-2 text-xs font-bold"><span>WPM: {wpm}</span><input type="range" min={120} max={350} step={10} value={wpm} onChange={(e) => setWpm(Number(e.target.value))} className="accent-[#111111]" /></label>
             <input type="search" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Filter pages by text..." aria-label="Filter pages by text" className="jk-input text-xs max-w-xs" />
@@ -358,7 +358,7 @@ export function PdfSizeAnalyzerTool({ initialFile, onClearInitialFile }: PdfTool
     <InspectShell pdf={pdf} title="Break down PDF byte usage across images, fonts, page streams, metadata, and XRef overhead" downloadName={`${outStem(pdf.fileName)}-size-audit.json`} reportText={data ? JSON.stringify(data, null, 2) : ''} error={error} busy={busy}>
       {data && (
         <div className="space-y-4">
-          <StatRow items={[st('Total File', formatBytes(data.totalFileBytes), 'var(--accent-yellow)'), st('Indirect Objects', String(data.objectCount)), st('Object Payload', formatBytes(data.totalObjectBytes)), st('XRef / Header', formatBytes(data.overheadBytes))]} />
+          <StatRow items={[st('Total File', formatBytes(data.totalFileBytes), 'var(--primary)'), st('Indirect Objects', String(data.objectCount)), st('Object Payload', formatBytes(data.totalObjectBytes)), st('XRef / Header', formatBytes(data.overheadBytes))]} />
           <div className="flex items-center justify-end gap-2">
             <span className="font-mono-jk text-xs font-bold">Sort:</span>
             <select aria-label="Sort categories" value={sortBy} onChange={(e) => setSortBy(e.target.value as 'bytes' | 'objects' | 'name')} className="jk-select text-xs">
@@ -405,7 +405,7 @@ export function PdfStructureTool({ initialFile, onClearInitialFile }: PdfToolPro
     <InspectShell pdf={pdf} title="Explore the PDF /Root catalog tree, /Pages hierarchy, outlines, AcroForm, and tags" downloadName={`${outStem(pdf.fileName)}-structure.json`} reportText={data ? JSON.stringify(data, null, 2) : ''} error={error} busy={busy}>
       {data && (
         <div className="space-y-4">
-          <StatRow items={[st('Pages', String(data.pageCount), 'var(--accent-yellow)'), st('Indirect Objects', String(data.objectCount)), st('Outlines', data.hasOutlines ? `${data.outlineCount}` : 'None'), st('AcroForm', data.hasAcroForm ? `${data.acroFormFieldCount} fields` : 'None')]} />
+          <StatRow items={[st('Pages', String(data.pageCount), 'var(--primary)'), st('Indirect Objects', String(data.objectCount)), st('Outlines', data.hasOutlines ? `${data.outlineCount}` : 'None'), st('AcroForm', data.hasAcroForm ? `${data.acroFormFieldCount} fields` : 'None')]} />
           <div className="flex gap-2">
             <button type="button" onClick={() => setForceOpen(true)} className="px-3 py-1 text-xs font-bold bg-[var(--bg-subtle)] jk-tactile-sm cursor-pointer" style={SM}>Expand All</button>
             <button type="button" onClick={() => setForceOpen(false)} className="px-3 py-1 text-xs font-bold bg-[var(--bg-subtle)] jk-tactile-sm cursor-pointer" style={SM}>Collapse All</button>
@@ -495,7 +495,7 @@ export function PdfCompareTool({ initialFile, onClearInitialFile }: PdfToolProps
       <div className="p-3 bg-[var(--surface)] jk-surface flex flex-wrap items-center justify-between gap-2">
         <div className="flex flex-wrap items-center gap-2">
           {(['left', 'right'] as const).map((side) => (
-            <label key={side} className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer" style={SM}>
+            <label key={side} className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer" style={SM}>
               <FileUp className="w-3.5 h-3.5" />
               <span>{side === 'left' ? `Original: ${left?.name ?? 'Choose'}` : `Revised: ${right?.name ?? 'Choose'}`}</span>
               <input type="file" accept="application/pdf,.pdf" className="hidden" onChange={(e) => { const f = e.target.files?.[0]; if (f) pickOne(side, f); e.target.value = ''; }} />
@@ -519,7 +519,7 @@ export function PdfCompareTool({ initialFile, onClearInitialFile }: PdfToolProps
         <div className="p-8 text-center bg-[var(--bg-subtle)] jk-surface space-y-3">
           <GitCompare className="w-6 h-6 mx-auto" />
           <p className="text-sm font-extrabold">Select two PDFs (Original & Revised) or load the sample pair to compare text & pixels</p>
-          <button type="button" onClick={() => void loadSamplePair()} className="px-4 py-2 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer" style={SM}>Load Sample Pair</button>
+          <button type="button" onClick={() => void loadSamplePair()} className="px-4 py-2 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer" style={SM}>Load Sample Pair</button>
         </div>
       ) : (
         <div className="space-y-4">

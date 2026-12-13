@@ -260,7 +260,7 @@ export default function BatchM82Ui({
           <button
             type="button"
             onClick={() => fileInputRef.current?.click()}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             <Upload className="w-3.5 h-3.5" />
@@ -403,7 +403,7 @@ export default function BatchM82Ui({
                         type="button"
                         onClick={() => setViewMode(m)}
                         className={`px-2.5 py-1 text-[11px] font-bold uppercase jk-tactile-sm cursor-pointer ${
-                          viewMode === m ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'
+                          viewMode === m ? 'bg-[var(--primary)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'
                         }`}
                         style={{ borderRadius: 'var(--radius-sm)' }}
                       >

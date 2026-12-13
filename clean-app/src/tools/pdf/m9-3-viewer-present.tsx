@@ -297,7 +297,7 @@ export function PdfViewerTool({
                       key={p.pageNumber}
                       type="button"
                       onClick={() => jumpToPage(p.pageNumber)}
-                      className="w-full text-start p-2.5 bg-[var(--bg-subtle)] hover:bg-[var(--accent-yellow)] transition-colors cursor-pointer space-y-1"
+                      className="w-full text-start p-2.5 bg-[var(--bg-subtle)] hover:bg-[var(--primary)] transition-colors cursor-pointer space-y-1"
                       style={{ border: 'var(--border)', borderRadius: 'var(--radius-sm)' }}
                     >
                       <div className="flex justify-between font-mono-jk text-[11px] font-bold">

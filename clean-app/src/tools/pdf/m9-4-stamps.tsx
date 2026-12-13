@@ -52,7 +52,7 @@ function PositionGrid({ value, onChange }: { value: StampPosition; onChange: (po
             aria-pressed={value === p.id}
             onClick={() => onChange(p.id)}
             className={`py-1.5 text-[11px] font-bold border-2 border-[var(--ink)] rounded cursor-pointer ${
-              value === p.id ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]' : 'bg-[var(--bg-subtle)]'
+              value === p.id ? 'bg-[var(--primary)] text-[var(--on-accent)]' : 'bg-[var(--bg-subtle)]'
             }`}
           >
             {p.label}
@@ -321,7 +321,7 @@ export function PdfStampTool({ variant, initialFile, onClearInitialFile }: Stamp
                         type="button"
                         aria-pressed={wmLayout === mode}
                         onClick={() => { setWmLayout(mode); setWmAngle(mode === 'diagonal' ? 45 : mode === 'tiled' ? 35 : 0); }}
-                        className={`py-1.5 text-xs font-bold capitalize border-2 border-[var(--ink)] rounded cursor-pointer ${wmLayout === mode ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]' : 'bg-[var(--bg-subtle)]'}`}
+                        className={`py-1.5 text-xs font-bold capitalize border-2 border-[var(--ink)] rounded cursor-pointer ${wmLayout === mode ? 'bg-[var(--primary)] text-[var(--on-accent)]' : 'bg-[var(--bg-subtle)]'}`}
                       >
                         {mode}
                       </button>
@@ -542,7 +542,7 @@ export function PdfStampTool({ variant, initialFile, onClearInitialFile }: Stamp
             </button>
 
             {exportMsg && (
-              <div data-testid="pdf-stamp-status" className="p-2.5 bg-[var(--accent-yellow)] text-[var(--on-accent)] border-2 border-[var(--line)] rounded text-xs font-bold">
+              <div data-testid="pdf-stamp-status" className="p-2.5 bg-[var(--primary)] text-[var(--on-accent)] border-2 border-[var(--line)] rounded text-xs font-bold">
                 {exportMsg}
               </div>
             )}

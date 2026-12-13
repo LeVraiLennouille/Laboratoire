@@ -142,7 +142,7 @@ export function ImageRedactTool({
                     type="button"
                     onClick={() => setRedactMode(m)}
                     className={`py-1.5 text-xs font-extrabold uppercase cursor-pointer ${
-                      redactMode === m ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]' : 'bg-[var(--bg-subtle)]'
+                      redactMode === m ? 'bg-[var(--primary)] text-[var(--on-accent)]' : 'bg-[var(--bg-subtle)]'
                     }`}
                     style={{ border: 'var(--border)', borderRadius: 'var(--radius-sm)' }}
                   >
@@ -188,7 +188,7 @@ export function ImageRedactTool({
                   }
                 ])
               }
-              className="w-full py-2 text-xs font-bold bg-[var(--accent-sky)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+              className="w-full py-2 text-xs font-bold bg-[var(--primary-hover)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
               style={{ borderRadius: 'var(--radius-sm)' }}
             >
               Add Sample Redaction Box
@@ -284,7 +284,7 @@ export function ImageCompareTool() {
     <div className="space-y-4">
       <div className="flex flex-wrap items-center justify-between gap-2 p-3 bg-[var(--surface)] jk-surface">
         <div className="flex flex-wrap items-center gap-2">
-          <label className="px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
+          <label className="px-3 py-1.5 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
             Before Image
             <input
               type="file"
@@ -293,7 +293,7 @@ export function ImageCompareTool() {
               onChange={(e) => e.target.files?.[0] && void handleFile(e.target.files[0], 'before')}
             />
           </label>
-          <label className="px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-sky)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
+          <label className="px-3 py-1.5 text-xs font-extrabold bg-[var(--primary-hover)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
             After Image
             <input
               type="file"
@@ -360,7 +360,7 @@ export function ImageCompareTool() {
           <button
             type="button"
             onClick={loadSamplePair}
-            className="px-4 py-2 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+            className="px-4 py-2 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             Load Sample Pair

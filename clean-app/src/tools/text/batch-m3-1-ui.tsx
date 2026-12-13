@@ -200,7 +200,7 @@ export function BatchM31Tool({ tool, initialFile, onClearInitialFile }: ToolComp
             setInput(getDefaultSample(slug));
             setLoadedFileName(null);
           }}
-          className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm rounded-[var(--radius-sm)] cursor-pointer"
+          className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm rounded-[var(--radius-sm)] cursor-pointer"
         >
           <RotateCcw className="w-3.5 h-3.5" aria-hidden="true" />
           <span className="hidden sm:inline">Sample</span>
@@ -213,7 +213,7 @@ export function BatchM31Tool({ tool, initialFile, onClearInitialFile }: ToolComp
   const pillCls = (active: boolean) =>
     `px-2.5 py-1 text-xs font-bold cursor-pointer jk-tactile-sm rounded-[var(--radius-sm)] ${
       active
-        ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]'
+        ? 'bg-[var(--primary)] text-[var(--on-accent)]'
         : 'bg-[var(--surface)] text-[var(--ink)]'
     }`;
 
@@ -247,7 +247,7 @@ export function BatchM31Tool({ tool, initialFile, onClearInitialFile }: ToolComp
       disabled={!text}
       className={`inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold jk-tactile-sm rounded-[var(--radius-sm)] cursor-pointer disabled:opacity-50 shrink-0 ${
         accent
-          ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]'
+          ? 'bg-[var(--primary)] text-[var(--on-accent)]'
           : 'bg-[var(--surface)] text-[var(--ink)]'
       }`}
     >

@@ -395,7 +395,7 @@ export function ImageGeometryTool({
               onClick={() => setFlipH((v) => !v)}
               aria-pressed={flipH}
               className={`inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold jk-tactile-sm cursor-pointer ${
-                flipH ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'
+                flipH ? 'bg-[var(--primary)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'
               }`}
               style={{ borderRadius: 'var(--radius-sm)' }}
             >
@@ -407,7 +407,7 @@ export function ImageGeometryTool({
               onClick={() => setFlipV((v) => !v)}
               aria-pressed={flipV}
               className={`inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold jk-tactile-sm cursor-pointer ${
-                flipV ? 'bg-[var(--accent-yellow)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'
+                flipV ? 'bg-[var(--primary)] text-[var(--on-accent)]' : 'bg-[var(--surface)]'
               }`}
               style={{ borderRadius: 'var(--radius-sm)' }}
             >

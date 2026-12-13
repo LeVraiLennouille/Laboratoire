@@ -37,7 +37,7 @@ function FontPairingPanel() {
               onClick={() => setMood(m)}
               className="px-3 py-1 text-xs font-extrabold uppercase jk-tactile-sm cursor-pointer"
               style={{
-                backgroundColor: mood === m ? 'var(--accent-yellow)' : 'var(--surface)',
+                backgroundColor: mood === m ? 'var(--primary)' : 'var(--surface)',
                 color: mood === m ? '#111111' : 'var(--ink)',
                 borderRadius: 'var(--radius-sm)'
               }}
@@ -118,7 +118,7 @@ function FontInspectorPanel({
         <button
           type="button"
           onClick={() => fileRef.current?.click()}
-          className="px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+          className="px-3 py-1.5 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
           style={{ borderRadius: 'var(--radius-sm)' }}
         >
           Open Font (.ttf / .otf / .woff)

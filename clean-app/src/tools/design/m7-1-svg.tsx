@@ -148,7 +148,7 @@ export function SvgSuite({
           <button
             type="button"
             onClick={() => fileRef.current?.click()}
-            className="px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
+            className="px-3 py-1.5 text-xs font-extrabold bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             Open SVG File
@@ -219,7 +219,7 @@ export function SvgSuite({
       </div>
 
       {inspection.securityWarnings.length > 0 && (
-        <div className="jk-surface p-3 bg-[var(--accent-yellow)] text-[var(--on-accent)] text-xs font-bold">
+        <div className="jk-surface p-3 bg-[var(--primary)] text-[var(--on-accent)] text-xs font-bold">
           Security notice: {inspection.securityWarnings.join(' ')}
         </div>
       )}
@@ -317,7 +317,7 @@ export function SvgSuite({
                   onClick={() => setStudioTab(id as typeof studioTab)}
                   className="px-3 py-1 text-xs font-extrabold jk-tactile-sm cursor-pointer"
                   style={{
-                    backgroundColor: studioTab === id ? 'var(--accent-yellow)' : 'var(--surface)',
+                    backgroundColor: studioTab === id ? 'var(--primary)' : 'var(--surface)',
                     color: studioTab === id ? '#111111' : 'var(--ink)',
                     borderRadius: 'var(--radius-sm)'
                   }}
