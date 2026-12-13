@@ -126,7 +126,7 @@ export function SocialCharacterCounterWorkspace({
                 </div>
                 <div className="h-2.5 w-full bg-[var(--bg-subtle)] rounded border border-[var(--ink)] overflow-hidden">
                   <div
-                    className="h-full transition-all duration-150"
+                    className="h-full transition-[width] duration-150 ease-out"
                     style={{ width: `${p.percent}%`, backgroundColor: barColor }}
                   />
                 </div>

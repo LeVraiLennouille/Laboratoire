@@ -94,16 +94,7 @@ export default function App() {
 
   useEffect(() => {
     if (isSupportDismissed()) return;
-    if (hasSupportQueryParam()) {
-      setSupportOpen(true);
-      return;
-    }
-    const timer = window.setTimeout(() => {
-      if (!isSupportDismissed()) {
-        setSupportOpen(true);
-      }
-    }, 60_000);
-    return () => window.clearTimeout(timer);
+    if (hasSupportQueryParam()) setSupportOpen(true);
   }, []);
 
   const openFileInRouter = useCallback(

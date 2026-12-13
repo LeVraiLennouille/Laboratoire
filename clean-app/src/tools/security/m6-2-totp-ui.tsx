@@ -192,7 +192,7 @@ export function TotpGeneratorView() {
 
             <div className="w-full h-3 bg-[var(--bg-subtle)] overflow-hidden" style={{ border: 'var(--border)', borderRadius: 'var(--radius-sm)' }}>
               <div
-                className="h-full bg-[var(--accent-yellow)] transition-all duration-300"
+                className="h-full bg-[var(--accent-yellow)] transition-[width] duration-300 ease-linear"
                 style={{ width: `${progressPct}%` }}
               />
             </div>

@@ -173,7 +173,29 @@
       ],
       "manageBtn": "Gérer ou effacer les données locales dans les Paramètres",
       "badge": "ZÉRO ENVOI · ZÉRO TÉLÉMÉTRIE",
-      "contactLink": "Une question ? lennouille.fr/contact"
+      "contactLink": "Une question ? lennouille.fr/contact",
+      "sections": [
+        {
+          "title": "Qui édite ce site",
+          "body": "Laboratoire est édité par Lennouille. Contact : lennouille.fr/contact."
+        },
+        {
+          "title": "Hébergement",
+          "body": "Le site est hébergé par GitHub Pages (GitHub, Inc.). Pour la sécurité du service, GitHub enregistre notamment l’adresse IP des visiteurs. Vos fichiers, eux, restent sur votre appareil."
+        },
+        {
+          "title": "Cookies et traceurs",
+          "body": "Aucun traceur publicitaire ni de mesure d’audience. Le stockage local sert uniquement au fonctionnement que vous demandez : aucun bandeau de consentement n’est donc nécessaire."
+        },
+        {
+          "title": "Durée de conservation",
+          "body": "Les données locales restent dans votre navigateur jusqu’à ce que vous les effaciez, dans les Paramètres ou depuis votre navigateur."
+        },
+        {
+          "title": "Vos droits",
+          "body": "Vous pouvez demander l’accès, la rectification ou l’effacement de vos données personnelles, ou vous opposer à leur traitement, via la page de contact. Vous pouvez aussi saisir la CNIL (cnil.fr)."
+        }
+      ]
     },
     "settings": {
       "title": "Paramètres",
@@ -187,14 +209,18 @@
       "supportResetLabel": "Afficher le rappel pour découvrir Lennouille",
       "supportResetBtn": "Ouvrir le rappel maintenant",
       "dataTitle": "Données locales du navigateur",
-      "dataDesc": "Supprime toutes les clés jk_* de localStorage et efface la base IndexedDB laboratoire-local-db.",
+      "dataDesc": "Supprime vos préférences, favoris, récents et projets LaTeX enregistrés dans ce navigateur.",
       "clearDataBtn": "Effacer toutes les données locales",
-      "clearedNotice": "Toutes les préférences locales, favoris, récents et données IndexedDB ont été effacés."
+      "clearedNotice": "Toutes les préférences locales, favoris, récents et données IndexedDB ont été effacés.",
+      "clearTitle": "Effacer définitivement vos données locales ?",
+      "clearBody": "Vos préférences, favoris, récents et projets LaTeX enregistrés sur cet appareil seront supprimés. Cette action est irréversible.",
+      "clearConfirm": "Effacer les données",
+      "clearCancel": "Conserver les données"
     },
     "notFound": {
       "title": "Page introuvable",
-      "desc": "L'itinéraire demandé n'est pas enregistré dans cet espace de travail.",
-      "backHome": "Retour au tableau de bord",
+      "desc": "Cette adresse ne correspond à aucune page. Revenez à l’accueil ou cherchez un outil.",
+      "backHome": "Retour à l’accueil",
       "openSearch": "Rechercher des outils (⌘K)"
     }
   },

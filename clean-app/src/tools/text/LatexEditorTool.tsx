@@ -297,7 +297,7 @@ export default function LatexEditorTool({ initialFile, onClearInitialFile }: Too
               ? 'TeX Live assets are bundled locally in this extension. Projects and PDFs never leave this device.'
               : 'The first compile downloads TeX Live (~63 MB) into this browser once. Projects and PDFs never leave this device.'}
           </p>
-          <button type="button" aria-label="Dismiss notice" onClick={() => { setNoticeDismissed(true); try { localStorage.setItem(NOTICE_DISMISS_KEY, '1'); } catch { /* ignore */ } }} className="p-1 rounded hover:bg-black/10 cursor-pointer shrink-0">
+          <button type="button" aria-label="Masquer l’avis" onClick={() => { setNoticeDismissed(true); try { localStorage.setItem(NOTICE_DISMISS_KEY, '1'); } catch { /* ignore */ } }} className="p-1 rounded hover:bg-black/10 cursor-pointer shrink-0">
             <X className="w-4 h-4" />
           </button>
         </div>
@@ -506,7 +506,7 @@ export default function LatexEditorTool({ initialFile, onClearInitialFile }: Too
                   <div className="font-mono-jk text-[11px] text-[var(--ink-muted)]">{Object.keys(p.files).length} files · main: {p.mainFile}</div>
                 </div>
                 <div className="flex items-center gap-1.5 shrink-0">
-                  <button type="button" onClick={() => { setActiveProjectId(p.id); setActiveFile(p.mainFile); setPdfBytes(null); try { localStorage.setItem(ACTIVE_PROJECT_KEY, p.id); } catch { /* ignore */ } setProjectsModalOpen(false); }} className="px-2.5 py-1 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer">Open</button>
+                  <button type="button" onClick={() => { setActiveProjectId(p.id); setActiveFile(p.mainFile); setPdfBytes(null); try { localStorage.setItem(ACTIVE_PROJECT_KEY, p.id); } catch { /* ignore */ } setProjectsModalOpen(false); }} className="px-2.5 py-1 text-xs font-extrabold bg-[var(--accent-yellow)] text-[var(--on-accent)] jk-tactile-sm cursor-pointer">Ouvrir</button>
                   {projects.length > 1 && (
                     <button type="button" aria-label={`Delete project ${p.name}`} onClick={() => { void idbDeleteLatexProject(p.id); const rem = projects.filter((x) => x.id !== p.id); setProjects(rem); if (activeProjectId === p.id && rem[0]) { setActiveProjectId(rem[0].id); setActiveFile(rem[0].mainFile); } }} className="p-1.5 text-[var(--accent-coral)] cursor-pointer">
                       <Trash2 className="w-4 h-4" />

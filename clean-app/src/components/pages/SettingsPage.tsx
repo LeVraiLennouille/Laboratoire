@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useRef } from 'react';
 import { Monitor, Moon, Sun, Trash2 } from 'lucide-react';
 import type { ThemeMode } from '../../types/tool';
 import { useT } from '../../i18n';
@@ -25,7 +25,10 @@ export function SettingsPage({ onOpenSupportDialog }: SettingsPageProps) {
     { mode: 'system', label: t('pages.settings.themeSystem'), icon: Monitor }
   ];
 
+  const confirmRef = useRef<HTMLDialogElement>(null);
+
   const handleClear = async () => {
+    confirmRef.current?.close();
     await clearAllLocalData();
     setCleared(true);
   };
@@ -110,7 +113,7 @@ export function SettingsPage({ onOpenSupportDialog }: SettingsPageProps) {
         <div className="flex flex-wrap items-center gap-3">
           <button
             type="button"
-            onClick={handleClear}
+            onClick={() => confirmRef.current?.showModal()}
             className="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-extrabold jk-tactile-sm cursor-pointer"
             style={{
               backgroundColor: 'var(--accent-coral)',
@@ -124,10 +127,21 @@ export function SettingsPage({ onOpenSupportDialog }: SettingsPageProps) {
           </button>
 
           {cleared && (
-            <span className="jk-pill jk-pill-mint">{t('pages.settings.clearedNotice')}</span>
+            <span role="status" className="jk-pill jk-pill-mint">{t('pages.settings.clearedNotice')}</span>
           )}
         </div>
       </section>
+
+      <dialog ref={confirmRef} className="jk-dialog" aria-labelledby="clear-title">
+        <div className="p-6 space-y-4">
+          <h2 id="clear-title" className="text-xl font-extrabold">{t('pages.settings.clearTitle')}</h2>
+          <p className="text-sm">{t('pages.settings.clearBody')}</p>
+          <div className="flex flex-wrap gap-3">
+            <button type="button" autoFocus onClick={() => confirmRef.current?.close()} className="px-4 py-2.5 text-sm font-extrabold jk-tactile-sm rounded-lg cursor-pointer">{t('pages.settings.clearCancel')}</button>
+            <button type="button" onClick={handleClear} className="px-4 py-2.5 text-sm font-extrabold rounded-lg cursor-pointer bg-[var(--accent-coral)] text-[var(--on-accent)]">{t('pages.settings.clearConfirm')}</button>
+          </div>
+        </div>
+      </dialog>
     </div>
   );
 }

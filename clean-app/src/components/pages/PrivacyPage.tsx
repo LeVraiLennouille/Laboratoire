@@ -64,6 +64,13 @@ export function PrivacyPage({ onNavigate }: PrivacyPageProps) {
           </a>
         </div>
       </section>
+
+      {(translateList('pages.privacy.sections') as unknown as { title: string; body: string }[]).map((s) => (
+        <section key={s.title} className="p-6 bg-[var(--surface)] jk-surface space-y-2">
+          <h2 className="text-lg font-extrabold">{s.title}</h2>
+          <p className="text-sm text-[var(--ink-muted)] leading-relaxed">{s.body}</p>
+        </section>
+      ))}
     </div>
   );
 }
