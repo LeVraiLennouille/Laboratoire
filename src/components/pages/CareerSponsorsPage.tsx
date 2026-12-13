@@ -35,7 +35,7 @@ export function CareerSponsorsPage() {
             height={48}
             className="w-12 h-12 shrink-0"
             style={{
-              backgroundColor: 'var(--primary)',
+              backgroundColor: '#0A4AB5',
               border: '2px solid var(--line)',
               borderRadius: 'var(--radius-sm)'
             }}

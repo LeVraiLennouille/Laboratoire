@@ -163,7 +163,13 @@ export function Sidebar({
           className="flex items-center gap-2.5 min-w-0 cursor-pointer text-start"
         >
           {collapsed ? (
-            <img src={resolveAssetUrl('icon.svg')} alt="Laboratoire" width={32} height={32} className="w-8 h-8 shrink-0 rounded-lg" />
+            <img
+              src={resolveAssetUrl(resolvedTheme === 'dark' ? 'icon.svg' : 'brand/mark.svg')}
+              alt="Laboratoire"
+              width={32}
+              height={32}
+              className="w-8 h-8 shrink-0"
+            />
           ) : (
             <img
               src={resolveAssetUrl(resolvedTheme === 'dark' ? 'brand/laboratoire-white.svg' : 'brand/laboratoire.svg')}
