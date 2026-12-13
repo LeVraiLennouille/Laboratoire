@@ -199,11 +199,11 @@ describe('M5.5 PDF document generator (pdf-lib)', () => {
     for (const slug of DOC_SLUGS) {
       const doc = createDefaultDocument(slug);
       const bytes = await generateBusinessDocumentPdf(doc);
-      expect(bytes[0]).toBe(0x25); // %
-      expect(bytes[1]).toBe(0x50); // P
-      expect(bytes[2]).toBe(0x44); // D
-      expect(bytes[3]).toBe(0x46); // F
-      expect(bytes[4]).toBe(0x2d); // -
+      expect(bytes[0]).toBe(0x25);
+      expect(bytes[1]).toBe(0x50);
+      expect(bytes[2]).toBe(0x44);
+      expect(bytes[3]).toBe(0x46);
+      expect(bytes[4]).toBe(0x2d);
       const loaded = await PDFDocument.load(bytes);
       expect(loaded.getPageCount()).toBeGreaterThanOrEqual(1);
     }

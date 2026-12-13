@@ -334,11 +334,11 @@ describe('M7.1 Typography, Layout & Local Font Parsing', () => {
     const dirEnd = 44 + 20;
     const woff = new Uint8Array(dirEnd + headZ.length);
     const wv = new DataView(woff.buffer);
-    woff.set([0x77, 0x4f, 0x46, 0x46], 0); // wOFF
+    woff.set([0x77, 0x4f, 0x46, 0x46], 0);
     wv.setUint32(4, 0x00010000, false);
     wv.setUint32(8, woff.length, false);
     wv.setUint16(12, 1, false);
-    woff.set([0x68, 0x65, 0x61, 0x64], 44); // head
+    woff.set([0x68, 0x65, 0x61, 0x64], 44);
     wv.setUint32(48, dirEnd, false);
     wv.setUint32(52, headZ.length, false);
     wv.setUint32(56, headRaw.length, false);

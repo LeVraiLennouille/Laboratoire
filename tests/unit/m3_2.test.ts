@@ -67,10 +67,10 @@ describe('M3.2 Registry & Locale Metadata', () => {
 
 describe('M3.2 Counters, Reading Time & Analyzer', () => {
   it('character-counter handles grapheme clusters (emoji ZWJ, combining marks) & UTF-8 bytes', () => {
-    const family = '👨‍👩‍👧‍👦'; // 1 grapheme, 11 UTF-16 code units, 25 UTF-8 bytes
-    const combining = 'cafe\u0301'; // 4 graphemes
+    const family = '👨‍👩‍👧‍👦';
+    const combining = 'cafe\u0301';
     const stats = countCharacters(`${family} ${combining}!`);
-    expect(stats.total).toBe(7); // family(1) + space(1) + café(4) + !(1)
+    expect(stats.total).toBe(7);
     expect(stats.withoutSpaces).toBe(6);
     expect(stats.whitespace).toBe(1);
     expect(stats.punctuation).toBe(1);

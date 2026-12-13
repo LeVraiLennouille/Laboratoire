@@ -37,15 +37,15 @@ export type FilterPresetId =
   | 'blueprint';
 
 export interface ImageEffectsParams {
-  brightness: number; // -100..100
-  contrast: number; // -100..100
-  saturation: number; // -100..100
-  hue: number; // -180..180
-  blur: number; // 0..20
-  sharpen: number; // 0..100
-  sepia: number; // 0..100
-  vignette: number; // 0..100
-  grain: number; // 0..100
+  brightness: number;
+  contrast: number;
+  saturation: number;
+  hue: number;
+  blur: number;
+  sharpen: number;
+  sepia: number;
+  vignette: number;
+  grain: number;
 }
 
 export function createPixelBuffer(

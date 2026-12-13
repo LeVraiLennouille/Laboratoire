@@ -17,7 +17,7 @@ import {
 } from './encoding-crypto';
 import { assertSafeRegex, ReDoSGuardError, REGEX_MAX_INPUT_LENGTH } from './dev-utilities';
 
-const JKENC_MAGIC = new Uint8Array([0x4a, 0x4b, 0x45, 0x4e, 0x43]); // "JKENC"
+const JKENC_MAGIC = new Uint8Array([0x4a, 0x4b, 0x45, 0x4e, 0x43]);
 const JKENC_VERSION = 0x01;
 const JKENC_ALG_AES_GCM_PBKDF2 = 0x01;
 const JKENC_KIND_TEXT = 0x01;

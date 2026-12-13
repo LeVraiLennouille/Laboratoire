@@ -293,7 +293,7 @@ export function PdfPageCanvas({
   testId = 'pdf-render-canvas'
 }: {
   pdfBytes: Uint8Array;
-  pageNumber: number; // 1-based
+  pageNumber: number;
   scale?: number;
   rotationDelta?: number;
   onDimensions?: (dims: { width: number; height: number }) => void;

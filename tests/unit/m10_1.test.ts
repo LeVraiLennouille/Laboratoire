@@ -142,7 +142,7 @@ describe('audio-dsp WAV codec and container inspection', () => {
 
   it('inspects FLAC, OGG Opus, MP3 ID3v2, M4A, and WebM headers', () => {
     const flac = new Uint8Array(42);
-    flac.set([0x66, 0x4c, 0x61, 0x43, 0x00, 0x00, 0x00, 0x22], 0); // fLaC + STREAMINFO
+    flac.set([0x66, 0x4c, 0x61, 0x43, 0x00, 0x00, 0x00, 0x22], 0);
     flac[18] = (44100 >> 12) & 0xff;
     flac[19] = (44100 >> 4) & 0xff;
     flac[20] = ((44100 & 0x0f) << 4) | (1 << 1) | 0;
@@ -155,10 +155,10 @@ describe('audio-dsp WAV codec and container inspection', () => {
     expect(flacInfo.bitDepth).toBe(16);
 
     const ogg = new Uint8Array(48);
-    ogg.set([0x4f, 0x67, 0x67, 0x53], 0); // OggS
-    ogg[26] = 1; // 1 segment
-    ogg.set([0x4f, 0x70, 0x75, 0x73, 0x48, 0x65, 0x61, 0x64], 28); // OpusHead
-    ogg[37] = 2; // channels
+    ogg.set([0x4f, 0x67, 0x67, 0x53], 0);
+    ogg[26] = 1;
+    ogg.set([0x4f, 0x70, 0x75, 0x73, 0x48, 0x65, 0x61, 0x64], 28);
+    ogg[37] = 2;
     new DataView(ogg.buffer).setUint32(40, 48000, true);
     const oggInfo = inspectAudioContainer(ogg, 'voice.ogg');
     expect(oggInfo.format).toBe('OGG');
@@ -167,11 +167,11 @@ describe('audio-dsp WAV codec and container inspection', () => {
     expect(oggInfo.sampleRate).toBe(48000);
 
     const mp3 = new Uint8Array(64);
-    mp3.set([0x49, 0x44, 0x33, 0x03, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00], 0); // ID3v2.3.0, size 0
+    mp3.set([0x49, 0x44, 0x33, 0x03, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00], 0);
     mp3[10] = 0xff;
-    mp3[11] = 0xfb; // MPEG1 Layer3
-    mp3[12] = 0x90; // 128kbps (9), 44100Hz (0)
-    mp3[13] = 0x40; // Joint Stereo
+    mp3[11] = 0xfb;
+    mp3[12] = 0x90;
+    mp3[13] = 0x40;
     const mp3Info = inspectAudioContainer(mp3, 'song.mp3');
     expect(mp3Info.format).toBe('MP3');
     expect(mp3Info.sampleRate).toBe(44100);
@@ -180,7 +180,7 @@ describe('audio-dsp WAV codec and container inspection', () => {
 
     const m4a = new Uint8Array(16);
     m4a.set([0x00, 0x00, 0x00, 0x10], 0);
-    m4a.set([0x66, 0x74, 0x79, 0x70, 0x4d, 0x34, 0x41, 0x20], 4); // ftypM4A
+    m4a.set([0x66, 0x74, 0x79, 0x70, 0x4d, 0x34, 0x41, 0x20], 4);
     expect(inspectAudioContainer(m4a, 'clip.m4a').format).toBe('M4A');
 
     const webm = new Uint8Array([0x1a, 0x45, 0xdf, 0xa3, 0x9f]);

@@ -285,9 +285,9 @@ export async function generateSamplePdf(variant: SamplePdfVariant = 'standard'):
 
   if (variant === 'with-blanks') {
     drawDecoratedPage('CONTENT PAGE 1', 'First active page', [1, 0.85, 0.3], 1, 4, fontBold, fontReg);
-    doc.addPage(PageSizes.Letter); // Page 2: genuinely blank
+    doc.addPage(PageSizes.Letter);
     drawDecoratedPage('CONTENT PAGE 3', 'Second active page', [0.43, 0.91, 0.72], 3, 4, fontBold, fontReg);
-    doc.addPage(PageSizes.Letter); // Page 4: genuinely blank
+    doc.addPage(PageSizes.Letter);
     return doc.save();
   }
 

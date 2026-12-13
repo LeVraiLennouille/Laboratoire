@@ -788,10 +788,10 @@ export function generateOgMetaTags(input: OgMetaInput): string {
 }
 
 
-const BOLD_UPPER_START = 0x1d5d4; // Mathematical Sans-Serif Bold A
+const BOLD_UPPER_START = 0x1d5d4;
 const BOLD_LOWER_START = 0x1d5ee;
 const BOLD_DIGIT_START = 0x1d7ec;
-const ITALIC_UPPER_START = 0x1d608; // Mathematical Sans-Serif Italic A
+const ITALIC_UPPER_START = 0x1d608;
 const ITALIC_LOWER_START = 0x1d622;
 
 export function toUnicodeBold(text: string): string {

@@ -7,7 +7,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '..');
 const distExt = path.join(rootDir, 'dist-ext');
 const zipPath = path.join(rootDir, 'laboratoire-ext.zip');
-const MAX_ZIP_BYTES = 2 * 1024 * 1024 * 1024; // 2 GiB CWS max
+const MAX_ZIP_BYTES = 2 * 1024 * 1024 * 1024;
 
 if (!fs.existsSync(distExt)) {
   console.error('[build-ext-zip] dist-ext/ does not exist. Run npm run build:ext first.');

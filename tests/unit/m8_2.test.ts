@@ -232,7 +232,7 @@ describe('M8.2 Pixel Shaders, LUTs, Halftone, Pixel Art & CVD Simulation', () =>
 
     const sol = applySolarize(duoGrad, 128, 'above');
     expect(sol.data[0]).toBe(0);
-    expect(sol.data[4]).toBe(0); // 255 inverted to 0
+    expect(sol.data[4]).toBe(0);
 
     const post = applyPosterize(makeSolidBuffer(1, 1, 140, 20, 240), 2);
     expect(Array.from(post.data.slice(0, 3))).toEqual([255, 0, 255]);
@@ -320,9 +320,9 @@ describe('M8.2 Palette Extraction & Background / Signature Removal', () => {
   it('removes green screen, white background, auto background, and extracts signatures cleanly', () => {
     const greenSample = createSamplePixelBuffer('green-screen-remover', 80, 60);
     const keyed = removeGreenScreen(greenSample, '#00E640', 55, 20, 75);
-    expect(keyed.data[3]).toBe(0); // corner green made transparent
+    expect(keyed.data[3]).toBe(0);
     const centerIdx = (Math.floor(60 * 0.36) * 80 + 40) * 4;
-    expect(keyed.data[centerIdx + 3]).toBe(255); // subject opaque
+    expect(keyed.data[centerIdx + 3]).toBe(255);
 
     const whiteBuf = makeSolidBuffer(12, 12, 255, 255, 255);
     for (let y = 3; y <= 8; y++) {
@@ -336,8 +336,8 @@ describe('M8.2 Palette Extraction & Background / Signature Removal', () => {
       }
     }
     const contig = removeWhiteBackground(whiteBuf, 230, 15, true);
-    expect(contig.data[3]).toBe(0); // outer border removed
-    expect(contig.data[(5 * 12 + 5) * 4 + 3]).toBe(255); // enclosed white preserved
+    expect(contig.data[3]).toBe(0);
+    expect(contig.data[(5 * 12 + 5) * 4 + 3]).toBe(255);
 
     const globalWhite = removeWhiteBackground(whiteBuf, 230, 15, false);
     expect(globalWhite.data[(5 * 12 + 5) * 4 + 3]).toBe(0);
@@ -349,7 +349,7 @@ describe('M8.2 Palette Extraction & Background / Signature Removal', () => {
 
     const sigSample = createSamplePixelBuffer('signature-extractor', 120, 80);
     const sigOut = extractSignature(sigSample, 180, 1.8, '#111111');
-    expect(sigOut.data[3]).toBe(0); // shaded paper removed
+    expect(sigOut.data[3]).toBe(0);
     let opaqueInkPixels = 0;
     for (let i = 3; i < sigOut.data.length; i += 4) {
       if (sigOut.data[i] > 180) opaqueInkPixels++;

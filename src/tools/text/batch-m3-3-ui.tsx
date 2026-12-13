@@ -22,7 +22,7 @@ function useCopyButton() {
       await navigator.clipboard.writeText(text);
       setCopied(true);
       window.setTimeout(() => setCopied(false), 1500);
-    } catch { /* ignore clipboard failure */ }
+    } catch { }
   }, []);
   return { copied, copy };
 }

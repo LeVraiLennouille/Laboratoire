@@ -168,7 +168,7 @@ function UnicodeInspectorView({ initialFile, onClearInitialFile }: { initialFile
     if (initialFile) {
       void initialFile.text().then((c) => setText(c.slice(0, 4096))).finally(() => onClearInitialFile?.());
     }
-  }, [initialFile]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [initialFile]);
 
   const inspected = useMemo(() => inspectUnicode(text), [text]);
   const filteredRefs = useMemo(() => {
@@ -186,7 +186,7 @@ function UnicodeInspectorView({ initialFile, onClearInitialFile }: { initialFile
       await navigator.clipboard?.writeText(val);
       setCopiedCode(key);
       window.setTimeout(() => setCopiedCode(null), 1200);
-    } catch { /* clipboard unavailable */ }
+    } catch { }
   };
 
   return (
@@ -320,7 +320,7 @@ function ConverterWorkspace({ slug, initialFile, onClearInitialFile }: { slug: s
 
   useEffect(() => {
     if (initialFile) void loadLocalFile(initialFile).finally(() => onClearInitialFile?.());
-  }, [initialFile]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [initialFile]);
 
   const { output, error } = useMemo(() => {
     if (binaryFile && slug === 'base64' && direction === 'encode') {

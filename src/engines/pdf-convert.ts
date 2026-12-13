@@ -171,8 +171,8 @@ export type RenderImageFormat = 'png' | 'jpg' | 'webp';
 
 export interface RenderPdfOptions {
   format: RenderImageFormat;
-  scale?: number; // 1, 2, 3
-  quality?: number; // 0.1..1.0
+  scale?: number;
+  quality?: number;
   pageRange?: string;
   background?: 'white' | 'transparent';
   borderFrame?: boolean;
@@ -2090,7 +2090,7 @@ export function createSolidSamplePngBytes(width = 64, height = 64, rgbColor: [nu
   const raw = new Uint8Array(stride * height);
   for (let y = 0; y < height; y++) {
     const rowStart = y * stride;
-    raw[rowStart] = 0; // filter None
+    raw[rowStart] = 0;
     for (let x = 0; x < width; x++) {
       const px = rowStart + 1 + x * 3;
       const border = x < 3 || y < 3 || x >= width - 3 || y >= height - 3;
@@ -2103,8 +2103,8 @@ export function createSolidSamplePngBytes(width = 64, height = 64, rgbColor: [nu
   const ihdrView = new DataView(ihdr.buffer);
   ihdrView.setUint32(0, width, false);
   ihdrView.setUint32(4, height, false);
-  ihdr[8] = 8; // bit depth
-  ihdr[9] = 2; // RGB
+  ihdr[8] = 8;
+  ihdr[9] = 2;
   const idat = zlibSync(raw);
   const sig = new Uint8Array([137, 80, 78, 71, 13, 10, 26, 10]);
   const c1 = makePngChunk('IHDR', ihdr);

@@ -338,7 +338,7 @@ export function calculateWorkingDays(
   startYmd: string,
   endYmd: string,
   options?: {
-    weekendDays?: number[]; // 0=Sun..6=Sat, default [0, 6]
+    weekendDays?: number[];
     holidays?: string[];
     includeEndDate?: boolean;
   }
@@ -409,7 +409,7 @@ export interface IsoWeekInfo {
   date: string;
   isoWeek: number;
   isoYear: number;
-  isoWeekday: number; // 1=Mon..7=Sun
+  isoWeekday: number;
   weekdayName: string;
   dayOfYear: number;
   daysInYear: number;

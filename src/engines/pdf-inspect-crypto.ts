@@ -260,7 +260,7 @@ export async function createSamplePdf(
 
     for (let idx = 0; idx < slides.length; idx++) {
       const s = slides[idx];
-      const page = doc.addPage([842, 474]); // 16:9 landscape slide
+      const page = doc.addPage([842, 474]);
       page.drawRectangle({
         x: 0,
         y: 0,

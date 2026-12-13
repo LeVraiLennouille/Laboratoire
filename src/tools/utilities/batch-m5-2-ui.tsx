@@ -47,7 +47,7 @@ export function useM52HeaderActions(slug: string, copyText: string, exportObj: u
 
   const handleCopy = useCallback(async () => {
     if (!copyText) return;
-    try { await navigator.clipboard.writeText(copyText); setCopied(true); window.setTimeout(() => setCopied(false), 1400); } catch { /* noop */ }
+    try { await navigator.clipboard.writeText(copyText); setCopied(true); window.setTimeout(() => setCopied(false), 1400); } catch { }
   }, [copyText]);
 
   const handleExport = useCallback(() => {

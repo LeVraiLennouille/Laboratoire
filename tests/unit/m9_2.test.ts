@@ -125,7 +125,7 @@ describe('pdf-convert engine', () => {
     );
     const a4Doc = await PDFDocument.load(a4Out.pdfBytes);
     const size = a4Doc.getPage(0).getSize();
-    expect(size.width).toBeGreaterThan(size.height); // auto landscape for wide image
+    expect(size.width).toBeGreaterThan(size.height);
   });
 
   it('converts plain text and Markdown into paginated PDFs', async () => {

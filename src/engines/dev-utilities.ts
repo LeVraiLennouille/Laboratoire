@@ -1816,7 +1816,7 @@ export function compareParsedSemver(a: ParsedSemver, b: ParsedSemver): -1 | 0 | 
     const aNum = typeof ai === 'number';
     const bNum = typeof bi === 'number';
     if (aNum && bNum) return (ai as number) > (bi as number) ? 1 : -1;
-    if (aNum) return -1; // numeric < alphanumeric
+    if (aNum) return -1;
     if (bNum) return 1;
     return String(ai) > String(bi) ? 1 : -1;
   }

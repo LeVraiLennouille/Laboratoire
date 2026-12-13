@@ -3,38 +3,38 @@ import { unzlibSync } from 'fflate';
 
 
 export interface RgbaColor {
-  r: number; // 0-255
-  g: number; // 0-255
-  b: number; // 0-255
-  a: number; // 0-1
+  r: number;
+  g: number;
+  b: number;
+  a: number;
 }
 
 export interface HslColor {
-  h: number; // 0-360
-  s: number; // 0-100
-  l: number; // 0-100
+  h: number;
+  s: number;
+  l: number;
   a: number;
 }
 
 export interface HsvColor {
-  h: number; // 0-360
-  s: number; // 0-100
-  v: number; // 0-100
+  h: number;
+  s: number;
+  v: number;
   a: number;
 }
 
 export interface OklchColor {
-  l: number; // 0-1
-  c: number; // 0-~0.4
-  h: number; // 0-360
+  l: number;
+  c: number;
+  h: number;
   a: number;
 }
 
 export interface CmykColor {
-  c: number; // 0-100
-  m: number; // 0-100
-  y: number; // 0-100
-  k: number; // 0-100
+  c: number;
+  m: number;
+  y: number;
+  k: number;
 }
 
 export type ColorBlindnessType =
@@ -925,11 +925,11 @@ export function generateTextShadowCss(layers: readonly TextShadowLayer[]): { val
 
 export interface GlassmorphismConfig {
   tintHex: string;
-  opacity: number; // 0-1
-  blur: number; // px
-  saturation: number; // %
-  borderOpacity: number; // 0-1
-  radius: number; // px
+  opacity: number;
+  blur: number;
+  saturation: number;
+  borderOpacity: number;
+  radius: number;
 }
 
 export function generateGlassmorphismCss(cfg: GlassmorphismConfig): string {
@@ -949,7 +949,7 @@ export interface NeumorphismConfig {
   bgHex: string;
   distance: number;
   blur: number;
-  intensity: number; // 0.05 - 0.5
+  intensity: number;
   radius: number;
   shape: 'flat' | 'concave' | 'convex' | 'pressed';
 }
@@ -1082,7 +1082,7 @@ export function generateCssButtonCode(cfg: CssButtonConfig): { css: string; html
 
 export interface BlobConfig {
   points: number;
-  contrast: number; // 0-1
+  contrast: number;
   seed: number;
   fillHex: string;
   endHex: string;
@@ -1148,7 +1148,7 @@ export function generateBlobSvg(cfg: BlobConfig): {
 export interface GradientStop {
   id: string;
   color: string;
-  position: number; // 0-100
+  position: number;
 }
 
 export interface GradientConfig {
@@ -1178,10 +1178,10 @@ export function generateGradientCss(cfg: GradientConfig): { value: string; css: 
 
 export interface MeshNode {
   id: string;
-  x: number; // 0-100
-  y: number; // 0-100
+  x: number;
+  y: number;
   color: string;
-  spread: number; // 20-85
+  spread: number;
 }
 
 export function generateMeshGradient(baseHex: string, nodes: readonly MeshNode[]): {
@@ -1323,9 +1323,9 @@ export function generateSvgPattern(cfg: SvgPatternConfig): {
 
 export interface CssNoiseConfig {
   bgHex: string;
-  baseFrequency: number; // 0.2 - 1.5
-  numOctaves: number; // 1 - 6
-  opacity: number; // 0.02 - 0.5
+  baseFrequency: number;
+  numOctaves: number;
+  opacity: number;
   monochrome: boolean;
 }
 
@@ -1350,8 +1350,8 @@ export function generateCssNoise(cfg: CssNoiseConfig): {
 export interface NoiseBitmapConfig {
   bgHex: string;
   tintHex: string;
-  intensity: number; // 0-1
-  scale: number; // 1-8
+  intensity: number;
+  scale: number;
   monochrome: boolean;
   seed: number;
 }
@@ -2158,7 +2158,7 @@ export function createSampleSfntFont(): Uint8Array {
   const head = new Uint8Array(54);
   const headV = new DataView(head.buffer);
   headV.setUint32(0, 0x00010000, false);
-  headV.setUint16(18, 1000, false); // unitsPerEm
+  headV.setUint16(18, 1000, false);
   headV.setInt16(36, -120, false);
   headV.setInt16(38, -220, false);
   headV.setInt16(40, 980, false);
@@ -2178,8 +2178,8 @@ export function createSampleSfntFont(): Uint8Array {
 
   const os2 = new Uint8Array(78);
   const os2V = new DataView(os2.buffer);
-  os2V.setUint16(4, 700, false); // Bold
-  os2V.setUint16(6, 5, false); // Medium width
+  os2V.setUint16(4, 700, false);
+  os2V.setUint16(6, 5, false);
 
   const entries: Array<[number, string]> = [
     [1, 'Laboratoire Sans Specimen'],
@@ -2201,9 +2201,9 @@ export function createSampleSfntFont(): Uint8Array {
   entries.forEach(([nameId], i) => {
     const rec = 6 + i * 12;
     const bytes = encodedStrings[i];
-    nameV.setUint16(rec, 3, false); // Windows
-    nameV.setUint16(rec + 2, 1, false); // Unicode BMP
-    nameV.setUint16(rec + 4, 0x0409, false); // en-US
+    nameV.setUint16(rec, 3, false);
+    nameV.setUint16(rec + 2, 1, false);
+    nameV.setUint16(rec + 4, 0x0409, false);
     nameV.setUint16(rec + 6, nameId, false);
     nameV.setUint16(rec + 8, bytes.length, false);
     nameV.setUint16(rec + 10, cursor, false);

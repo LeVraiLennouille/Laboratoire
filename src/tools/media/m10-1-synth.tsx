@@ -50,7 +50,7 @@ function playBufferOnce(buf: AudioBufferData): () => void {
   src.connect(ctx.destination);
   src.start();
   return () => {
-    try { src.stop(); } catch { /* ignore */ }
+    try { src.stop(); } catch { }
     void ctx.close().catch(() => undefined);
   };
 }
@@ -66,7 +66,7 @@ export function ToneGeneratorTool() {
 
   const stopLive = useCallback(() => {
     if (liveRef.current) {
-      try { liveRef.current.osc.stop(); } catch { /* ignore */ }
+      try { liveRef.current.osc.stop(); } catch { }
       void liveRef.current.ctx.close().catch(() => undefined);
       liveRef.current = null;
     }
@@ -156,7 +156,7 @@ export function BinauralBeatsTool() {
 
   const stopLive = useCallback(() => {
     if (liveRef.current) {
-      try { liveRef.current.oscL.stop(); liveRef.current.oscR.stop(); } catch { /* ignore */ }
+      try { liveRef.current.oscL.stop(); liveRef.current.oscR.stop(); } catch { }
       void liveRef.current.ctx.close().catch(() => undefined);
       liveRef.current = null;
     }
@@ -332,7 +332,7 @@ export function NoiseGeneratorTool() {
 
   const stopLive = useCallback(() => {
     if (liveRef.current) {
-      try { liveRef.current.src.stop(); } catch { /* ignore */ }
+      try { liveRef.current.src.stop(); } catch { }
       void liveRef.current.ctx.close().catch(() => undefined);
       liveRef.current = null;
     }

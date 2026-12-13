@@ -200,8 +200,8 @@ describe('M3.3 KaTeX & MV3-Safe BusyTeX Configuration', () => {
     expect(diags.filter((d) => d.severity === 'warning')).toHaveLength(1);
 
     const zipBytes = exportLatexProjectZip({ 'main.tex': '\\documentclass{article}' });
-    expect(zipBytes[0]).toBe(0x50); // 'P'
-    expect(zipBytes[1]).toBe(0x4b); // 'K'
+    expect(zipBytes[0]).toBe(0x50);
+    expect(zipBytes[1]).toBe(0x4b);
   });
 
   it('enforces local MV3 CSP-safe BusyTeX paths with zero CDN or blob URLs', () => {

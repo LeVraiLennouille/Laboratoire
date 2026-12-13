@@ -144,7 +144,6 @@
 .jk-dropzone-striped:hover,
 .jk-dropzone-striped[data-drag-over="true"] { border-color: var(--primary); background-color: var(--soft); }
 
-/* Signatures visuelles de la v1 */
 .jk-highlight {
   background: linear-gradient(180deg, #002599, #207EDE);
   -webkit-background-clip: text;
@@ -309,7 +308,6 @@ dialog.jk-dialog:not([open]) {
   }
 }
 
-/* Hors @layer : prioritaire sur les utilitaires Tailwind */
 .jk-select option { background: var(--panel); }
 .uppercase:is(h1, h2, h3) { text-transform: none; letter-spacing: -0.01em; }
 h1.font-black, h2.font-black { font-weight: 700; }
@@ -324,7 +322,6 @@ h1.font-black, h2.font-black { font-weight: 700; }
 [data-theme="dark"] body::after{content:"";position:fixed;z-index:-1;pointer-events:none;width:min(330px,28vw);height:min(320px,27vw);right:6vw;top:calc(50% - 160px);background:url("../assets/mark-white.svg") center/contain no-repeat;opacity:.05}
 .jk-input.ps-9 { padding-inline-start: 2.25rem; }
 
-/* Surfaces « papier » (aperçus de documents) : toujours claires, donc encre foncée */
 .bg-white, .bg-\[\#ffffff\], .bg-\[\#f6f3ec\] {
   --ink: #0A1A4D; --ink-muted: #3A4A7A; --line: #CFE3FB; --on-accent: #0A1A4D; --primary: #0A4AB5;
   color: var(--ink);
@@ -337,7 +334,6 @@ h1.font-black, h2.font-black { font-weight: 700; }
   .jk-tactile:hover, .jk-tactile:active, .jk-tactile-sm:active { transform: none !important; }
 }
 
-/* Tokens de motion et de bordure des champs */
 :root { --duration-fast:150ms; --duration-base:300ms; --ease-standard:ease-out; --line-control:#5B7FBF; }
 [data-theme="dark"] { --line-control:rgba(255,255,255,.7); }
 input:not([type="checkbox"], [type="radio"], [type="range"]), select, textarea { border-color: var(--line-control); }

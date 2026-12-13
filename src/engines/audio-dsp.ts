@@ -105,7 +105,7 @@ export function encodeWav(buf: AudioBufferData, bitDepth: 16 | 24 | 32 = 16): Ui
   writeAscii(view, 8, 'WAVE');
   writeAscii(view, 12, 'fmt ');
   view.setUint32(16, 16, true);
-  view.setUint16(20, bitDepth === 32 ? 3 : 1, true); // 1 = PCM, 3 = IEEE Float
+  view.setUint16(20, bitDepth === 32 ? 3 : 1, true);
   view.setUint16(22, numChannels, true);
   view.setUint32(24, sampleRate, true);
   view.setUint32(28, sampleRate * blockAlign, true);
@@ -1579,10 +1579,10 @@ export function createSampleAudioBuffer(sampleRate = 44100): AudioBufferData {
   const right = new Float32Array(frames);
 
   const notes = [
-    { freq: 261.63, start: 0.05, dur: 0.38, pan: -0.3 }, // C4
-    { freq: 329.63, start: 0.45, dur: 0.38, pan: 0.3 },  // E4
-    { freq: 392.0, start: 1.25, dur: 0.42, pan: -0.25 }, // G4
-    { freq: 523.25, start: 1.7, dur: 0.45, pan: 0.25 }   // C5
+    { freq: 261.63, start: 0.05, dur: 0.38, pan: -0.3 },
+    { freq: 329.63, start: 0.45, dur: 0.38, pan: 0.3 },
+    { freq: 392.0, start: 1.25, dur: 0.42, pan: -0.25 },
+    { freq: 523.25, start: 1.7, dur: 0.45, pan: 0.25 }
   ];
 
   for (const n of notes) {

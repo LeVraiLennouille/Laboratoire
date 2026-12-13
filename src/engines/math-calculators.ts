@@ -1460,7 +1460,7 @@ export function isPrimeBigInt(n: bigint): boolean {
     if (n === p) return true;
     if (n % p === 0n) return false;
   }
-  if (n < 1681n) return true; // 41^2 = 1681
+  if (n < 1681n) return true;
 
   let d = n - 1n;
   let s = 0n;

@@ -255,7 +255,7 @@ describe('pdf-editor-studio engine', () => {
     };
 
     const redactedBytes = await exportSecureRedactedPdf(redactPdf, matches, {
-      dpi: 120, // Below minimum 200 DPI — engine must clamp up to >= 200 DPI
+      dpi: 120,
       stripMetadata: true,
       customRasterizer
     });

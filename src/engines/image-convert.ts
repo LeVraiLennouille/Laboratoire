@@ -117,8 +117,8 @@ export interface CanvasTransformOptions {
 
 export interface EncodeImageOptions {
   format: 'png' | 'jpg' | 'webp' | 'avif';
-  quality?: number; // 0.05..1.0
-  pngQuantizeColors?: number; // 0 = lossless, 2..256 = quantized via upng-js
+  quality?: number;
+  pngQuantizeColors?: number;
   backgroundColor?: string;
 }
 
@@ -130,8 +130,8 @@ export interface GifFrameInput {
 }
 
 export interface GifEncodeOptions {
-  repeat?: number; // 0 = forever, -1 = once, >0 = N times
-  maxColors?: number; // 2..256
+  repeat?: number;
+  maxColors?: number;
   transparent?: boolean;
 }
 
@@ -607,25 +607,25 @@ export function encodeBmpRgba(rgba: Uint8Array | Uint8ClampedArray, width: numbe
   const out = new Uint8Array(totalSize);
   const view = new DataView(out.buffer);
 
-  out[0] = 0x42; // 'B'
-  out[1] = 0x4d; // 'M'
+  out[0] = 0x42;
+  out[1] = 0x4d;
   view.setUint32(2, totalSize, true);
   view.setUint32(10, headerSize, true);
 
   view.setUint32(14, 40, true);
   view.setInt32(18, w, true);
-  view.setInt32(22, -h, true); // top-down
+  view.setInt32(22, -h, true);
   view.setUint16(26, 1, true);
-  view.setUint16(28, 32, true); // 32-bit BGRA
-  view.setUint32(30, 0, true); // BI_RGB
+  view.setUint16(28, 32, true);
+  view.setUint32(30, 0, true);
   view.setUint32(34, pixelDataSize, true);
 
   let dst = headerSize;
   for (let i = 0; i < w * h * 4; i += 4) {
-    out[dst++] = rgba[i + 2]; // B
-    out[dst++] = rgba[i + 1]; // G
-    out[dst++] = rgba[i];     // R
-    out[dst++] = rgba[i + 3]; // A
+    out[dst++] = rgba[i + 2];
+    out[dst++] = rgba[i + 1];
+    out[dst++] = rgba[i];
+    out[dst++] = rgba[i + 3];
   }
   return out;
 }
@@ -660,9 +660,9 @@ export function decodeBmpToRgba(bytes: Uint8Array): { width: number; height: num
       const si = rowStart + x * bytesPerPixel;
       const di = (y * width + x) * 4;
       if (si + bytesPerPixel > bytes.length) continue;
-      rgba[di] = bytes[si + 2];     // R
-      rgba[di + 1] = bytes[si + 1]; // G
-      rgba[di + 2] = bytes[si];     // B
+      rgba[di] = bytes[si + 2];
+      rgba[di + 1] = bytes[si + 1];
+      rgba[di + 2] = bytes[si];
       rgba[di + 3] = bpp === 32 ? bytes[si + 3] : 255;
     }
   }
@@ -680,8 +680,8 @@ export function encodeIcoFromPngEntries(
   const out = new Uint8Array(dirHeaderSize + totalPayload);
   const view = new DataView(out.buffer);
 
-  view.setUint16(0, 0, true); // reserved
-  view.setUint16(2, 1, true); // type 1 = ICO
+  view.setUint16(0, 0, true);
+  view.setUint16(2, 1, true);
   view.setUint16(4, entries.length, true);
 
   let dataOffset = dirHeaderSize;
@@ -692,10 +692,10 @@ export function encodeIcoFromPngEntries(
     const h = Math.max(1, Math.min(256, Math.round(entry.height)));
     out[headerOff] = w >= 256 ? 0 : w;
     out[headerOff + 1] = h >= 256 ? 0 : h;
-    out[headerOff + 2] = 0; // color palette count (0 = >=256 colors)
-    out[headerOff + 3] = 0; // reserved
-    view.setUint16(headerOff + 4, 1, true); // color planes
-    view.setUint16(headerOff + 6, 32, true); // bits per pixel
+    out[headerOff + 2] = 0;
+    out[headerOff + 3] = 0;
+    view.setUint16(headerOff + 4, 1, true);
+    view.setUint16(headerOff + 6, 32, true);
     view.setUint32(headerOff + 8, entry.pngBytes.length, true);
     view.setUint32(headerOff + 12, dataOffset, true);
 

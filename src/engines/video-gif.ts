@@ -62,8 +62,8 @@ export interface GifFrameInput {
 }
 
 export interface GifEncodeOptions {
-  repeat?: number; // 0 = forever, -1 = once, >0 = N loops
-  maxColors?: number; // 2..256
+  repeat?: number;
+  maxColors?: number;
   transparent?: boolean;
 }
 
@@ -738,13 +738,13 @@ function readEbmlFloat(bytes: Uint8Array, pos: number, len: number): number {
 }
 
 const EBML_CONTAINERS = new Set([
-  0x1a45dfa3, // EBML
-  0x18538067, // Segment
-  0x1549a966, // Info
-  0x1654ae6b, // Tracks
-  0xae,       // TrackEntry
-  0xe0,       // Video
-  0xe1        // Audio
+  0x1a45dfa3,
+  0x18538067,
+  0x1549a966,
+  0x1654ae6b,
+  0xae,
+  0xe0,
+  0xe1
 ]);
 
 export function inspectWebmBuffer(bytes: Uint8Array): VideoBufferInspection {
@@ -946,17 +946,17 @@ export function createMinimalMp4Sample(width = 1280, height = 720, durationSec =
 
   const mvhdPayload = new Uint8Array(100);
   const mvhdView = new DataView(mvhdPayload.buffer);
-  mvhdView.setUint32(12, 1000, false); // timescale
-  mvhdView.setUint32(16, durationSec * 1000, false); // duration
-  mvhdView.setUint32(20, 0x00010000, false); // rate 1.0
-  mvhdView.setUint16(24, 0x0100, false); // volume 1.0
-  mvhdView.setUint32(96, 3, false); // next_track_id
+  mvhdView.setUint32(12, 1000, false);
+  mvhdView.setUint32(16, durationSec * 1000, false);
+  mvhdView.setUint32(20, 0x00010000, false);
+  mvhdView.setUint16(24, 0x0100, false);
+  mvhdView.setUint32(96, 3, false);
   const mvhd = makeMp4Box('mvhd', mvhdPayload);
 
   const tkhdPayload = new Uint8Array(84);
   const tkhdView = new DataView(tkhdPayload.buffer);
   tkhdView.setUint32(0, 0x00000007, false);
-  tkhdView.setUint32(12, 1, false); // track_id
+  tkhdView.setUint32(12, 1, false);
   tkhdView.setUint32(20, durationSec * 1000, false);
   tkhdView.setUint32(76, width << 16, false);
   tkhdView.setUint32(80, height << 16, false);
@@ -966,7 +966,7 @@ export function createMinimalMp4Sample(width = 1280, height = 720, durationSec =
   const mdhdView = new DataView(mdhdPayload.buffer);
   mdhdView.setUint32(12, 30000, false);
   mdhdView.setUint32(16, durationSec * 30000, false);
-  mdhdView.setUint16(20, 0x55c4, false); // 'und'
+  mdhdView.setUint16(20, 0x55c4, false);
   const mdhd = makeMp4Box('mdhd', mdhdPayload);
 
   const hdlrPayload = new Uint8Array(24);
@@ -1011,7 +1011,7 @@ export function createMinimalWebmSample(width = 640, height = 360, durationSec =
   const docType = makeEbmlElem([0x42, 0x82], new TextEncoder().encode('webm'));
   const ebml = makeEbmlElem([0x1a, 0x45, 0xdf, 0xa3], docType);
 
-  const tsPayload = new Uint8Array([0x0f, 0x42, 0x40]); // 1_000_000 ns
+  const tsPayload = new Uint8Array([0x0f, 0x42, 0x40]);
   const timecodeScale = makeEbmlElem([0x2a, 0xd7, 0xb1], tsPayload);
   const durPayload = new Uint8Array(8);
   new DataView(durPayload.buffer).setFloat64(0, durationSec * 1000, false);

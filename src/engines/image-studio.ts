@@ -4,34 +4,34 @@ import { strToU8, zipSync } from 'fflate';
 export type ImageExportFormat = 'image/png' | 'image/jpeg' | 'image/webp';
 
 export interface PhotoCropRect {
-  x: number; // 0..1 normalized
-  y: number; // 0..1 normalized
-  w: number; // 0..1 normalized
-  h: number; // 0..1 normalized
+  x: number;
+  y: number;
+  w: number;
+  h: number;
 }
 
 export interface PhotoBrushStroke {
   id: string;
   color: string;
   size: number;
-  points: Array<{ x: number; y: number }>; // 0..1 normalized
+  points: Array<{ x: number; y: number }>;
 }
 
 export interface PhotoTextAnnotation {
   id: string;
   text: string;
-  x: number; // 0..1 normalized
-  y: number; // 0..1 normalized
-  size: number; // px relative to 800px base
+  x: number;
+  y: number;
+  size: number;
   color: string;
   bgColor?: string;
 }
 
 export interface PhotoAdjustments {
-  brightness: number; // 0..200 (100 = normal)
-  contrast: number; // 0..200 (100 = normal)
-  saturation: number; // 0..200 (100 = normal)
-  blur: number; // 0..20 px
+  brightness: number;
+  contrast: number;
+  saturation: number;
+  blur: number;
   rotation: 0 | 90 | 180 | 270;
   flipH: boolean;
   flipV: boolean;
@@ -53,10 +53,10 @@ export type RedactMode = 'solid' | 'blur' | 'pixelate';
 
 export interface RedactionBox {
   id: string;
-  x: number; // 0..1 normalized
-  y: number; // 0..1 normalized
-  width: number; // 0..1 normalized
-  height: number; // 0..1 normalized
+  x: number;
+  y: number;
+  width: number;
+  height: number;
   mode: RedactMode;
   color?: string;
   strength?: number;
@@ -769,22 +769,22 @@ export function buildIcoFromPngs(entries: Array<{ size: number; pngBytes: Uint8A
   const out = new Uint8Array(totalBytes);
   const view = new DataView(out.buffer);
 
-  view.setUint16(0, 0, true); // reserved
-  view.setUint16(2, 1, true); // type 1 = ICO
+  view.setUint16(0, 0, true);
+  view.setUint16(2, 1, true);
   view.setUint16(4, count, true);
 
   let offset = headerSize;
   entries.forEach((entry, idx) => {
     const base = 6 + idx * 16;
     const dimByte = entry.size >= 256 ? 0 : entry.size;
-    out[base] = dimByte; // width
-    out[base + 1] = dimByte; // height
-    out[base + 2] = 0; // palette count
-    out[base + 3] = 0; // reserved
-    view.setUint16(base + 4, 1, true); // color planes
-    view.setUint16(base + 6, 32, true); // bpp
-    view.setUint32(base + 8, entry.pngBytes.length, true); // image size
-    view.setUint32(base + 12, offset, true); // offset
+    out[base] = dimByte;
+    out[base + 1] = dimByte;
+    out[base + 2] = 0;
+    out[base + 3] = 0;
+    view.setUint16(base + 4, 1, true);
+    view.setUint16(base + 6, 32, true);
+    view.setUint32(base + 8, entry.pngBytes.length, true);
+    view.setUint32(base + 12, offset, true);
     out.set(entry.pngBytes, offset);
     offset += entry.pngBytes.length;
   });
@@ -844,7 +844,7 @@ export interface TextFaviconOptions {
   bgColor: string;
   textColor: string;
   shape: 'square' | 'rounded' | 'circle';
-  fontSizeRatio: number; // 0.3..0.85
+  fontSizeRatio: number;
   borderColor?: string;
   borderWidth?: number;
   bold?: boolean;
@@ -1513,7 +1513,7 @@ export function renderWatermarkToCanvas(
     text: string;
     mode: 'tiled' | 'corner' | 'center';
     corner: 'br' | 'bl' | 'tr' | 'tl';
-    opacity: number; // 0.05..1
+    opacity: number;
     fontSize: number;
     color: string;
     angle: number;

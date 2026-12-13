@@ -86,8 +86,8 @@ describe('pdf-assembly engine', () => {
   });
 
   it('merges, splits, zips, and interleaves PDFs cleanly', async () => {
-    const sampleA = await generateSamplePdf('pair-a'); // 3 pages
-    const sampleB = await generateSamplePdf('pair-b'); // 3 pages
+    const sampleA = await generateSamplePdf('pair-a');
+    const sampleB = await generateSamplePdf('pair-b');
 
     const merged = await mergePdfs([
       { bytes: sampleA, pageRange: '1-2' },
@@ -117,7 +117,7 @@ describe('pdf-assembly engine', () => {
   });
 
   it('rotates, reorders, organizes, deletes, extracts, reverses, and duplicates pages', async () => {
-    const std = await generateSamplePdf('standard'); // 4 pages
+    const std = await generateSamplePdf('standard');
     const stdMeta = await inspectPdfMetadata(std);
     expect(stdMeta.pageCount).toBe(4);
 
@@ -161,7 +161,7 @@ describe('pdf-assembly engine', () => {
   });
 
   it('crops, expands margins, resizes, creates n-up & booklet layouts, and flattens AcroForms', async () => {
-    const std = await generateSamplePdf('standard'); // Letter 612 x 792
+    const std = await generateSamplePdf('standard');
 
     const cropped = await cropPdfPages(std, { top: 36, right: 36, bottom: 36, left: 36, unit: 'pt' });
     const cropMeta = await inspectPdfMetadata(cropped);

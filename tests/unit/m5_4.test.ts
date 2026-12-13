@@ -75,7 +75,7 @@ describe('M5.4 Date, Time & Timezone engine', () => {
   });
 
   it('calculates date differences including weekday/weekend counts', () => {
-    const diff = calculateDateDifference('2026-01-05', '2026-01-12'); // Mon -> next Mon
+    const diff = calculateDateDifference('2026-01-05', '2026-01-12');
     expect(diff.totalDays).toBe(7);
     expect(diff.totalWeeks).toBe(1);
     expect(diff.weekdaysCount).toBe(5);
@@ -85,11 +85,11 @@ describe('M5.4 Date, Time & Timezone engine', () => {
   it('calculates working days with configurable weekends and custom holidays', () => {
     const work = calculateWorkingDays('2026-01-01', '2026-01-10', {
       weekendDays: [0, 6],
-      holidays: ['2026-01-01', '2026-01-04'], // Jan 1 is Thu (excluded), Jan 4 is Sun (already weekend)
+      holidays: ['2026-01-01', '2026-01-04'],
       includeEndDate: true
     });
     expect(work.totalCalendarDays).toBe(10);
-    expect(work.weekendDays).toBe(3); // Jan 3, 4, 10
+    expect(work.weekendDays).toBe(3);
     expect(work.holidayDaysExcluded).toBe(1);
     expect(work.workingDays).toBe(6);
   });
@@ -100,7 +100,7 @@ describe('M5.4 Date, Time & Timezone engine', () => {
     expect(w53.isoWeek).toBe(53);
     expect(w53.weeksInIsoYear).toBe(53);
 
-    const jan1 = getIsoWeekInfo('2023-01-01'); // Sunday -> 2022-W52-7
+    const jan1 = getIsoWeekInfo('2023-01-01');
     expect(jan1.isoYear).toBe(2022);
     expect(jan1.isoWeek).toBe(52);
     expect(jan1.isoWeekday).toBe(7);

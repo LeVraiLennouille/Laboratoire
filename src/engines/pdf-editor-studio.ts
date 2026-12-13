@@ -286,11 +286,11 @@ export async function generateSamplePdfBytes(
 
 export interface RedactionRect {
   id: string;
-  pageIndex: number; // 0-based
-  x: number; // normalized 0..1 from left
-  y: number; // normalized 0..1 from top
-  width: number; // normalized 0..1
-  height: number; // normalized 0..1
+  pageIndex: number;
+  x: number;
+  y: number;
+  width: number;
+  height: number;
   color: 'black' | 'white';
   label?: string;
 }
@@ -402,7 +402,7 @@ export type PageRasterizer = (
 }>;
 
 export interface SecureRedactOptions {
-  dpi?: number; // Enforced >= 200 DPI per SPEC 5.2
+  dpi?: number;
   format?: 'png' | 'jpeg';
   jpegQuality?: number;
   rasterizeAllPages?: boolean;
@@ -417,7 +417,7 @@ export async function exportSecureRedactedPdf(
   opts: SecureRedactOptions = {}
 ): Promise<Uint8Array> {
   const effectiveDpi = Math.max(200, Math.round(opts.dpi ?? 220));
-  const scale = effectiveDpi / 72; // >= 200/72 ~= 2.7778
+  const scale = effectiveDpi / 72;
   const format = opts.format ?? 'png';
   const jpegQuality = clamp(opts.jpegQuality ?? 0.92, 0.5, 1);
 
@@ -611,7 +611,7 @@ export type PdfAnnotationItem =
 
 export interface PdfStudioPageState {
   sourcePageIndex: number;
-  rotationDelta: number; // multiple of 90
+  rotationDelta: number;
 }
 
 export async function renderTypedSignatureToPngBytes(
