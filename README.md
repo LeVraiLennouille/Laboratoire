@@ -8,7 +8,7 @@ Boîte à outils navigateur signée [Lennouille](https://lennouille.fr) : 548+ o
 
 ## Commandes
 
-Depuis `clean-app/` :
+Depuis la racine du dépôt :
 
 ```bash
 npm ci
@@ -22,7 +22,7 @@ npm run test:unit
 
 ## Déploiement
 
-Le workflow GitHub Pages publie `clean-app/dist-web/`, qui contient le fichier `CNAME` (`labs.lennouille.fr`).
+Le workflow GitHub Pages publie `dist-web/`, qui contient le fichier `CNAME` (`labs.lennouille.fr`).
 
 ## Limites hors serveur
 

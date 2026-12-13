@@ -1,17 +1,21 @@
-site/
-extension/
-cws-assets/
+# Dépendances et builds
+node_modules/
+dist-web*/
+dist-ext*/
+public/tex/
+public/pdfjs/
+test-results/
+playwright-report/
+
+# Divers
 *.zip
 .capture/
 .DS_Store
-node_modules/
-clean-app/node_modules/
-clean-app/public/tex/
-clean-app/public/pdfjs/
-clean-app/dist-web*/
-clean-app/dist-ext*/
-clean-app/test-results/
-clean-app/playwright-report/
+
+# Anciens dossiers / scripts locaux
+site/
+extension/
+cws-assets/
 scripts/capture*.mjs
 scripts/rebrand.py
 scripts/package*.py
