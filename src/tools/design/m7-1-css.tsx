@@ -550,7 +550,7 @@ function BlobGeneratorPanel() {
         </div>
 
         <div className="jk-surface p-6 grid place-items-center min-h-[260px]">
-          <div className="w-56 h-56" dangerouslySetInnerHTML={{ __html: safeSvg }} />
+          <div className="w-56 h-56 [&>svg]:w-full [&>svg]:h-full" dangerouslySetInnerHTML={{ __html: safeSvg }} />
         </div>
       </div>
 

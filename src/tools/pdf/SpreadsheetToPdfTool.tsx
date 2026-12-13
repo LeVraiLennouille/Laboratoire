@@ -59,7 +59,7 @@ export default function SpreadsheetToPdfTool({ initialFile, onClearInitialFile }
       <p>Convert .xlsx or .csv files into a PDF on this device. Choose the sheets and each page fits its columns to the paper width.</p>
       <label className="block">
         <span className="block font-bold">Spreadsheet</span>
-        <input type="file" accept=".xlsx,.csv" disabled={busy} onChange={event => {
+        <input type="file" className="block w-full min-w-0" accept=".xlsx,.csv" disabled={busy} onChange={event => {
           const file = event.target.files?.[0];
           if (file) void load(file);
           event.target.value = '';

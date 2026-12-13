@@ -22,9 +22,9 @@
   },
   "topBar": {
     "dashboard": "TABLEAU DE BORD",
-    "searchHint": "rechercher",
-    "openFileHint": "ouvrir un fichier",
-    "pasteHint": "coller",
+    "searchHint": "Rechercher",
+    "openFileHint": "Déposer un fichier",
+    "pasteHint": "Coller",
     "localPill": "LOCAL",
     "toggleTheme": "Changer de thème de couleur",
     "settingsLabel": "Paramètres",

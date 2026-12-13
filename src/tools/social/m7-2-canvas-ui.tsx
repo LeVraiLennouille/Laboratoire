@@ -225,7 +225,7 @@ export function SocialCanvasWorkspace({
 
       <div className="p-3 sm:p-4 jk-surface flex flex-wrap items-center gap-2.5">
         {isGeneralMaker && (
-          <label className="inline-flex items-center gap-1.5 text-xs font-bold">
+          <label className="inline-flex items-center gap-1.5 text-xs font-bold max-w-full [&>select]:min-w-0">
             <span>Preset:</span>
             <select
               aria-label="Canvas preset"

@@ -1,8 +1,10 @@
 import type { ReactNode } from 'react';
-import { Menu, Moon, Settings, Sun } from 'lucide-react';
+import { ClipboardPaste, Menu, Moon, Search, Settings, Sun, Upload } from 'lucide-react';
 import type { ParsedRoute } from '../../types/tool';
 import { useT } from '../../i18n';
 import { toggleLightDarkTheme, usePreferences } from '../../state/preferences';
+
+const modKey = typeof navigator !== 'undefined' && /Mac|iPhone|iPad/.test(navigator.platform) ? '⌘' : 'Ctrl';
 
 export interface TopBarProps {
   route: ParsedRoute;
@@ -55,34 +57,25 @@ export function TopBar({
               className="hidden sm:inline-block h-4 w-[2px] bg-[var(--ink-muted)] opacity-35"
               aria-hidden="true"
             />
-            <div className="hidden md:flex items-center gap-3 text-xs font-medium text-[var(--ink-muted)]">
-              <button
-                type="button"
-                onClick={onOpenCommandPalette}
-                className="inline-flex items-center gap-1 cursor-pointer hover:text-[var(--ink)]"
-              >
-                <kbd className="jk-keycap">⌘</kbd>
-                <kbd className="jk-keycap">K</kbd>
-                <span>{t('topBar.searchHint')}</span>
-              </button>
-              <button
-                type="button"
-                onClick={onOpenFilePicker}
-                className="inline-flex items-center gap-1 cursor-pointer hover:text-[var(--ink)]"
-              >
-                <kbd className="jk-keycap">⌘</kbd>
-                <kbd className="jk-keycap">O</kbd>
-                <span>{t('topBar.openFileHint')}</span>
-              </button>
-              <button
-                type="button"
-                onClick={onTriggerPaste}
-                className="inline-flex items-center gap-1 cursor-pointer hover:text-[var(--ink)]"
-              >
-                <kbd className="jk-keycap">⌘</kbd>
-                <kbd className="jk-keycap">V</kbd>
-                <span>{t('topBar.pasteHint')}</span>
-              </button>
+            <div className="hidden md:flex items-center gap-2">
+              {[
+                { Icon: Search, label: t('topBar.searchHint'), key: 'K', onClick: onOpenCommandPalette },
+                { Icon: Upload, label: t('topBar.openFileHint'), key: 'O', onClick: onOpenFilePicker },
+                { Icon: ClipboardPaste, label: t('topBar.pasteHint'), key: 'V', onClick: onTriggerPaste }
+              ].map(({ Icon, label, key, onClick }) => (
+                <button
+                  key={key}
+                  type="button"
+                  onClick={onClick}
+                  aria-label={label}
+                  title={`${label} (${modKey}+${key})`}
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold bg-[var(--surface)] text-[var(--ink)] jk-tactile-sm cursor-pointer whitespace-nowrap"
+                  style={{ borderRadius: '999px' }}
+                >
+                  <Icon className="w-4 h-4" aria-hidden="true" />
+                  <span className="hidden xl:inline">{label}</span>
+                </button>
+              ))}
             </div>
           </div>
         )}

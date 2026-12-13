@@ -231,7 +231,7 @@ export function KeyPairGeneratorView() {
   return (
     <div className="max-w-6xl mx-auto space-y-4">
       <div className="p-3 sm:p-4 jk-surface flex flex-wrap items-center gap-3">
-        <label className="inline-flex items-center gap-1.5 text-xs font-bold">
+        <label className="inline-flex items-center gap-1.5 text-xs font-bold max-w-full [&>select]:min-w-0">
           <span>Algorithm:</span>
           <select
             aria-label="Key pair algorithm"
@@ -248,7 +248,7 @@ export function KeyPairGeneratorView() {
         </label>
 
         {(algorithm === 'RSA-OAEP' || algorithm === 'RSA-PSS') && (
-          <label className="inline-flex items-center gap-1.5 text-xs font-bold">
+          <label className="inline-flex items-center gap-1.5 text-xs font-bold max-w-full [&>select]:min-w-0">
             <span>Modulus:</span>
             <select
               aria-label="RSA modulus size"
@@ -304,7 +304,7 @@ export function RsaKeyGeneratorView() {
   return (
     <div className="max-w-6xl mx-auto space-y-4">
       <div className="p-3 sm:p-4 jk-surface flex flex-wrap items-center gap-3">
-        <label className="inline-flex items-center gap-1.5 text-xs font-bold">
+        <label className="inline-flex items-center gap-1.5 text-xs font-bold max-w-full [&>select]:min-w-0">
           <span>Scheme:</span>
           <select
             aria-label="RSA scheme"
@@ -317,7 +317,7 @@ export function RsaKeyGeneratorView() {
             <option value="RSASSA-PKCS1-v1_5">RSASSA-PKCS1-v1_5 (RS256/384/512)</option>
           </select>
         </label>
-        <label className="inline-flex items-center gap-1.5 text-xs font-bold">
+        <label className="inline-flex items-center gap-1.5 text-xs font-bold max-w-full [&>select]:min-w-0">
           <span>Key Size:</span>
           <select
             aria-label="RSA key size"
@@ -329,7 +329,7 @@ export function RsaKeyGeneratorView() {
             <option value={4096}>4096-bit (High Security)</option>
           </select>
         </label>
-        <label className="inline-flex items-center gap-1.5 text-xs font-bold">
+        <label className="inline-flex items-center gap-1.5 text-xs font-bold max-w-full [&>select]:min-w-0">
           <span>Hash:</span>
           <select
             aria-label="RSA hash algorithm"
@@ -387,7 +387,7 @@ export function SshKeyGeneratorView() {
   return (
     <div className="max-w-6xl mx-auto space-y-4">
       <div className="p-3 sm:p-4 jk-surface flex flex-wrap items-center gap-3">
-        <label className="inline-flex items-center gap-1.5 text-xs font-bold">
+        <label className="inline-flex items-center gap-1.5 text-xs font-bold max-w-full [&>select]:min-w-0">
           <span>SSH Key Type:</span>
           <select
             aria-label="SSH key type"

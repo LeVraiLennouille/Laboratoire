@@ -288,7 +288,7 @@ export default function LatexEditorTool({ initialFile, onClearInitialFile }: Too
 
   return (
     <div className="space-y-3">
-      <input ref={importInputRef} type="file" multiple accept=".tex,.bib,.sty,.cls,.txt,.zip" className="sr-only" onChange={(e) => { void handleImportFiles(e.target.files); e.target.value = ''; }} />
+      <input ref={importInputRef} type="file" aria-label="Import project files" multiple accept=".tex,.bib,.sty,.cls,.txt,.zip" className="sr-only" onChange={(e) => { void handleImportFiles(e.target.files); e.target.value = ''; }} />
 
       {!noticeDismissed && (
         <div role="status" className="flex items-center justify-between gap-3 px-4 py-2.5 bg-[var(--primary)] text-[var(--on-accent)] jk-tactile-sm rounded-lg">

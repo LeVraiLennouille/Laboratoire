@@ -320,8 +320,8 @@ export default function BatchM52UiA({ tool, initialFile, onClearInitialFile }: T
             <div className="space-y-1">
               <span className="font-mono-jk text-xs font-extrabold uppercase">Distance</span>
               <div className="flex gap-2">
-                <input id="m52-pace-dist" type="number" step="0.01" min={0} disabled={paceMode === 'distance'} value={distVal} onChange={(e) => setDistVal(e.target.value)} className="jk-input font-mono-jk font-bold disabled:opacity-50" />
-                <select value={distUnit} onChange={(e) => setDistUnit(e.target.value as 'km' | 'mi')} className="jk-select"><option value="km">km</option><option value="mi">mi</option></select>
+                <input id="m52-pace-dist" aria-label="Distance" type="number" step="0.01" min={0} disabled={paceMode === 'distance'} value={distVal} onChange={(e) => setDistVal(e.target.value)} className="jk-input font-mono-jk font-bold disabled:opacity-50" />
+                <select aria-label="Distance unit" value={distUnit} onChange={(e) => setDistUnit(e.target.value as 'km' | 'mi')} className="jk-select"><option value="km">km</option><option value="mi">mi</option></select>
               </div>
             </div>
             <div className="space-y-1">
